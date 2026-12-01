@@ -48,7 +48,7 @@ export default function about(el, ctx) {
       <li>Alexandra Palace (Mundial) frente al resto del calendario: 10%.</li>
       <li>Remontadas y ventajas perdidas: 5%.</li>
     </ul>
-    <p>Para que nadie tenga un índice extremo con pocos partidos, el valor se multiplica por n / (n + ${m.pressure_shrinkage_k}), donde n son sus partidos de presión alta, y se limita a ±5. En la simulación pesa según la ronda (de ${m.pressure_weight_by_round.R1} en primera ronda a ${m.pressure_weight_by_round.F} en la final) y se multiplica por ${m.pressure_decider_multiplier} en el set decisivo y en los legs que deciden un set. Con el interruptor de arriba puedes quitarlo y ver cuánto cambian las predicciones.</p>
+    <p>Para que nadie tenga un índice extremo con pocos partidos, el valor se multiplica por n / (n + ${m.pressure_shrinkage_k}), donde n son sus partidos de presión alta, y se limita a ±5. En la simulación pesa según la ronda (de ${m.pressure_weight_by_round.R1} en primera ronda a ${m.pressure_weight_by_round.F} en la final) y se multiplica por ${m.pressure_decider_multiplier} en el set decisivo y en los legs que deciden un set. Con el interruptor de arriba puedes activarlo y ver cuánto cambian las predicciones. Viene <b>desactivado</b> porque en el backtest no mejora el modelo (ver más abajo).</p>
 
     <h2>5. El torneo completo</h2>
     <p>Se simula el cuadro ${m.tournament_simulations.toLocaleString('es-ES')} veces. Los partidos ya jugados usan el resultado real de <code>results.json</code> y solo se simula lo que falta. De ahí sale la probabilidad de cada jugador de llegar a cada ronda y de ganar el Mundial, y los rivales más probables de cada cruce aún no decidido.</p>
@@ -57,12 +57,20 @@ export default function about(el, ctx) {
     <p>Para cada Mundial anterior se reconstruyen las estadísticas con los partidos jugados <i>antes</i> de ese Mundial y se predice cada partido, con y sin factor presión. Brier y log-loss: cuanto más bajos, mejor.</p>
     ${btBlock}
 
+    ${m.calibration ? `<h3>Calibración (${esc(m.calibration.date)})</h3>
+    <p>${esc(m.calibration.method)}</p>
+    <div class="table-wrap" style="max-width:520px"><table><thead><tr><th class="l"></th><th>Log-loss</th><th>Brier</th><th>Acierto</th></tr></thead><tbody>
+      <tr><td class="l">Antes</td><td>${fmt(m.calibration.before.logloss, 4)}</td><td>${fmt(m.calibration.before.brier, 4)}</td><td>${pct(m.calibration.before.accuracy, 1)}</td></tr>
+      <tr><td class="l">Después</td><td><b>${fmt(m.calibration.after.logloss, 4)}</b></td><td><b>${fmt(m.calibration.after.brier, 4)}</b></td><td><b>${pct(m.calibration.after.accuracy, 1)}</b></td></tr>
+    </tbody></table></div>
+    <ul>${m.calibration.findings.map((x) => `<li>${esc(x)}</li>`).join('')}</ul>` : ''}
+
     <h2>Datos y fuentes</h2>
     <p>Estado de los datos de jugadores: ${Object.entries(counts).map(([k, v]) => `${v} con «${esc(k)}»`).join(', ')}. Partidos en el histórico: ${ctx.playersJson.n_matches_history ?? '—'}.</p>
     <ul>
       <li>Cuadro: sorteo oficial de la PDC del 30 de noviembre de 2026 (<code>manual/draw_2026-27.csv</code>).</li>
       <li>Resultados del Mundial en curso: Wikipedia (wikitext de la página de la edición), varias veces al día con GitHub Actions. Si falla, se corrigen a mano en <code>data/results.json</code>.</li>
-      <li>Histórico: CSV propios en <code>manual/matches/</code>, Mundiales anteriores desde Wikipedia y, si lo activas y sus términos lo permiten, tablas de resultados por jugador (por ejemplo dartsdatabase.co.uk). Siempre se respeta robots.txt, con pausas entre peticiones y caché.</li>
+      <li>Histórico: cuadros con marcador y media de cada jugador de Wikipedia (licencia CC BY-SA): todos los Mundiales desde 2008 y, desde 2015, los majors televisados, el European Tour y las World Series. Más los CSV propios de <code>manual/matches/</code>. Los Players Championships de suelo no tienen cuadros públicos reutilizables. Siempre se respeta robots.txt, con pausas entre peticiones y caché.</li>
     </ul>
     ${meta.results_status ? `<p class="muted">Última comprobación de resultados: ${esc(meta.results_check_utc)}. ${esc(meta.results_status)}</p>` : ''}
     <div class="notice">Son estimaciones de un modelo, no garantías. Los dardos tienen mucha varianza: un favorito del 80% pierde uno de cada cinco partidos.</div>

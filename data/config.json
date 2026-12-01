@@ -109,7 +109,7 @@
   "history": {
     "from_year": 2015,
     "worlds_from_year": 2008,
-    "recency_half_life_days": 180,
+    "recency_half_life_days": 540,
     "recency_floor_weight": 0.05,
     "prior_matches": 3
   },
@@ -122,9 +122,9 @@
     "checkout_ref": 40,
     "base_hold_at_85": 0.545,
     "base_hold_slope": 0.0085,
-    "form_weight": 0.3,
+    "form_weight": 0,
     "day_sd": 2.2,
-    "pressure_logit_scale": 4,
+    "pressure_logit_scale": 1,
     "pressure_weight_by_round": {
       "R1": 0.25,
       "R2": 0.35,
@@ -146,6 +146,26 @@
       "qualifier_avg": 88.0,
       "checkout_pct": 38.5,
       "nine_per_leg": 0.00025
+    },
+    "calibration": {
+      "date": "2026-12-01",
+      "method": "Mundiales 2016-2026 (996 partidos) predichos con datos anteriores a cada Mundial; rejilla sobre vida media de recencia, peso de la media, forma del día, forma reciente y escala de presión.",
+      "before": {
+        "logloss": 0.597,
+        "brier": 0.2054,
+        "accuracy": 0.685
+      },
+      "after": {
+        "logloss": 0.5842,
+        "brier": 0.1997,
+        "accuracy": 0.7
+      },
+      "findings": [
+        "La recencia óptima es una vida media de unos 540 días (antes 180).",
+        "La forma de los últimos 3 meses no aporta: su peso óptimo es 0.",
+        "El índice de presión no mejora las predicciones con ninguna intensidad; queda con efecto suave y desactivado por defecto.",
+        "Un peso mayor por punto de media acierta algo más el ganador pero predice partidos demasiado cortos (4,1 sets frente a 4,7 reales); se mantiene 0,09, que reproduce bien la duración real."
+      ]
     }
   }
 }

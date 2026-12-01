@@ -47,7 +47,7 @@ async function load() {
   const ctx = {
     cfg, playersJson, players: playersJson.players, byId, draw, results, odds: oddsJson, predictions, h2h: h2hJson,
     backtest, meta, bracket: br, profiles, predFresh,
-    pressure: store.get('oche-pressure', '1') === '1',
+    pressure: store.get('oche-pressure', '0') === '1',
     _live: new Map(), _tourn: {}, _sub: new Map(), _value: new Map(),
     prof(id) { return profiles[id] || (profiles[id] = unknownProfile(id, cfg, byId[id]?.category)); },
     variant() { return this.pressure ? 'with' : 'without'; },

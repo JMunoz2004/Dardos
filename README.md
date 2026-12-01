@@ -72,7 +72,7 @@ schemas/                 JSON Schema de cada archivo
 | 11–31 dic y 1–3 ene | 16:45 | 17:45 | Resultados tras la sesión de tarde |
 | 11–31 dic y 1–3 ene | 23:50 | 00:50 | Resultados tras la sesión de noche |
 | 12 dic – 4 ene | 07:15 | 08:15 | Repaso por si algo llegó tarde |
-| Todos los lunes | 04:00 | 05:00 | Histórico completo, estadísticas y backtest |
+| Lunes y jueves | 04:00 | 05:00 | Histórico completo, estadísticas y backtest |
 | Cada push a `main` | — | — | Recalcula predicciones y vuelve a publicar |
 
 En cada ejecución: descarga, reconstruye las estadísticas, recalcula las predicciones, **valida** todo y solo hace commit si hay cambios. Si la validación falla, restaura los datos anteriores, no publica y el workflow sale en rojo para que te enteres.
@@ -102,20 +102,16 @@ Abrir `index.html` con doble clic no funciona: el navegador bloquea la lectura d
 
 | Fuente | Para qué | Estado |
 |---|---|---|
-| `manual/matches/*.csv` | Histórico con todas las estadísticas | Siempre activa; la más fiable |
-| Wikipedia (wikitext de cada página, `?action=raw`) | Mundiales anteriores y resultados en directo | Activa. Lee las plantillas de cuadro (`RDn-teamNN` / `RDn-scoreNN`) |
-| Tablas de resultados por jugador (p. ej. dartsdatabase.co.uk) | Partidos de todo el circuito con medias | **Desactivada** hasta que revises sus términos y rellenes los identificadores |
+| Wikipedia, páginas de cada torneo (`/wiki/<título>?action=raw`, licencia CC BY-SA) | Mundiales desde 2008; majors televisados, European Tour y World Series desde 2015: marcador y media de cada jugador | Activa. Unos 10.000 partidos de 237 torneos |
+| Wikipedia, página del Mundial en curso | Resultados en directo | Activa |
+| `manual/matches/*.csv` | Cualquier partido con todas sus estadísticas (checkout %, 180s, dardos de partido…) | Siempre activa; la más completa si la rellenas |
+| dartsdatabase.co.uk | — | **Desactivada**: responde 403 a las descargas automáticas (comprobado el 01/12/2026). No se intenta saltar el bloqueo |
 
-Las descargas respetan `robots.txt`, esperan 4 s entre peticiones al mismo dominio y guardan caché en `.cache/`.
+Los Players Championships (torneos de suelo) no tienen cuadros públicos reutilizables, así que en el índice de presión el European Tour hace de referencia de «presión baja». Wikipedia solo da marcador y media: el checkout %, los 180s y los dardos de partido usan valores medios del circuito salvo que los añadas por CSV.
 
-**Importante, sobre la verificación:** desde el entorno donde se escribió este código no había acceso a esas webs, así que los lectores de Wikipedia y de tablas HTML **no se han probado contra las páginas reales**. Están hechos a la defensiva: si no reconocen nada, no tocan los datos y dejan el aviso en `data/meta.json` y en el log del workflow. Revisa el log de la primera ejecución. Si no carga partidos, el plan B es el CSV.
+Las descargas respetan `robots.txt` (por eso se usa `/wiki/…?action=raw` y no la API `/w/api.php`, que está bloqueada), esperan 4 s entre peticiones al mismo dominio y guardan caché en `.cache/`. Si una fuente falla, se conservan los datos anteriores y el aviso queda en `data/meta.json` y en el log del workflow.
 
-### Activar las tablas por jugador
-1. Comprueba los términos de uso de la web.
-2. En `manual/sources.json` pon `"enabled": true` en `player_tables` y ajusta `url_template` a la URL real de la página de resultados de un jugador, con `{key}` donde va su identificador.
-3. Rellena la columna `dartsdatabase_key` de `manual/players_meta.csv`.
-
-El lector detecta las columnas por el texto de la cabecera (fecha, torneo, rival, resultado, media…).
+**Diagnóstico:** el workflow «Sondeo de fuente (diagnóstico)» descarga unas URLs desde GitHub y muestra su estructura, útil si Wikipedia cambia de formato.
 
 ### Cargar el histórico desde CSV
 Copia `manual/plantillas/matches_template.csv` a `manual/matches/mis_partidos.csv` y añade una fila por partido. Solo son obligatorias `date, p1, p2, score1, score2`, aunque cuantas más columnas rellenes, mejor sale el índice de presión:
@@ -128,7 +124,7 @@ Copia `manual/plantillas/matches_template.csv` a `manual/matches/mis_partidos.cs
 `manual/player_stats.csv` rellena los huecos de cualquier jugador. Ahora lleva **10 jugadores con valores de ejemplo aproximados** (columna `source = ejemplo`) para que la web funcione desde el primer día; la web los marca como «ejemplo». En cuanto el histórico real tenga al menos 5 partidos con media de un jugador, sus datos reales mandan. Si pones `source = override`, tus valores sustituyen a los calculados.
 
 ### Recencia
-Hay histórico desde 2015 (y Mundiales desde 2008), pero lo reciente pesa más: cada partido pierde la mitad de su peso cada 180 días, con un suelo del 5%. Se ajusta en `data/config.json → history`.
+Hay histórico desde 2015 (y Mundiales desde 2008), pero lo reciente pesa más: cada partido pierde la mitad de su peso cada 540 días (valor calibrado), con un suelo del 5%. Si un jugador tiene pocos partidos recientes, su nivel se acerca a la estimación por cabeza de serie o ranking (equivale a 3 partidos). Se ajusta en `data/config.json → history`.
 
 ---
 
@@ -212,6 +208,15 @@ Todos los parámetros están en `data/config.json → model` y se explican en la
 - `pressure_weight_by_round` y `pressure_decider_multiplier`: cuánto influye el índice de presión.
 - `pressure_shrinkage_k`: cuántos partidos hacen falta para fiarse del índice.
 
-Tras cambiarlos, el backtest (cada lunes, o a mano) te dice si el modelo mejora: menor Brier y log-loss es mejor.
+Tras cambiarlos, el backtest (lunes y jueves, o a mano) te dice si el modelo mejora: menor Brier y log-loss es mejor.
+
+### Calibración automática de parámetros
+El workflow **«Calibrar el modelo (diagnóstico)»** (pestaña Actions → Run workflow) reconstruye para cada Mundial desde 2016 las estadísticas con datos anteriores a él y prueba una rejilla de parámetros. Muestra en el log qué combinación predice mejor; no cambia nada por sí solo. En local: `python scripts/calibrate.py --half-lives 365 540`.
+
+Resultado de la calibración del 01/12/2026 (996 partidos de Mundial):
+- log-loss 0,597 → **0,584**, Brier 0,205 → **0,200**, acierto 68,5% → **70,0%**;
+- recencia óptima de unos 540 días; la forma de los últimos 3 meses no aporta (peso 0);
+- **el índice de presión no mejora las predicciones**, así que en la web viene desactivado por defecto (efecto suave si lo activas);
+- un peso por punto de media mayor que 0,09 acierta algo más al ganador, pero predice partidos demasiado cortos (4,1 sets frente a 4,7 reales) y estropearía los mercados de sets y legs, así que se mantiene 0,09.
 
 Si el reglamento oficial de esta edición dice otra cosa sobre el set decisivo (dos legs de diferencia y muerte súbita a 5-5), cámbialo en `config.json → deciding_set`.
