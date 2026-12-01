@@ -28,6 +28,25 @@ bp = importlib.util.module_from_spec(_spec)
 _spec.loader.exec_module(bp)
 
 
+def fetch_source(src: str, f: Fetcher, cfg: dict, args) -> list[dict] | None:
+    """Devuelve partidos [{p1, p2, score, avg}] o None si la fuente no responde.
+    Para añadir una fuente nueva, añade su rama aquí y su nombre en config.json → results_sources."""
+    if src == "wikipedia":
+        title = args.page or wikipedia.page_title(int(cfg["final_date"][:4]))
+        wt = wikipedia.fetch_wikitext(f, title, max_age_hours=0.2)
+        return None if not wt else wikipedia.parse_brackets(wt)
+    if src == "csv":
+        # plan B manual: manual/resultados_mundial.csv con columnas p1,p2,score1,score2[,avg1,avg2]
+        from lib.common import read_csv, slugify, to_float, to_int
+        rows = read_csv(MANUAL / "resultados_mundial.csv")
+        if not rows:
+            return None
+        return [{"p1": slugify(r["p1"]), "p2": slugify(r["p2"]), "score": [to_int(r["score1"]), to_int(r["score2"])],
+                 "avg": [to_float(r.get("avg1")), to_float(r.get("avg2"))]} for r in rows if r.get("p1")]
+    log(f"fuente desconocida en results_sources: {src}")
+    return None
+
+
 def valid_score(score, best_of):
     need = (best_of + 1) // 2
     return max(score) == need and min(score) < need
@@ -45,14 +64,21 @@ def main():
     aliases = {k: v for k, v in (read_json(MANUAL / "sources.json", {}).get("aliases") or {}).items() if k != "comment"}
     bo = {r["id"]: r["best_of_sets"] for r in cfg["rounds"]}
 
-    title = args.page or wikipedia.page_title(int(cfg["final_date"][:4]))
+    sources = cfg.get("results_sources") or ["wikipedia"]
     f = Fetcher()
-    wt = wikipedia.fetch_wikitext(f, title, max_age_hours=0.2)
-    if not wt:
-        touch_meta(results_check_utc=now_utc(), results_status=f"sin respuesta de Wikipedia ({title})")
-        log("No se pudo descargar la página; results.json no se toca")
+    found, used, tried = None, None, []
+    for src in sources:  # por orden de prioridad; la primera que responda manda
+        rows = fetch_source(src, f, cfg, args)
+        tried.append(f"{src}: {'sin respuesta' if rows is None else f'{len(rows)} partidos'}")
+        if rows is not None:
+            found, used = rows, src
+            break
+    if found is None:
+        msg = "Ninguna fuente de resultados ha respondido (" + "; ".join(tried) + "). results.json no se modifica."
+        print(f"::warning title=Resultados del Mundial::{msg}")
+        touch_meta(results_check_utc=now_utc(), results_status=msg, results_errors=f.errors[-10:])
+        log(msg)
         return
-    found = wikipedia.parse_brackets(wt)
     by_pair = {}
     for m in found:
         p1, p2 = aliases.get(m["p1"], m["p1"]), aliases.get(m["p2"], m["p2"])
@@ -78,7 +104,7 @@ def main():
                 log(f"{mid}: marcador {score} no válido para mejor de {bo[rnd]}; se ignora")
                 continue
             entry = dict(cur or {})
-            entry.update({"score": score, "source": "wikipedia"})
+            entry.update({"score": score, "source": used})
             stats = entry.get("stats") or {"a": {}, "b": {}}
             if avg[0]:
                 stats.setdefault("a", {})["avg"] = avg[0]
@@ -99,7 +125,7 @@ def main():
         results["updated_utc"] = now_utc()
     changed = write_json(DATA / "results.json", results, schema="results")
     touch_meta(results_check_utc=now_utc(),
-               results_status=f"ok: {len(found)} partidos leídos en Wikipedia, {added} nuevos/actualizados",
+               results_status=f"ok ({used}): {len(found)} partidos leídos, {added} nuevos o actualizados. " + "; ".join(tried),
                results_errors=f.errors[-10:])
     log("results.json", "actualizado" if changed else "sin cambios", f"(+{added})")
 

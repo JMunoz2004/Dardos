@@ -102,6 +102,10 @@
     "semis": "19:30",
     "final": "20:00"
   },
+  "results_sources": [
+    "wikipedia",
+    "csv"
+  ],
   "sources_checked": [
     "https://www.pdc.tv/news/2026/november/30/littler-to-play-kist-at-paddy-power-world-darts-championship",
     "https://www.alexandrapalace.com/blog/all-you-need-to-know-world-darts-championship/"
