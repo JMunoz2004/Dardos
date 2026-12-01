@@ -172,7 +172,10 @@ def fetch(url: str, want_stats: set[str] | None = None, max_stats: int = 20, tim
                 page.goto(f"https://www.flashscore.es/partido/{row['id']}/#/resumen-del-partido/estadisticas-del-partido/0",
                           wait_until="domcontentloaded", timeout=timeout_ms)
                 page.wait_for_selector('[data-testid="wcl-statistics"], .stat__row', timeout=20000)
-                st = parse_stats(page.evaluate(EXTRACT_STATS_JS))
+                raw_st = page.evaluate(EXTRACT_STATS_JS)
+                if os.environ.get("FS_DEBUG") and done == 0:
+                    log("DEBUG stats:", raw_st)
+                st = parse_stats(raw_st)
                 if st["a"]:
                     row["stats"] = st
                     row["avg"] = [st["a"].get("avg"), st["b"].get("avg")]
