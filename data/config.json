@@ -1,0 +1,150 @@
+{
+  "edition": "2026/27",
+  "name": "Paddy Power World Darts Championship 2026/27",
+  "venue": "Alexandra Palace (Great Hall), Londres",
+  "start": "2026-12-11",
+  "final_date": "2027-01-03",
+  "timezone_note": "Horas en UTC (Londres = UTC en invierno; España = UTC+1)",
+  "field": {
+    "players": 128,
+    "seeds": 32,
+    "ranked_unseeded": "33-64",
+    "qualifiers": 64
+  },
+  "rounds": [
+    {
+      "id": "R1",
+      "name": "Primera ronda",
+      "short": "1R",
+      "best_of_sets": 5,
+      "dates": [
+        "2026-12-11",
+        "2026-12-19"
+      ]
+    },
+    {
+      "id": "R2",
+      "name": "Segunda ronda",
+      "short": "2R",
+      "best_of_sets": 5,
+      "dates": [
+        "2026-12-20",
+        "2026-12-23"
+      ]
+    },
+    {
+      "id": "R3",
+      "name": "Tercera ronda",
+      "short": "3R",
+      "best_of_sets": 7,
+      "dates": [
+        "2026-12-27",
+        "2026-12-29"
+      ]
+    },
+    {
+      "id": "R4",
+      "name": "Cuarta ronda",
+      "short": "4R",
+      "best_of_sets": 7,
+      "dates": [
+        "2026-12-29",
+        "2026-12-30"
+      ]
+    },
+    {
+      "id": "QF",
+      "name": "Cuartos de final",
+      "short": "QF",
+      "best_of_sets": 9,
+      "dates": [
+        "2027-01-01",
+        "2027-01-01"
+      ]
+    },
+    {
+      "id": "SF",
+      "name": "Semifinales",
+      "short": "SF",
+      "best_of_sets": 11,
+      "dates": [
+        "2027-01-02",
+        "2027-01-02"
+      ]
+    },
+    {
+      "id": "F",
+      "name": "Final",
+      "short": "F",
+      "best_of_sets": 13,
+      "dates": [
+        "2027-01-03",
+        "2027-01-03"
+      ]
+    }
+  ],
+  "set": {
+    "best_of_legs": 5
+  },
+  "deciding_set": {
+    "two_clear_legs": true,
+    "sudden_death_at": 5,
+    "note": "Set decisivo: hay que ganar por dos legs de diferencia; a 5-5 se juega un leg de muerte súbita (bull-up para el saque). VERIFICAR con el reglamento oficial de la edición."
+  },
+  "throw": {
+    "first": "bull",
+    "alternate_legs": true,
+    "alternate_sets": true
+  },
+  "sessions_utc": {
+    "afternoon": "12:30",
+    "evening": "19:00",
+    "semis": "19:30",
+    "final": "20:00"
+  },
+  "sources_checked": [
+    "https://www.pdc.tv/news/2026/november/30/littler-to-play-kist-at-paddy-power-world-darts-championship",
+    "https://www.alexandrapalace.com/blog/all-you-need-to-know-world-darts-championship/"
+  ],
+  "history": {
+    "from_year": 2015,
+    "worlds_from_year": 2008,
+    "recency_half_life_days": 180,
+    "recency_floor_weight": 0.05
+  },
+  "model": {
+    "simulations": 10000,
+    "tournament_simulations": 20000,
+    "seed": 2027,
+    "beta_avg": 0.09,
+    "checkout_weight": 0.25,
+    "checkout_ref": 40,
+    "base_hold_at_85": 0.545,
+    "base_hold_slope": 0.0085,
+    "form_weight": 0.3,
+    "day_sd": 2.2,
+    "pressure_logit_scale": 4,
+    "pressure_weight_by_round": {
+      "R1": 0.25,
+      "R2": 0.35,
+      "R3": 0.5,
+      "R4": 0.6,
+      "QF": 0.8,
+      "SF": 0.9,
+      "F": 1.0
+    },
+    "pressure_decider_multiplier": 1.6,
+    "pressure_shrinkage_k": 40,
+    "s180_dispersion": 6,
+    "avg_sd_k": 17,
+    "value_threshold_ev": 0.05,
+    "priors": {
+      "seed_top_avg": 98.5,
+      "seed_bottom_avg": 92.5,
+      "ranked_avg": 91.5,
+      "qualifier_avg": 88.0,
+      "checkout_pct": 38.5,
+      "nine_per_leg": 0.00025
+    }
+  }
+}

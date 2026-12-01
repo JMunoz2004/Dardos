@@ -1,0 +1,3664 @@
+{
+  "generated_utc": "2026-11-30T23:54:28Z",
+  "reference_date": "2026-12-01",
+  "n_matches_history": 4,
+  "players": [
+    {
+      "id": "luke-littler",
+      "name": "Luke Littler",
+      "country": "ENG",
+      "nickname": "The Nuke",
+      "oom_rank": 1,
+      "seed": 1,
+      "category": "seed",
+      "data_quality": "ejemplo",
+      "stats": {
+        "avg": {
+          "weighted": 99.2,
+          "all": 99.6,
+          "m3": 98.9,
+          "m6": 99.2,
+          "m12": 100.1,
+          "worlds": 103.4,
+          "sets": 101.8
+        },
+        "first9": 111.4,
+        "checkout_pct": 41.8,
+        "doubles_pct": 41.0,
+        "per_leg": {
+          "s180": 0.41,
+          "s140": 0.53,
+          "s100": 0.72
+        },
+        "highest_co": 170,
+        "co_100plus": 390,
+        "co_170": 12,
+        "bull_finishes": 64,
+        "hold_pct": 71.0,
+        "break_pct": 41.5,
+        "legs_12_or_less": 1290,
+        "nine_darters": 6,
+        "legs_played": 6500,
+        "legs_won": 4320,
+        "matches": 520,
+        "source": "ejemplo"
+      },
+      "form": {
+        "last10": [
+          "W",
+          "W",
+          "L",
+          "W"
+        ],
+        "trend_avg_3m": -1.2
+      },
+      "series": [
+        {
+          "month": "2023-12",
+          "avg": 106.1,
+          "co_pct": null,
+          "n": 1
+        }
+      ],
+      "worlds_history": [
+        {
+          "year": 2026,
+          "reached": "Campeón",
+          "matches": [
+            {
+              "round": "F",
+              "opp": "gian-van-veen",
+              "score": [
+                7,
+                1
+              ],
+              "won": true,
+              "avg": null
+            }
+          ]
+        },
+        {
+          "year": 2025,
+          "reached": "Campeón",
+          "matches": [
+            {
+              "round": "F",
+              "opp": "michael-van-gerwen",
+              "score": [
+                7,
+                3
+              ],
+              "won": true,
+              "avg": null
+            }
+          ]
+        },
+        {
+          "year": 2024,
+          "reached": "F",
+          "matches": [
+            {
+              "round": "R1",
+              "opp": "christian-kist",
+              "score": [
+                3,
+                0
+              ],
+              "won": true,
+              "avg": 106.12
+            },
+            {
+              "round": "F",
+              "opp": "luke-humphries",
+              "score": [
+                4,
+                7
+              ],
+              "won": false,
+              "avg": null
+            }
+          ]
+        }
+      ],
+      "pressure": {
+        "index": 0.0198,
+        "raw": 0.03,
+        "shrink": 0.661,
+        "n_high": 78,
+        "components": {},
+        "high_low": null,
+        "note": "Valor cargado a mano (ejemplo)."
+      }
+    },
+    {
+      "id": "gian-van-veen",
+      "name": "Gian van Veen",
+      "country": "NED",
+      "nickname": "The Giant",
+      "oom_rank": 2,
+      "seed": 2,
+      "category": "seed",
+      "data_quality": "ejemplo",
+      "stats": {
+        "avg": {
+          "weighted": 98.4,
+          "all": 97.8,
+          "m3": 98.6,
+          "m6": 98.4,
+          "m12": 98.0,
+          "worlds": 99.6,
+          "sets": 98.3
+        },
+        "first9": 108.2,
+        "checkout_pct": 41.0,
+        "doubles_pct": 40.2,
+        "per_leg": {
+          "s180": 0.33,
+          "s140": 0.5,
+          "s100": 0.71
+        },
+        "highest_co": 170,
+        "co_100plus": 300,
+        "co_170": 7,
+        "bull_finishes": 48,
+        "hold_pct": 68.5,
+        "break_pct": 37.0,
+        "legs_12_or_less": 1000,
+        "nine_darters": 3,
+        "legs_played": 5600,
+        "legs_won": 3450,
+        "matches": 460,
+        "source": "ejemplo"
+      },
+      "form": {
+        "last10": [
+          "L"
+        ],
+        "trend_avg_3m": 0.6
+      },
+      "series": [],
+      "worlds_history": [
+        {
+          "year": 2026,
+          "reached": "F",
+          "matches": [
+            {
+              "round": "F",
+              "opp": "luke-littler",
+              "score": [
+                1,
+                7
+              ],
+              "won": false,
+              "avg": null
+            }
+          ]
+        }
+      ],
+      "pressure": {
+        "index": 0.0061,
+        "raw": 0.012,
+        "shrink": 0.512,
+        "n_high": 42,
+        "components": {},
+        "high_low": null,
+        "note": "Valor cargado a mano (ejemplo)."
+      }
+    },
+    {
+      "id": "gerwyn-price",
+      "name": "Gerwyn Price",
+      "country": "WAL",
+      "nickname": "The Iceman",
+      "oom_rank": 3,
+      "seed": 3,
+      "category": "seed",
+      "data_quality": "ejemplo",
+      "stats": {
+        "avg": {
+          "weighted": 96.2,
+          "all": 96.4,
+          "m3": 96.0,
+          "m6": 96.2,
+          "m12": 96.6,
+          "worlds": 97.0,
+          "sets": 97.1
+        },
+        "first9": 106.5,
+        "checkout_pct": 40.2,
+        "doubles_pct": 39.5,
+        "per_leg": {
+          "s180": 0.32,
+          "s140": 0.49,
+          "s100": 0.7
+        },
+        "highest_co": 170,
+        "co_100plus": 410,
+        "co_170": 10,
+        "bull_finishes": 70,
+        "hold_pct": 67.0,
+        "break_pct": 35.0,
+        "legs_12_or_less": 1150,
+        "nine_darters": 4,
+        "legs_played": 9000,
+        "legs_won": 5250,
+        "matches": 720,
+        "source": "ejemplo"
+      },
+      "form": {
+        "last10": [],
+        "trend_avg_3m": -0.6
+      },
+      "series": [],
+      "worlds_history": [],
+      "pressure": {
+        "index": 0.0035,
+        "raw": 0.005,
+        "shrink": 0.706,
+        "n_high": 96,
+        "components": {},
+        "high_low": null,
+        "note": "Valor cargado a mano (ejemplo)."
+      }
+    },
+    {
+      "id": "luke-humphries",
+      "name": "Luke Humphries",
+      "country": "ENG",
+      "nickname": "Cool Hand",
+      "oom_rank": 4,
+      "seed": 4,
+      "category": "seed",
+      "data_quality": "ejemplo",
+      "stats": {
+        "avg": {
+          "weighted": 97.3,
+          "all": 97.6,
+          "m3": 97.0,
+          "m6": 97.3,
+          "m12": 97.5,
+          "worlds": 99.1,
+          "sets": 98.2
+        },
+        "first9": 107.6,
+        "checkout_pct": 42.0,
+        "doubles_pct": 41.3,
+        "per_leg": {
+          "s180": 0.3,
+          "s140": 0.5,
+          "s100": 0.71
+        },
+        "highest_co": 170,
+        "co_100plus": 420,
+        "co_170": 9,
+        "bull_finishes": 72,
+        "hold_pct": 68.0,
+        "break_pct": 37.5,
+        "legs_12_or_less": 1260,
+        "nine_darters": 4,
+        "legs_played": 9400,
+        "legs_won": 5600,
+        "matches": 760,
+        "source": "ejemplo"
+      },
+      "form": {
+        "last10": [
+          "W"
+        ],
+        "trend_avg_3m": -0.5
+      },
+      "series": [],
+      "worlds_history": [
+        {
+          "year": 2024,
+          "reached": "Campeón",
+          "matches": [
+            {
+              "round": "F",
+              "opp": "luke-littler",
+              "score": [
+                7,
+                4
+              ],
+              "won": true,
+              "avg": null
+            }
+          ]
+        }
+      ],
+      "pressure": {
+        "index": 0.0152,
+        "raw": 0.022,
+        "shrink": 0.692,
+        "n_high": 90,
+        "components": {},
+        "high_low": null,
+        "note": "Valor cargado a mano (ejemplo)."
+      }
+    },
+    {
+      "id": "jonny-clayton",
+      "name": "Jonny Clayton",
+      "country": "WAL",
+      "nickname": "The Ferret",
+      "oom_rank": 5,
+      "seed": 5,
+      "category": "seed",
+      "data_quality": "ejemplo",
+      "stats": {
+        "avg": {
+          "weighted": 95.4,
+          "all": 95.6,
+          "m3": 95.2,
+          "m6": 95.4,
+          "m12": 95.7,
+          "worlds": 95.0,
+          "sets": 95.9
+        },
+        "first9": 105.0,
+        "checkout_pct": 41.0,
+        "doubles_pct": 40.0,
+        "per_leg": {
+          "s180": 0.27,
+          "s140": 0.48,
+          "s100": 0.7
+        },
+        "highest_co": 170,
+        "co_100plus": 380,
+        "co_170": 7,
+        "bull_finishes": 66,
+        "hold_pct": 66.0,
+        "break_pct": 34.0,
+        "legs_12_or_less": 980,
+        "nine_darters": 2,
+        "legs_played": 9100,
+        "legs_won": 5150,
+        "matches": 740,
+        "source": "ejemplo"
+      },
+      "form": {
+        "last10": [],
+        "trend_avg_3m": -0.5
+      },
+      "series": [],
+      "worlds_history": [],
+      "pressure": {
+        "index": -0.0025,
+        "raw": -0.004,
+        "shrink": 0.636,
+        "n_high": 70,
+        "components": {},
+        "high_low": null,
+        "note": "Valor cargado a mano (ejemplo)."
+      }
+    },
+    {
+      "id": "michael-van-gerwen",
+      "name": "Michael van Gerwen",
+      "country": "NED",
+      "nickname": "Mighty Mike",
+      "oom_rank": 6,
+      "seed": 6,
+      "category": "seed",
+      "data_quality": "ejemplo",
+      "stats": {
+        "avg": {
+          "weighted": 95.3,
+          "all": 95.9,
+          "m3": 94.8,
+          "m6": 95.3,
+          "m12": 95.8,
+          "worlds": 98.6,
+          "sets": 97.2
+        },
+        "first9": 106.4,
+        "checkout_pct": 39.8,
+        "doubles_pct": 38.9,
+        "per_leg": {
+          "s180": 0.31,
+          "s140": 0.49,
+          "s100": 0.7
+        },
+        "highest_co": 170,
+        "co_100plus": 520,
+        "co_170": 16,
+        "bull_finishes": 80,
+        "hold_pct": 66.5,
+        "break_pct": 35.0,
+        "legs_12_or_less": 1400,
+        "nine_darters": 8,
+        "legs_played": 12000,
+        "legs_won": 7000,
+        "matches": 960,
+        "source": "ejemplo"
+      },
+      "form": {
+        "last10": [
+          "L"
+        ],
+        "trend_avg_3m": -1.0
+      },
+      "series": [],
+      "worlds_history": [
+        {
+          "year": 2025,
+          "reached": "F",
+          "matches": [
+            {
+              "round": "F",
+              "opp": "luke-littler",
+              "score": [
+                3,
+                7
+              ],
+              "won": false,
+              "avg": null
+            }
+          ]
+        }
+      ],
+      "pressure": {
+        "index": 0.0156,
+        "raw": 0.02,
+        "shrink": 0.778,
+        "n_high": 140,
+        "components": {},
+        "high_low": null,
+        "note": "Valor cargado a mano (ejemplo)."
+      }
+    },
+    {
+      "id": "ross-smith",
+      "name": "Ross Smith",
+      "country": "ENG",
+      "nickname": "Smudger",
+      "oom_rank": 7,
+      "seed": 7,
+      "category": "seed",
+      "data_quality": "sin datos",
+      "stats": null,
+      "form": {
+        "last10": [],
+        "trend_avg_3m": null
+      },
+      "series": [],
+      "worlds_history": [],
+      "pressure": {
+        "index": 0.0,
+        "raw": 0.0,
+        "n_high": 0,
+        "components": {},
+        "high_low": null,
+        "note": "Sin muestra suficiente: índice neutro (0)."
+      }
+    },
+    {
+      "id": "james-wade",
+      "name": "James Wade",
+      "country": "ENG",
+      "nickname": "The Machine",
+      "oom_rank": 8,
+      "seed": 8,
+      "category": "seed",
+      "data_quality": "ejemplo",
+      "stats": {
+        "avg": {
+          "weighted": 92.7,
+          "all": 92.8,
+          "m3": 92.5,
+          "m6": 92.7,
+          "m12": 92.9,
+          "worlds": 93.6,
+          "sets": 93.5
+        },
+        "first9": 101.2,
+        "checkout_pct": 42.3,
+        "doubles_pct": 41.8,
+        "per_leg": {
+          "s180": 0.18,
+          "s140": 0.44,
+          "s100": 0.7
+        },
+        "highest_co": 170,
+        "co_100plus": 360,
+        "co_170": 6,
+        "bull_finishes": 58,
+        "hold_pct": 63.0,
+        "break_pct": 31.0,
+        "legs_12_or_less": 700,
+        "nine_darters": 1,
+        "legs_played": 12500,
+        "legs_won": 6700,
+        "matches": 1000,
+        "source": "ejemplo"
+      },
+      "form": {
+        "last10": [],
+        "trend_avg_3m": -0.4
+      },
+      "series": [],
+      "worlds_history": [],
+      "pressure": {
+        "index": 0.0075,
+        "raw": 0.01,
+        "shrink": 0.75,
+        "n_high": 120,
+        "components": {},
+        "high_low": null,
+        "note": "Valor cargado a mano (ejemplo)."
+      }
+    },
+    {
+      "id": "nathan-aspinall",
+      "name": "Nathan Aspinall",
+      "country": "ENG",
+      "nickname": "The Asp",
+      "oom_rank": 9,
+      "seed": 9,
+      "category": "seed",
+      "data_quality": "sin datos",
+      "stats": null,
+      "form": {
+        "last10": [],
+        "trend_avg_3m": null
+      },
+      "series": [],
+      "worlds_history": [],
+      "pressure": {
+        "index": 0.0,
+        "raw": 0.0,
+        "n_high": 0,
+        "components": {},
+        "high_low": null,
+        "note": "Sin muestra suficiente: índice neutro (0)."
+      }
+    },
+    {
+      "id": "stephen-bunting",
+      "name": "Stephen Bunting",
+      "country": "ENG",
+      "nickname": "The Bullet",
+      "oom_rank": 10,
+      "seed": 10,
+      "category": "seed",
+      "data_quality": "ejemplo",
+      "stats": {
+        "avg": {
+          "weighted": 96.1,
+          "all": 96.0,
+          "m3": 96.3,
+          "m6": 96.1,
+          "m12": 95.9,
+          "worlds": 98.0,
+          "sets": 96.6
+        },
+        "first9": 105.6,
+        "checkout_pct": 40.6,
+        "doubles_pct": 39.9,
+        "per_leg": {
+          "s180": 0.26,
+          "s140": 0.48,
+          "s100": 0.71
+        },
+        "highest_co": 170,
+        "co_100plus": 350,
+        "co_170": 8,
+        "bull_finishes": 60,
+        "hold_pct": 66.0,
+        "break_pct": 34.5,
+        "legs_12_or_less": 980,
+        "nine_darters": 2,
+        "legs_played": 9600,
+        "legs_won": 5400,
+        "matches": 780,
+        "source": "ejemplo"
+      },
+      "form": {
+        "last10": [],
+        "trend_avg_3m": 0.4
+      },
+      "series": [],
+      "worlds_history": [],
+      "pressure": {
+        "index": 0.0036,
+        "raw": 0.006,
+        "shrink": 0.6,
+        "n_high": 60,
+        "components": {},
+        "high_low": null,
+        "note": "Valor cargado a mano (ejemplo)."
+      }
+    },
+    {
+      "id": "wessel-nijman",
+      "name": "Wessel Nijman",
+      "country": "NED",
+      "nickname": null,
+      "oom_rank": 11,
+      "seed": 11,
+      "category": "seed",
+      "data_quality": "sin datos",
+      "stats": null,
+      "form": {
+        "last10": [],
+        "trend_avg_3m": null
+      },
+      "series": [],
+      "worlds_history": [],
+      "pressure": {
+        "index": 0.0,
+        "raw": 0.0,
+        "n_high": 0,
+        "components": {},
+        "high_low": null,
+        "note": "Sin muestra suficiente: índice neutro (0)."
+      }
+    },
+    {
+      "id": "martin-schindler",
+      "name": "Martin Schindler",
+      "country": "GER",
+      "nickname": "The Wall",
+      "oom_rank": 12,
+      "seed": 12,
+      "category": "seed",
+      "data_quality": "sin datos",
+      "stats": null,
+      "form": {
+        "last10": [],
+        "trend_avg_3m": null
+      },
+      "series": [],
+      "worlds_history": [],
+      "pressure": {
+        "index": 0.0,
+        "raw": 0.0,
+        "n_high": 0,
+        "components": {},
+        "high_low": null,
+        "note": "Sin muestra suficiente: índice neutro (0)."
+      }
+    },
+    {
+      "id": "josh-rock",
+      "name": "Josh Rock",
+      "country": "NIR",
+      "nickname": "Rocky",
+      "oom_rank": 13,
+      "seed": 13,
+      "category": "seed",
+      "data_quality": "sin datos",
+      "stats": null,
+      "form": {
+        "last10": [],
+        "trend_avg_3m": null
+      },
+      "series": [],
+      "worlds_history": [],
+      "pressure": {
+        "index": 0.0,
+        "raw": 0.0,
+        "n_high": 0,
+        "components": {},
+        "high_low": null,
+        "note": "Sin muestra suficiente: índice neutro (0)."
+      }
+    },
+    {
+      "id": "ryan-searle",
+      "name": "Ryan Searle",
+      "country": "ENG",
+      "nickname": "Heavy Metal",
+      "oom_rank": 14,
+      "seed": 14,
+      "category": "seed",
+      "data_quality": "sin datos",
+      "stats": null,
+      "form": {
+        "last10": [],
+        "trend_avg_3m": null
+      },
+      "series": [],
+      "worlds_history": [],
+      "pressure": {
+        "index": 0.0,
+        "raw": 0.0,
+        "n_high": 0,
+        "components": {},
+        "high_low": null,
+        "note": "Sin muestra suficiente: índice neutro (0)."
+      }
+    },
+    {
+      "id": "danny-noppert",
+      "name": "Danny Noppert",
+      "country": "NED",
+      "nickname": "The Freeze",
+      "oom_rank": 15,
+      "seed": 15,
+      "category": "seed",
+      "data_quality": "sin datos",
+      "stats": null,
+      "form": {
+        "last10": [],
+        "trend_avg_3m": null
+      },
+      "series": [],
+      "worlds_history": [],
+      "pressure": {
+        "index": 0.0,
+        "raw": 0.0,
+        "n_high": 0,
+        "components": {},
+        "high_low": null,
+        "note": "Sin muestra suficiente: índice neutro (0)."
+      }
+    },
+    {
+      "id": "chris-dobey",
+      "name": "Chris Dobey",
+      "country": "ENG",
+      "nickname": "Hollywood",
+      "oom_rank": 16,
+      "seed": 16,
+      "category": "seed",
+      "data_quality": "sin datos",
+      "stats": null,
+      "form": {
+        "last10": [],
+        "trend_avg_3m": null
+      },
+      "series": [],
+      "worlds_history": [],
+      "pressure": {
+        "index": 0.0,
+        "raw": 0.0,
+        "n_high": 0,
+        "components": {},
+        "high_low": null,
+        "note": "Sin muestra suficiente: índice neutro (0)."
+      }
+    },
+    {
+      "id": "kevin-doets",
+      "name": "Kevin Doets",
+      "country": "NED",
+      "nickname": null,
+      "oom_rank": 17,
+      "seed": 17,
+      "category": "seed",
+      "data_quality": "sin datos",
+      "stats": null,
+      "form": {
+        "last10": [],
+        "trend_avg_3m": null
+      },
+      "series": [],
+      "worlds_history": [],
+      "pressure": {
+        "index": 0.0,
+        "raw": 0.0,
+        "n_high": 0,
+        "components": {},
+        "high_low": null,
+        "note": "Sin muestra suficiente: índice neutro (0)."
+      }
+    },
+    {
+      "id": "gary-anderson",
+      "name": "Gary Anderson",
+      "country": "SCO",
+      "nickname": "The Flying Scotsman",
+      "oom_rank": 18,
+      "seed": 18,
+      "category": "seed",
+      "data_quality": "sin datos",
+      "stats": null,
+      "form": {
+        "last10": [],
+        "trend_avg_3m": null
+      },
+      "series": [],
+      "worlds_history": [],
+      "pressure": {
+        "index": 0.0,
+        "raw": 0.0,
+        "n_high": 0,
+        "components": {},
+        "high_low": null,
+        "note": "Sin muestra suficiente: índice neutro (0)."
+      }
+    },
+    {
+      "id": "luke-woodhouse",
+      "name": "Luke Woodhouse",
+      "country": "ENG",
+      "nickname": null,
+      "oom_rank": 19,
+      "seed": 19,
+      "category": "seed",
+      "data_quality": "sin datos",
+      "stats": null,
+      "form": {
+        "last10": [],
+        "trend_avg_3m": null
+      },
+      "series": [],
+      "worlds_history": [],
+      "pressure": {
+        "index": 0.0,
+        "raw": 0.0,
+        "n_high": 0,
+        "components": {},
+        "high_low": null,
+        "note": "Sin muestra suficiente: índice neutro (0)."
+      }
+    },
+    {
+      "id": "jermaine-wattimena",
+      "name": "Jermaine Wattimena",
+      "country": "NED",
+      "nickname": "The Machine Gun",
+      "oom_rank": 20,
+      "seed": 20,
+      "category": "seed",
+      "data_quality": "sin datos",
+      "stats": null,
+      "form": {
+        "last10": [],
+        "trend_avg_3m": null
+      },
+      "series": [],
+      "worlds_history": [],
+      "pressure": {
+        "index": 0.0,
+        "raw": 0.0,
+        "n_high": 0,
+        "components": {},
+        "high_low": null,
+        "note": "Sin muestra suficiente: índice neutro (0)."
+      }
+    },
+    {
+      "id": "krzysztof-ratajski",
+      "name": "Krzysztof Ratajski",
+      "country": "POL",
+      "nickname": "The Polish Eagle",
+      "oom_rank": 21,
+      "seed": 21,
+      "category": "seed",
+      "data_quality": "sin datos",
+      "stats": null,
+      "form": {
+        "last10": [],
+        "trend_avg_3m": null
+      },
+      "series": [],
+      "worlds_history": [],
+      "pressure": {
+        "index": 0.0,
+        "raw": 0.0,
+        "n_high": 0,
+        "components": {},
+        "high_low": null,
+        "note": "Sin muestra suficiente: índice neutro (0)."
+      }
+    },
+    {
+      "id": "damon-heta",
+      "name": "Damon Heta",
+      "country": "AUS",
+      "nickname": "The Heat",
+      "oom_rank": 22,
+      "seed": 22,
+      "category": "seed",
+      "data_quality": "sin datos",
+      "stats": null,
+      "form": {
+        "last10": [],
+        "trend_avg_3m": null
+      },
+      "series": [],
+      "worlds_history": [],
+      "pressure": {
+        "index": 0.0,
+        "raw": 0.0,
+        "n_high": 0,
+        "components": {},
+        "high_low": null,
+        "note": "Sin muestra suficiente: índice neutro (0)."
+      }
+    },
+    {
+      "id": "dirk-van-duijvenbode",
+      "name": "Dirk van Duijvenbode",
+      "country": "NED",
+      "nickname": "Aubergenius",
+      "oom_rank": 23,
+      "seed": 23,
+      "category": "seed",
+      "data_quality": "sin datos",
+      "stats": null,
+      "form": {
+        "last10": [],
+        "trend_avg_3m": null
+      },
+      "series": [],
+      "worlds_history": [],
+      "pressure": {
+        "index": 0.0,
+        "raw": 0.0,
+        "n_high": 0,
+        "components": {},
+        "high_low": null,
+        "note": "Sin muestra suficiente: índice neutro (0)."
+      }
+    },
+    {
+      "id": "rob-cross",
+      "name": "Rob Cross",
+      "country": "ENG",
+      "nickname": "Voltage",
+      "oom_rank": 24,
+      "seed": 24,
+      "category": "seed",
+      "data_quality": "sin datos",
+      "stats": null,
+      "form": {
+        "last10": [],
+        "trend_avg_3m": null
+      },
+      "series": [],
+      "worlds_history": [],
+      "pressure": {
+        "index": 0.0,
+        "raw": 0.0,
+        "n_high": 0,
+        "components": {},
+        "high_low": null,
+        "note": "Sin muestra suficiente: índice neutro (0)."
+      }
+    },
+    {
+      "id": "cameron-menzies",
+      "name": "Cameron Menzies",
+      "country": "SCO",
+      "nickname": null,
+      "oom_rank": 25,
+      "seed": 25,
+      "category": "seed",
+      "data_quality": "sin datos",
+      "stats": null,
+      "form": {
+        "last10": [],
+        "trend_avg_3m": null
+      },
+      "series": [],
+      "worlds_history": [],
+      "pressure": {
+        "index": 0.0,
+        "raw": 0.0,
+        "n_high": 0,
+        "components": {},
+        "high_low": null,
+        "note": "Sin muestra suficiente: índice neutro (0)."
+      }
+    },
+    {
+      "id": "niels-zonneveld",
+      "name": "Niels Zonneveld",
+      "country": "NED",
+      "nickname": null,
+      "oom_rank": 26,
+      "seed": 26,
+      "category": "seed",
+      "data_quality": "sin datos",
+      "stats": null,
+      "form": {
+        "last10": [],
+        "trend_avg_3m": null
+      },
+      "series": [],
+      "worlds_history": [],
+      "pressure": {
+        "index": 0.0,
+        "raw": 0.0,
+        "n_high": 0,
+        "components": {},
+        "high_low": null,
+        "note": "Sin muestra suficiente: índice neutro (0)."
+      }
+    },
+    {
+      "id": "ryan-joyce",
+      "name": "Ryan Joyce",
+      "country": "ENG",
+      "nickname": "Relentless",
+      "oom_rank": 27,
+      "seed": 27,
+      "category": "seed",
+      "data_quality": "sin datos",
+      "stats": null,
+      "form": {
+        "last10": [],
+        "trend_avg_3m": null
+      },
+      "series": [],
+      "worlds_history": [],
+      "pressure": {
+        "index": 0.0,
+        "raw": 0.0,
+        "n_high": 0,
+        "components": {},
+        "high_low": null,
+        "note": "Sin muestra suficiente: índice neutro (0)."
+      }
+    },
+    {
+      "id": "andrew-gilding",
+      "name": "Andrew Gilding",
+      "country": "ENG",
+      "nickname": "Goldfinger",
+      "oom_rank": 28,
+      "seed": 28,
+      "category": "seed",
+      "data_quality": "sin datos",
+      "stats": null,
+      "form": {
+        "last10": [],
+        "trend_avg_3m": null
+      },
+      "series": [],
+      "worlds_history": [],
+      "pressure": {
+        "index": 0.0,
+        "raw": 0.0,
+        "n_high": 0,
+        "components": {},
+        "high_low": null,
+        "note": "Sin muestra suficiente: índice neutro (0)."
+      }
+    },
+    {
+      "id": "william-o-connor",
+      "name": "William O'Connor",
+      "country": "IRL",
+      "nickname": "The Magpie",
+      "oom_rank": 29,
+      "seed": 29,
+      "category": "seed",
+      "data_quality": "sin datos",
+      "stats": null,
+      "form": {
+        "last10": [],
+        "trend_avg_3m": null
+      },
+      "series": [],
+      "worlds_history": [],
+      "pressure": {
+        "index": 0.0,
+        "raw": 0.0,
+        "n_high": 0,
+        "components": {},
+        "high_low": null,
+        "note": "Sin muestra suficiente: índice neutro (0)."
+      }
+    },
+    {
+      "id": "niko-springer",
+      "name": "Niko Springer",
+      "country": "GER",
+      "nickname": null,
+      "oom_rank": 30,
+      "seed": 30,
+      "category": "seed",
+      "data_quality": "sin datos",
+      "stats": null,
+      "form": {
+        "last10": [],
+        "trend_avg_3m": null
+      },
+      "series": [],
+      "worlds_history": [],
+      "pressure": {
+        "index": 0.0,
+        "raw": 0.0,
+        "n_high": 0,
+        "components": {},
+        "high_low": null,
+        "note": "Sin muestra suficiente: índice neutro (0)."
+      }
+    },
+    {
+      "id": "daryl-gurney",
+      "name": "Daryl Gurney",
+      "country": "NIR",
+      "nickname": "Superchin",
+      "oom_rank": 31,
+      "seed": 31,
+      "category": "seed",
+      "data_quality": "sin datos",
+      "stats": null,
+      "form": {
+        "last10": [],
+        "trend_avg_3m": null
+      },
+      "series": [],
+      "worlds_history": [],
+      "pressure": {
+        "index": 0.0,
+        "raw": 0.0,
+        "n_high": 0,
+        "components": {},
+        "high_low": null,
+        "note": "Sin muestra suficiente: índice neutro (0)."
+      }
+    },
+    {
+      "id": "joe-cullen",
+      "name": "Joe Cullen",
+      "country": "ENG",
+      "nickname": "The Rockstar",
+      "oom_rank": 32,
+      "seed": 32,
+      "category": "seed",
+      "data_quality": "sin datos",
+      "stats": null,
+      "form": {
+        "last10": [],
+        "trend_avg_3m": null
+      },
+      "series": [],
+      "worlds_history": [],
+      "pressure": {
+        "index": 0.0,
+        "raw": 0.0,
+        "n_high": 0,
+        "components": {},
+        "high_low": null,
+        "note": "Sin muestra suficiente: índice neutro (0)."
+      }
+    },
+    {
+      "id": "adam-gawlas",
+      "name": "Adam Gawlas",
+      "country": "CZE",
+      "nickname": null,
+      "oom_rank": null,
+      "seed": null,
+      "category": "qualifier",
+      "data_quality": "sin datos",
+      "stats": null,
+      "form": {
+        "last10": [],
+        "trend_avg_3m": null
+      },
+      "series": [],
+      "worlds_history": [],
+      "pressure": {
+        "index": 0.0,
+        "raw": 0.0,
+        "n_high": 0,
+        "components": {},
+        "high_low": null,
+        "note": "Sin muestra suficiente: índice neutro (0)."
+      }
+    },
+    {
+      "id": "adam-sevada",
+      "name": "Adam Sevada",
+      "country": null,
+      "nickname": null,
+      "oom_rank": null,
+      "seed": null,
+      "category": "qualifier",
+      "data_quality": "sin datos",
+      "stats": null,
+      "form": {
+        "last10": [],
+        "trend_avg_3m": null
+      },
+      "series": [],
+      "worlds_history": [],
+      "pressure": {
+        "index": 0.0,
+        "raw": 0.0,
+        "n_high": 0,
+        "components": {},
+        "high_low": null,
+        "note": "Sin muestra suficiente: índice neutro (0)."
+      }
+    },
+    {
+      "id": "alan-soutar",
+      "name": "Alan Soutar",
+      "country": "SCO",
+      "nickname": null,
+      "oom_rank": null,
+      "seed": null,
+      "category": "ranked",
+      "data_quality": "sin datos",
+      "stats": null,
+      "form": {
+        "last10": [],
+        "trend_avg_3m": null
+      },
+      "series": [],
+      "worlds_history": [],
+      "pressure": {
+        "index": 0.0,
+        "raw": 0.0,
+        "n_high": 0,
+        "components": {},
+        "high_low": null,
+        "note": "Sin muestra suficiente: índice neutro (0)."
+      }
+    },
+    {
+      "id": "alexander-merkx",
+      "name": "Alexander Merkx",
+      "country": "NED",
+      "nickname": null,
+      "oom_rank": null,
+      "seed": null,
+      "category": "qualifier",
+      "data_quality": "sin datos",
+      "stats": null,
+      "form": {
+        "last10": [],
+        "trend_avg_3m": null
+      },
+      "series": [],
+      "worlds_history": [],
+      "pressure": {
+        "index": 0.0,
+        "raw": 0.0,
+        "n_high": 0,
+        "components": {},
+        "high_low": null,
+        "note": "Sin muestra suficiente: índice neutro (0)."
+      }
+    },
+    {
+      "id": "andras-borbely",
+      "name": "Andras Borbely",
+      "country": "HUN",
+      "nickname": null,
+      "oom_rank": null,
+      "seed": null,
+      "category": "qualifier",
+      "data_quality": "sin datos",
+      "stats": null,
+      "form": {
+        "last10": [],
+        "trend_avg_3m": null
+      },
+      "series": [],
+      "worlds_history": [],
+      "pressure": {
+        "index": 0.0,
+        "raw": 0.0,
+        "n_high": 0,
+        "components": {},
+        "high_low": null,
+        "note": "Sin muestra suficiente: índice neutro (0)."
+      }
+    },
+    {
+      "id": "anton-ostlund",
+      "name": "Anton Ostlund",
+      "country": "SWE",
+      "nickname": null,
+      "oom_rank": null,
+      "seed": null,
+      "category": "qualifier",
+      "data_quality": "sin datos",
+      "stats": null,
+      "form": {
+        "last10": [],
+        "trend_avg_3m": null
+      },
+      "series": [],
+      "worlds_history": [],
+      "pressure": {
+        "index": 0.0,
+        "raw": 0.0,
+        "n_high": 0,
+        "components": {},
+        "high_low": null,
+        "note": "Sin muestra suficiente: índice neutro (0)."
+      }
+    },
+    {
+      "id": "archie-self",
+      "name": "Archie Self",
+      "country": "ENG",
+      "nickname": null,
+      "oom_rank": null,
+      "seed": null,
+      "category": "qualifier",
+      "data_quality": "sin datos",
+      "stats": null,
+      "form": {
+        "last10": [],
+        "trend_avg_3m": null
+      },
+      "series": [],
+      "worlds_history": [],
+      "pressure": {
+        "index": 0.0,
+        "raw": 0.0,
+        "n_high": 0,
+        "components": {},
+        "high_low": null,
+        "note": "Sin muestra suficiente: índice neutro (0)."
+      }
+    },
+    {
+      "id": "beau-greaves",
+      "name": "Beau Greaves",
+      "country": "ENG",
+      "nickname": null,
+      "oom_rank": null,
+      "seed": null,
+      "category": "qualifier",
+      "data_quality": "ejemplo",
+      "stats": {
+        "avg": {
+          "weighted": 93.4,
+          "all": 93.0,
+          "m3": 93.6,
+          "m6": 93.4,
+          "m12": 93.1,
+          "worlds": 92.0,
+          "sets": 92.0
+        },
+        "first9": 101.8,
+        "checkout_pct": 40.5,
+        "doubles_pct": 39.8,
+        "per_leg": {
+          "s180": 0.2,
+          "s140": 0.45,
+          "s100": 0.71
+        },
+        "highest_co": 161,
+        "co_100plus": 120,
+        "co_170": 0,
+        "bull_finishes": 22,
+        "hold_pct": 63.5,
+        "break_pct": 31.5,
+        "legs_12_or_less": 300,
+        "nine_darters": 0,
+        "legs_played": 4200,
+        "legs_won": 2450,
+        "matches": 380,
+        "source": "ejemplo"
+      },
+      "form": {
+        "last10": [],
+        "trend_avg_3m": 0.5
+      },
+      "series": [],
+      "worlds_history": [],
+      "pressure": {
+        "index": -0.0018,
+        "raw": -0.01,
+        "shrink": 0.184,
+        "n_high": 9,
+        "components": {},
+        "high_low": null,
+        "note": "Valor cargado a mano (ejemplo)."
+      }
+    },
+    {
+      "id": "ben-robb",
+      "name": "Ben Robb",
+      "country": null,
+      "nickname": null,
+      "oom_rank": null,
+      "seed": null,
+      "category": "qualifier",
+      "data_quality": "sin datos",
+      "stats": null,
+      "form": {
+        "last10": [],
+        "trend_avg_3m": null
+      },
+      "series": [],
+      "worlds_history": [],
+      "pressure": {
+        "index": 0.0,
+        "raw": 0.0,
+        "n_high": 0,
+        "components": {},
+        "high_low": null,
+        "note": "Sin muestra suficiente: índice neutro (0)."
+      }
+    },
+    {
+      "id": "bradley-brooks",
+      "name": "Bradley Brooks",
+      "country": "ENG",
+      "nickname": null,
+      "oom_rank": null,
+      "seed": null,
+      "category": "ranked",
+      "data_quality": "sin datos",
+      "stats": null,
+      "form": {
+        "last10": [],
+        "trend_avg_3m": null
+      },
+      "series": [],
+      "worlds_history": [],
+      "pressure": {
+        "index": 0.0,
+        "raw": 0.0,
+        "n_high": 0,
+        "components": {},
+        "high_low": null,
+        "note": "Sin muestra suficiente: índice neutro (0)."
+      }
+    },
+    {
+      "id": "brayden-hall",
+      "name": "Brayden Hall",
+      "country": null,
+      "nickname": null,
+      "oom_rank": null,
+      "seed": null,
+      "category": "qualifier",
+      "data_quality": "sin datos",
+      "stats": null,
+      "form": {
+        "last10": [],
+        "trend_avg_3m": null
+      },
+      "series": [],
+      "worlds_history": [],
+      "pressure": {
+        "index": 0.0,
+        "raw": 0.0,
+        "n_high": 0,
+        "components": {},
+        "high_low": null,
+        "note": "Sin muestra suficiente: índice neutro (0)."
+      }
+    },
+    {
+      "id": "brendan-dolan",
+      "name": "Brendan Dolan",
+      "country": "NIR",
+      "nickname": "The History Maker",
+      "oom_rank": null,
+      "seed": null,
+      "category": "ranked",
+      "data_quality": "sin datos",
+      "stats": null,
+      "form": {
+        "last10": [],
+        "trend_avg_3m": null
+      },
+      "series": [],
+      "worlds_history": [],
+      "pressure": {
+        "index": 0.0,
+        "raw": 0.0,
+        "n_high": 0,
+        "components": {},
+        "high_low": null,
+        "note": "Sin muestra suficiente: índice neutro (0)."
+      }
+    },
+    {
+      "id": "brody-klinge",
+      "name": "Brody Klinge",
+      "country": "AUS",
+      "nickname": null,
+      "oom_rank": null,
+      "seed": null,
+      "category": "qualifier",
+      "data_quality": "sin datos",
+      "stats": null,
+      "form": {
+        "last10": [],
+        "trend_avg_3m": null
+      },
+      "series": [],
+      "worlds_history": [],
+      "pressure": {
+        "index": 0.0,
+        "raw": 0.0,
+        "n_high": 0,
+        "components": {},
+        "high_low": null,
+        "note": "Sin muestra suficiente: índice neutro (0)."
+      }
+    },
+    {
+      "id": "callan-rydz",
+      "name": "Callan Rydz",
+      "country": "ENG",
+      "nickname": null,
+      "oom_rank": null,
+      "seed": null,
+      "category": "ranked",
+      "data_quality": "sin datos",
+      "stats": null,
+      "form": {
+        "last10": [],
+        "trend_avg_3m": null
+      },
+      "series": [],
+      "worlds_history": [],
+      "pressure": {
+        "index": 0.0,
+        "raw": 0.0,
+        "n_high": 0,
+        "components": {},
+        "high_low": null,
+        "note": "Sin muestra suficiente: índice neutro (0)."
+      }
+    },
+    {
+      "id": "cam-crabtree",
+      "name": "Cam Crabtree",
+      "country": "ENG",
+      "nickname": null,
+      "oom_rank": null,
+      "seed": null,
+      "category": "qualifier",
+      "data_quality": "sin datos",
+      "stats": null,
+      "form": {
+        "last10": [],
+        "trend_avg_3m": null
+      },
+      "series": [],
+      "worlds_history": [],
+      "pressure": {
+        "index": 0.0,
+        "raw": 0.0,
+        "n_high": 0,
+        "components": {},
+        "high_low": null,
+        "note": "Sin muestra suficiente: índice neutro (0)."
+      }
+    },
+    {
+      "id": "carl-wilson",
+      "name": "Carl Wilson",
+      "country": null,
+      "nickname": null,
+      "oom_rank": null,
+      "seed": null,
+      "category": "qualifier",
+      "data_quality": "sin datos",
+      "stats": null,
+      "form": {
+        "last10": [],
+        "trend_avg_3m": null
+      },
+      "series": [],
+      "worlds_history": [],
+      "pressure": {
+        "index": 0.0,
+        "raw": 0.0,
+        "n_high": 0,
+        "components": {},
+        "high_low": null,
+        "note": "Sin muestra suficiente: índice neutro (0)."
+      }
+    },
+    {
+      "id": "charlie-manby",
+      "name": "Charlie Manby",
+      "country": "ENG",
+      "nickname": null,
+      "oom_rank": null,
+      "seed": null,
+      "category": "qualifier",
+      "data_quality": "sin datos",
+      "stats": null,
+      "form": {
+        "last10": [],
+        "trend_avg_3m": null
+      },
+      "series": [],
+      "worlds_history": [],
+      "pressure": {
+        "index": 0.0,
+        "raw": 0.0,
+        "n_high": 0,
+        "components": {},
+        "high_low": null,
+        "note": "Sin muestra suficiente: índice neutro (0)."
+      }
+    },
+    {
+      "id": "christian-kist",
+      "name": "Christian Kist",
+      "country": "NED",
+      "nickname": null,
+      "oom_rank": null,
+      "seed": null,
+      "category": "qualifier",
+      "data_quality": "ejemplo",
+      "stats": {
+        "avg": {
+          "weighted": 89.3,
+          "all": 89.5,
+          "m3": 89.0,
+          "m6": 89.3,
+          "m12": 89.6,
+          "worlds": 90.5,
+          "sets": 90.0
+        },
+        "first9": 97.6,
+        "checkout_pct": 38.4,
+        "doubles_pct": 37.5,
+        "per_leg": {
+          "s180": 0.16,
+          "s140": 0.42,
+          "s100": 0.7
+        },
+        "highest_co": 170,
+        "co_100plus": 180,
+        "co_170": 3,
+        "bull_finishes": 34,
+        "hold_pct": 59.5,
+        "break_pct": 28.0,
+        "legs_12_or_less": 330,
+        "nine_darters": 2,
+        "legs_played": 5200,
+        "legs_won": 2650,
+        "matches": 430,
+        "source": "ejemplo"
+      },
+      "form": {
+        "last10": [
+          "L"
+        ],
+        "trend_avg_3m": -0.6
+      },
+      "series": [],
+      "worlds_history": [
+        {
+          "year": 2024,
+          "reached": "R1",
+          "matches": [
+            {
+              "round": "R1",
+              "opp": "luke-littler",
+              "score": [
+                0,
+                3
+              ],
+              "won": false,
+              "avg": null
+            }
+          ]
+        }
+      ],
+      "pressure": {
+        "index": -0.0021,
+        "raw": -0.008,
+        "shrink": 0.259,
+        "n_high": 14,
+        "components": {},
+        "high_low": null,
+        "note": "Valor cargado a mano (ejemplo)."
+      }
+    },
+    {
+      "id": "christian-perez",
+      "name": "Christian Perez",
+      "country": "PHI",
+      "nickname": null,
+      "oom_rank": null,
+      "seed": null,
+      "category": "qualifier",
+      "data_quality": "sin datos",
+      "stats": null,
+      "form": {
+        "last10": [],
+        "trend_avg_3m": null
+      },
+      "series": [],
+      "worlds_history": [],
+      "pressure": {
+        "index": 0.0,
+        "raw": 0.0,
+        "n_high": 0,
+        "components": {},
+        "high_low": null,
+        "note": "Sin muestra suficiente: índice neutro (0)."
+      }
+    },
+    {
+      "id": "connor-scutt",
+      "name": "Connor Scutt",
+      "country": "ENG",
+      "nickname": null,
+      "oom_rank": null,
+      "seed": null,
+      "category": "ranked",
+      "data_quality": "sin datos",
+      "stats": null,
+      "form": {
+        "last10": [],
+        "trend_avg_3m": null
+      },
+      "series": [],
+      "worlds_history": [],
+      "pressure": {
+        "index": 0.0,
+        "raw": 0.0,
+        "n_high": 0,
+        "components": {},
+        "high_low": null,
+        "note": "Sin muestra suficiente: índice neutro (0)."
+      }
+    },
+    {
+      "id": "cor-dekker",
+      "name": "Cor Dekker",
+      "country": "NED",
+      "nickname": null,
+      "oom_rank": null,
+      "seed": null,
+      "category": "qualifier",
+      "data_quality": "sin datos",
+      "stats": null,
+      "form": {
+        "last10": [],
+        "trend_avg_3m": null
+      },
+      "series": [],
+      "worlds_history": [],
+      "pressure": {
+        "index": 0.0,
+        "raw": 0.0,
+        "n_high": 0,
+        "components": {},
+        "high_low": null,
+        "note": "Sin muestra suficiente: índice neutro (0)."
+      }
+    },
+    {
+      "id": "cristo-reyes",
+      "name": "Cristo Reyes",
+      "country": "ESP",
+      "nickname": null,
+      "oom_rank": null,
+      "seed": null,
+      "category": "ranked",
+      "data_quality": "sin datos",
+      "stats": null,
+      "form": {
+        "last10": [],
+        "trend_avg_3m": null
+      },
+      "series": [],
+      "worlds_history": [],
+      "pressure": {
+        "index": 0.0,
+        "raw": 0.0,
+        "n_high": 0,
+        "components": {},
+        "high_low": null,
+        "note": "Sin muestra suficiente: índice neutro (0)."
+      }
+    },
+    {
+      "id": "daniel-klose",
+      "name": "Daniel Klose",
+      "country": "GER",
+      "nickname": null,
+      "oom_rank": null,
+      "seed": null,
+      "category": "qualifier",
+      "data_quality": "sin datos",
+      "stats": null,
+      "form": {
+        "last10": [],
+        "trend_avg_3m": null
+      },
+      "series": [],
+      "worlds_history": [],
+      "pressure": {
+        "index": 0.0,
+        "raw": 0.0,
+        "n_high": 0,
+        "components": {},
+        "high_low": null,
+        "note": "Sin muestra suficiente: índice neutro (0)."
+      }
+    },
+    {
+      "id": "daniel-larsson",
+      "name": "Daniel Larsson",
+      "country": "SWE",
+      "nickname": null,
+      "oom_rank": null,
+      "seed": null,
+      "category": "qualifier",
+      "data_quality": "sin datos",
+      "stats": null,
+      "form": {
+        "last10": [],
+        "trend_avg_3m": null
+      },
+      "series": [],
+      "worlds_history": [],
+      "pressure": {
+        "index": 0.0,
+        "raw": 0.0,
+        "n_high": 0,
+        "components": {},
+        "high_low": null,
+        "note": "Sin muestra suficiente: índice neutro (0)."
+      }
+    },
+    {
+      "id": "darius-labanauskas",
+      "name": "Darius Labanauskas",
+      "country": "LTU",
+      "nickname": null,
+      "oom_rank": null,
+      "seed": null,
+      "category": "qualifier",
+      "data_quality": "sin datos",
+      "stats": null,
+      "form": {
+        "last10": [],
+        "trend_avg_3m": null
+      },
+      "series": [],
+      "worlds_history": [],
+      "pressure": {
+        "index": 0.0,
+        "raw": 0.0,
+        "n_high": 0,
+        "components": {},
+        "high_low": null,
+        "note": "Sin muestra suficiente: índice neutro (0)."
+      }
+    },
+    {
+      "id": "darryl-pilgrim",
+      "name": "Darryl Pilgrim",
+      "country": null,
+      "nickname": null,
+      "oom_rank": null,
+      "seed": null,
+      "category": "qualifier",
+      "data_quality": "sin datos",
+      "stats": null,
+      "form": {
+        "last10": [],
+        "trend_avg_3m": null
+      },
+      "series": [],
+      "worlds_history": [],
+      "pressure": {
+        "index": 0.0,
+        "raw": 0.0,
+        "n_high": 0,
+        "components": {},
+        "high_low": null,
+        "note": "Sin muestra suficiente: índice neutro (0)."
+      }
+    },
+    {
+      "id": "dave-chisnall",
+      "name": "Dave Chisnall",
+      "country": "ENG",
+      "nickname": null,
+      "oom_rank": null,
+      "seed": null,
+      "category": "ranked",
+      "data_quality": "sin datos",
+      "stats": null,
+      "form": {
+        "last10": [],
+        "trend_avg_3m": null
+      },
+      "series": [],
+      "worlds_history": [],
+      "pressure": {
+        "index": 0.0,
+        "raw": 0.0,
+        "n_high": 0,
+        "components": {},
+        "high_low": null,
+        "note": "Sin muestra suficiente: índice neutro (0)."
+      }
+    },
+    {
+      "id": "david-cameron",
+      "name": "David Cameron",
+      "country": "CAN",
+      "nickname": null,
+      "oom_rank": null,
+      "seed": null,
+      "category": "qualifier",
+      "data_quality": "sin datos",
+      "stats": null,
+      "form": {
+        "last10": [],
+        "trend_avg_3m": null
+      },
+      "series": [],
+      "worlds_history": [],
+      "pressure": {
+        "index": 0.0,
+        "raw": 0.0,
+        "n_high": 0,
+        "components": {},
+        "high_low": null,
+        "note": "Sin muestra suficiente: índice neutro (0)."
+      }
+    },
+    {
+      "id": "david-fidler",
+      "name": "David Fidler",
+      "country": "ENG",
+      "nickname": null,
+      "oom_rank": null,
+      "seed": null,
+      "category": "qualifier",
+      "data_quality": "sin datos",
+      "stats": null,
+      "form": {
+        "last10": [],
+        "trend_avg_3m": null
+      },
+      "series": [],
+      "worlds_history": [],
+      "pressure": {
+        "index": 0.0,
+        "raw": 0.0,
+        "n_high": 0,
+        "components": {},
+        "high_low": null,
+        "note": "Sin muestra suficiente: índice neutro (0)."
+      }
+    },
+    {
+      "id": "david-munyua",
+      "name": "David Munyua",
+      "country": "KEN",
+      "nickname": null,
+      "oom_rank": null,
+      "seed": null,
+      "category": "qualifier",
+      "data_quality": "sin datos",
+      "stats": null,
+      "form": {
+        "last10": [],
+        "trend_avg_3m": null
+      },
+      "series": [],
+      "worlds_history": [],
+      "pressure": {
+        "index": 0.0,
+        "raw": 0.0,
+        "n_high": 0,
+        "components": {},
+        "high_low": null,
+        "note": "Sin muestra suficiente: índice neutro (0)."
+      }
+    },
+    {
+      "id": "dawid-herberg",
+      "name": "Dawid Herberg",
+      "country": null,
+      "nickname": null,
+      "oom_rank": null,
+      "seed": null,
+      "category": "qualifier",
+      "data_quality": "sin datos",
+      "stats": null,
+      "form": {
+        "last10": [],
+        "trend_avg_3m": null
+      },
+      "series": [],
+      "worlds_history": [],
+      "pressure": {
+        "index": 0.0,
+        "raw": 0.0,
+        "n_high": 0,
+        "components": {},
+        "high_low": null,
+        "note": "Sin muestra suficiente: índice neutro (0)."
+      }
+    },
+    {
+      "id": "derek-coulson",
+      "name": "Derek Coulson",
+      "country": null,
+      "nickname": null,
+      "oom_rank": null,
+      "seed": null,
+      "category": "qualifier",
+      "data_quality": "sin datos",
+      "stats": null,
+      "form": {
+        "last10": [],
+        "trend_avg_3m": null
+      },
+      "series": [],
+      "worlds_history": [],
+      "pressure": {
+        "index": 0.0,
+        "raw": 0.0,
+        "n_high": 0,
+        "components": {},
+        "high_low": null,
+        "note": "Sin muestra suficiente: índice neutro (0)."
+      }
+    },
+    {
+      "id": "fallon-sherrock",
+      "name": "Fallon Sherrock",
+      "country": "ENG",
+      "nickname": "Queen of the Palace",
+      "oom_rank": null,
+      "seed": null,
+      "category": "qualifier",
+      "data_quality": "sin datos",
+      "stats": null,
+      "form": {
+        "last10": [],
+        "trend_avg_3m": null
+      },
+      "series": [],
+      "worlds_history": [],
+      "pressure": {
+        "index": 0.0,
+        "raw": 0.0,
+        "n_high": 0,
+        "components": {},
+        "high_low": null,
+        "note": "Sin muestra suficiente: índice neutro (0)."
+      }
+    },
+    {
+      "id": "fred-krueger",
+      "name": "Fred Krueger",
+      "country": "USA",
+      "nickname": null,
+      "oom_rank": null,
+      "seed": null,
+      "category": "qualifier",
+      "data_quality": "sin datos",
+      "stats": null,
+      "form": {
+        "last10": [],
+        "trend_avg_3m": null
+      },
+      "series": [],
+      "worlds_history": [],
+      "pressure": {
+        "index": 0.0,
+        "raw": 0.0,
+        "n_high": 0,
+        "components": {},
+        "high_low": null,
+        "note": "Sin muestra suficiente: índice neutro (0)."
+      }
+    },
+    {
+      "id": "gabriel-clemens",
+      "name": "Gabriel Clemens",
+      "country": "GER",
+      "nickname": null,
+      "oom_rank": null,
+      "seed": null,
+      "category": "ranked",
+      "data_quality": "sin datos",
+      "stats": null,
+      "form": {
+        "last10": [],
+        "trend_avg_3m": null
+      },
+      "series": [],
+      "worlds_history": [],
+      "pressure": {
+        "index": 0.0,
+        "raw": 0.0,
+        "n_high": 0,
+        "components": {},
+        "high_low": null,
+        "note": "Sin muestra suficiente: índice neutro (0)."
+      }
+    },
+    {
+      "id": "gary-mawson",
+      "name": "Gary Mawson",
+      "country": null,
+      "nickname": null,
+      "oom_rank": null,
+      "seed": null,
+      "category": "qualifier",
+      "data_quality": "sin datos",
+      "stats": null,
+      "form": {
+        "last10": [],
+        "trend_avg_3m": null
+      },
+      "series": [],
+      "worlds_history": [],
+      "pressure": {
+        "index": 0.0,
+        "raw": 0.0,
+        "n_high": 0,
+        "components": {},
+        "high_low": null,
+        "note": "Sin muestra suficiente: índice neutro (0)."
+      }
+    },
+    {
+      "id": "gemma-hayter",
+      "name": "Gemma Hayter",
+      "country": "ENG",
+      "nickname": null,
+      "oom_rank": null,
+      "seed": null,
+      "category": "qualifier",
+      "data_quality": "sin datos",
+      "stats": null,
+      "form": {
+        "last10": [],
+        "trend_avg_3m": null
+      },
+      "series": [],
+      "worlds_history": [],
+      "pressure": {
+        "index": 0.0,
+        "raw": 0.0,
+        "n_high": 0,
+        "components": {},
+        "high_low": null,
+        "note": "Sin muestra suficiente: índice neutro (0)."
+      }
+    },
+    {
+      "id": "greg-ritchie",
+      "name": "Greg Ritchie",
+      "country": null,
+      "nickname": null,
+      "oom_rank": null,
+      "seed": null,
+      "category": "qualifier",
+      "data_quality": "sin datos",
+      "stats": null,
+      "form": {
+        "last10": [],
+        "trend_avg_3m": null
+      },
+      "series": [],
+      "worlds_history": [],
+      "pressure": {
+        "index": 0.0,
+        "raw": 0.0,
+        "n_high": 0,
+        "components": {},
+        "high_low": null,
+        "note": "Sin muestra suficiente: índice neutro (0)."
+      }
+    },
+    {
+      "id": "haruki-muramatsu",
+      "name": "Haruki Muramatsu",
+      "country": "JPN",
+      "nickname": null,
+      "oom_rank": null,
+      "seed": null,
+      "category": "qualifier",
+      "data_quality": "sin datos",
+      "stats": null,
+      "form": {
+        "last10": [],
+        "trend_avg_3m": null
+      },
+      "series": [],
+      "worlds_history": [],
+      "pressure": {
+        "index": 0.0,
+        "raw": 0.0,
+        "n_high": 0,
+        "components": {},
+        "high_low": null,
+        "note": "Sin muestra suficiente: índice neutro (0)."
+      }
+    },
+    {
+      "id": "henry-coates",
+      "name": "Henry Coates",
+      "country": "ENG",
+      "nickname": null,
+      "oom_rank": null,
+      "seed": null,
+      "category": "qualifier",
+      "data_quality": "sin datos",
+      "stats": null,
+      "form": {
+        "last10": [],
+        "trend_avg_3m": null
+      },
+      "series": [],
+      "worlds_history": [],
+      "pressure": {
+        "index": 0.0,
+        "raw": 0.0,
+        "n_high": 0,
+        "components": {},
+        "high_low": null,
+        "note": "Sin muestra suficiente: índice neutro (0)."
+      }
+    },
+    {
+      "id": "ian-white",
+      "name": "Ian White",
+      "country": "ENG",
+      "nickname": null,
+      "oom_rank": null,
+      "seed": null,
+      "category": "ranked",
+      "data_quality": "sin datos",
+      "stats": null,
+      "form": {
+        "last10": [],
+        "trend_avg_3m": null
+      },
+      "series": [],
+      "worlds_history": [],
+      "pressure": {
+        "index": 0.0,
+        "raw": 0.0,
+        "n_high": 0,
+        "components": {},
+        "high_low": null,
+        "note": "Sin muestra suficiente: índice neutro (0)."
+      }
+    },
+    {
+      "id": "jack-drayton",
+      "name": "Jack Drayton",
+      "country": "ENG",
+      "nickname": null,
+      "oom_rank": null,
+      "seed": null,
+      "category": "qualifier",
+      "data_quality": "sin datos",
+      "stats": null,
+      "form": {
+        "last10": [],
+        "trend_avg_3m": null
+      },
+      "series": [],
+      "worlds_history": [],
+      "pressure": {
+        "index": 0.0,
+        "raw": 0.0,
+        "n_high": 0,
+        "components": {},
+        "high_low": null,
+        "note": "Sin muestra suficiente: índice neutro (0)."
+      }
+    },
+    {
+      "id": "jamai-van-den-herik",
+      "name": "Jamai van den Herik",
+      "country": "NED",
+      "nickname": null,
+      "oom_rank": null,
+      "seed": null,
+      "category": "qualifier",
+      "data_quality": "sin datos",
+      "stats": null,
+      "form": {
+        "last10": [],
+        "trend_avg_3m": null
+      },
+      "series": [],
+      "worlds_history": [],
+      "pressure": {
+        "index": 0.0,
+        "raw": 0.0,
+        "n_high": 0,
+        "components": {},
+        "high_low": null,
+        "note": "Sin muestra suficiente: índice neutro (0)."
+      }
+    },
+    {
+      "id": "james-hurrell",
+      "name": "James Hurrell",
+      "country": "ENG",
+      "nickname": null,
+      "oom_rank": null,
+      "seed": null,
+      "category": "ranked",
+      "data_quality": "sin datos",
+      "stats": null,
+      "form": {
+        "last10": [],
+        "trend_avg_3m": null
+      },
+      "series": [],
+      "worlds_history": [],
+      "pressure": {
+        "index": 0.0,
+        "raw": 0.0,
+        "n_high": 0,
+        "components": {},
+        "high_low": null,
+        "note": "Sin muestra suficiente: índice neutro (0)."
+      }
+    },
+    {
+      "id": "jeffrey-de-graaf",
+      "name": "Jeffrey de Graaf",
+      "country": "SWE",
+      "nickname": null,
+      "oom_rank": null,
+      "seed": null,
+      "category": "ranked",
+      "data_quality": "sin datos",
+      "stats": null,
+      "form": {
+        "last10": [],
+        "trend_avg_3m": null
+      },
+      "series": [],
+      "worlds_history": [],
+      "pressure": {
+        "index": 0.0,
+        "raw": 0.0,
+        "n_high": 0,
+        "components": {},
+        "high_low": null,
+        "note": "Sin muestra suficiente: índice neutro (0)."
+      }
+    },
+    {
+      "id": "jeffrey-de-zwaan",
+      "name": "Jeffrey de Zwaan",
+      "country": "NED",
+      "nickname": null,
+      "oom_rank": null,
+      "seed": null,
+      "category": "qualifier",
+      "data_quality": "sin datos",
+      "stats": null,
+      "form": {
+        "last10": [],
+        "trend_avg_3m": null
+      },
+      "series": [],
+      "worlds_history": [],
+      "pressure": {
+        "index": 0.0,
+        "raw": 0.0,
+        "n_high": 0,
+        "components": {},
+        "high_low": null,
+        "note": "Sin muestra suficiente: índice neutro (0)."
+      }
+    },
+    {
+      "id": "jesus-salate",
+      "name": "Jesus Salate",
+      "country": null,
+      "nickname": null,
+      "oom_rank": null,
+      "seed": null,
+      "category": "qualifier",
+      "data_quality": "sin datos",
+      "stats": null,
+      "form": {
+        "last10": [],
+        "trend_avg_3m": null
+      },
+      "series": [],
+      "worlds_history": [],
+      "pressure": {
+        "index": 0.0,
+        "raw": 0.0,
+        "n_high": 0,
+        "components": {},
+        "high_low": null,
+        "note": "Sin muestra suficiente: índice neutro (0)."
+      }
+    },
+    {
+      "id": "jim-long",
+      "name": "Jim Long",
+      "country": "CAN",
+      "nickname": null,
+      "oom_rank": null,
+      "seed": null,
+      "category": "qualifier",
+      "data_quality": "sin datos",
+      "stats": null,
+      "form": {
+        "last10": [],
+        "trend_avg_3m": null
+      },
+      "series": [],
+      "worlds_history": [],
+      "pressure": {
+        "index": 0.0,
+        "raw": 0.0,
+        "n_high": 0,
+        "components": {},
+        "high_low": null,
+        "note": "Sin muestra suficiente: índice neutro (0)."
+      }
+    },
+    {
+      "id": "jimmy-van-schie",
+      "name": "Jimmy van Schie",
+      "country": "NED",
+      "nickname": null,
+      "oom_rank": null,
+      "seed": null,
+      "category": "qualifier",
+      "data_quality": "sin datos",
+      "stats": null,
+      "form": {
+        "last10": [],
+        "trend_avg_3m": null
+      },
+      "series": [],
+      "worlds_history": [],
+      "pressure": {
+        "index": 0.0,
+        "raw": 0.0,
+        "n_high": 0,
+        "components": {},
+        "high_low": null,
+        "note": "Sin muestra suficiente: índice neutro (0)."
+      }
+    },
+    {
+      "id": "joe-hunt",
+      "name": "Joe Hunt",
+      "country": "ENG",
+      "nickname": null,
+      "oom_rank": null,
+      "seed": null,
+      "category": "qualifier",
+      "data_quality": "sin datos",
+      "stats": null,
+      "form": {
+        "last10": [],
+        "trend_avg_3m": null
+      },
+      "series": [],
+      "worlds_history": [],
+      "pressure": {
+        "index": 0.0,
+        "raw": 0.0,
+        "n_high": 0,
+        "components": {},
+        "high_low": null,
+        "note": "Sin muestra suficiente: índice neutro (0)."
+      }
+    },
+    {
+      "id": "jose-marques",
+      "name": "Jose Marques",
+      "country": "POR",
+      "nickname": null,
+      "oom_rank": null,
+      "seed": null,
+      "category": "qualifier",
+      "data_quality": "sin datos",
+      "stats": null,
+      "form": {
+        "last10": [],
+        "trend_avg_3m": null
+      },
+      "series": [],
+      "worlds_history": [],
+      "pressure": {
+        "index": 0.0,
+        "raw": 0.0,
+        "n_high": 0,
+        "components": {},
+        "high_low": null,
+        "note": "Sin muestra suficiente: índice neutro (0)."
+      }
+    },
+    {
+      "id": "jurjen-van-der-velde",
+      "name": "Jurjen van der Velde",
+      "country": "NED",
+      "nickname": null,
+      "oom_rank": null,
+      "seed": null,
+      "category": "qualifier",
+      "data_quality": "sin datos",
+      "stats": null,
+      "form": {
+        "last10": [],
+        "trend_avg_3m": null
+      },
+      "series": [],
+      "worlds_history": [],
+      "pressure": {
+        "index": 0.0,
+        "raw": 0.0,
+        "n_high": 0,
+        "components": {},
+        "high_low": null,
+        "note": "Sin muestra suficiente: índice neutro (0)."
+      }
+    },
+    {
+      "id": "justin-hood",
+      "name": "Justin Hood",
+      "country": "ENG",
+      "nickname": null,
+      "oom_rank": null,
+      "seed": null,
+      "category": "ranked",
+      "data_quality": "sin datos",
+      "stats": null,
+      "form": {
+        "last10": [],
+        "trend_avg_3m": null
+      },
+      "series": [],
+      "worlds_history": [],
+      "pressure": {
+        "index": 0.0,
+        "raw": 0.0,
+        "n_high": 0,
+        "components": {},
+        "high_low": null,
+        "note": "Sin muestra suficiente: índice neutro (0)."
+      }
+    },
+    {
+      "id": "kam-weng-cheng",
+      "name": "Kam Weng Cheng",
+      "country": null,
+      "nickname": null,
+      "oom_rank": null,
+      "seed": null,
+      "category": "qualifier",
+      "data_quality": "sin datos",
+      "stats": null,
+      "form": {
+        "last10": [],
+        "trend_avg_3m": null
+      },
+      "series": [],
+      "worlds_history": [],
+      "pressure": {
+        "index": 0.0,
+        "raw": 0.0,
+        "n_high": 0,
+        "components": {},
+        "high_low": null,
+        "note": "Sin muestra suficiente: índice neutro (0)."
+      }
+    },
+    {
+      "id": "karel-sedlacek",
+      "name": "Karel Sedlacek",
+      "country": "CZE",
+      "nickname": null,
+      "oom_rank": null,
+      "seed": null,
+      "category": "ranked",
+      "data_quality": "sin datos",
+      "stats": null,
+      "form": {
+        "last10": [],
+        "trend_avg_3m": null
+      },
+      "series": [],
+      "worlds_history": [],
+      "pressure": {
+        "index": 0.0,
+        "raw": 0.0,
+        "n_high": 0,
+        "components": {},
+        "high_low": null,
+        "note": "Sin muestra suficiente: índice neutro (0)."
+      }
+    },
+    {
+      "id": "kaya-baysal",
+      "name": "Kaya Baysal",
+      "country": null,
+      "nickname": null,
+      "oom_rank": null,
+      "seed": null,
+      "category": "qualifier",
+      "data_quality": "sin datos",
+      "stats": null,
+      "form": {
+        "last10": [],
+        "trend_avg_3m": null
+      },
+      "series": [],
+      "worlds_history": [],
+      "pressure": {
+        "index": 0.0,
+        "raw": 0.0,
+        "n_high": 0,
+        "components": {},
+        "high_low": null,
+        "note": "Sin muestra suficiente: índice neutro (0)."
+      }
+    },
+    {
+      "id": "keane-barry",
+      "name": "Keane Barry",
+      "country": "IRL",
+      "nickname": null,
+      "oom_rank": null,
+      "seed": null,
+      "category": "ranked",
+      "data_quality": "sin datos",
+      "stats": null,
+      "form": {
+        "last10": [],
+        "trend_avg_3m": null
+      },
+      "series": [],
+      "worlds_history": [],
+      "pressure": {
+        "index": 0.0,
+        "raw": 0.0,
+        "n_high": 0,
+        "components": {},
+        "high_low": null,
+        "note": "Sin muestra suficiente: índice neutro (0)."
+      }
+    },
+    {
+      "id": "kim-huybrechts",
+      "name": "Kim Huybrechts",
+      "country": "BEL",
+      "nickname": null,
+      "oom_rank": null,
+      "seed": null,
+      "category": "ranked",
+      "data_quality": "sin datos",
+      "stats": null,
+      "form": {
+        "last10": [],
+        "trend_avg_3m": null
+      },
+      "series": [],
+      "worlds_history": [],
+      "pressure": {
+        "index": 0.0,
+        "raw": 0.0,
+        "n_high": 0,
+        "components": {},
+        "high_low": null,
+        "note": "Sin muestra suficiente: índice neutro (0)."
+      }
+    },
+    {
+      "id": "leon-weber",
+      "name": "Leon Weber",
+      "country": "GER",
+      "nickname": null,
+      "oom_rank": null,
+      "seed": null,
+      "category": "qualifier",
+      "data_quality": "sin datos",
+      "stats": null,
+      "form": {
+        "last10": [],
+        "trend_avg_3m": null
+      },
+      "series": [],
+      "worlds_history": [],
+      "pressure": {
+        "index": 0.0,
+        "raw": 0.0,
+        "n_high": 0,
+        "components": {},
+        "high_low": null,
+        "note": "Sin muestra suficiente: índice neutro (0)."
+      }
+    },
+    {
+      "id": "lihao-wen",
+      "name": "Lihao Wen",
+      "country": "CHN",
+      "nickname": null,
+      "oom_rank": null,
+      "seed": null,
+      "category": "qualifier",
+      "data_quality": "sin datos",
+      "stats": null,
+      "form": {
+        "last10": [],
+        "trend_avg_3m": null
+      },
+      "series": [],
+      "worlds_history": [],
+      "pressure": {
+        "index": 0.0,
+        "raw": 0.0,
+        "n_high": 0,
+        "components": {},
+        "high_low": null,
+        "note": "Sin muestra suficiente: índice neutro (0)."
+      }
+    },
+    {
+      "id": "lisa-ashton",
+      "name": "Lisa Ashton",
+      "country": "ENG",
+      "nickname": null,
+      "oom_rank": null,
+      "seed": null,
+      "category": "qualifier",
+      "data_quality": "sin datos",
+      "stats": null,
+      "form": {
+        "last10": [],
+        "trend_avg_3m": null
+      },
+      "series": [],
+      "worlds_history": [],
+      "pressure": {
+        "index": 0.0,
+        "raw": 0.0,
+        "n_high": 0,
+        "components": {},
+        "high_low": null,
+        "note": "Sin muestra suficiente: índice neutro (0)."
+      }
+    },
+    {
+      "id": "lok-yin-lee",
+      "name": "Lok Yin Lee",
+      "country": "HKG",
+      "nickname": null,
+      "oom_rank": null,
+      "seed": null,
+      "category": "qualifier",
+      "data_quality": "sin datos",
+      "stats": null,
+      "form": {
+        "last10": [],
+        "trend_avg_3m": null
+      },
+      "series": [],
+      "worlds_history": [],
+      "pressure": {
+        "index": 0.0,
+        "raw": 0.0,
+        "n_high": 0,
+        "components": {},
+        "high_low": null,
+        "note": "Sin muestra suficiente: índice neutro (0)."
+      }
+    },
+    {
+      "id": "lukas-wenig",
+      "name": "Lukas Wenig",
+      "country": "GER",
+      "nickname": null,
+      "oom_rank": null,
+      "seed": null,
+      "category": "ranked",
+      "data_quality": "sin datos",
+      "stats": null,
+      "form": {
+        "last10": [],
+        "trend_avg_3m": null
+      },
+      "series": [],
+      "worlds_history": [],
+      "pressure": {
+        "index": 0.0,
+        "raw": 0.0,
+        "n_high": 0,
+        "components": {},
+        "high_low": null,
+        "note": "Sin muestra suficiente: índice neutro (0)."
+      }
+    },
+    {
+      "id": "madars-razma",
+      "name": "Madars Razma",
+      "country": "LAT",
+      "nickname": null,
+      "oom_rank": null,
+      "seed": null,
+      "category": "ranked",
+      "data_quality": "sin datos",
+      "stats": null,
+      "form": {
+        "last10": [],
+        "trend_avg_3m": null
+      },
+      "series": [],
+      "worlds_history": [],
+      "pressure": {
+        "index": 0.0,
+        "raw": 0.0,
+        "n_high": 0,
+        "components": {},
+        "high_low": null,
+        "note": "Sin muestra suficiente: índice neutro (0)."
+      }
+    },
+    {
+      "id": "maik-kuivenhoven",
+      "name": "Maik Kuivenhoven",
+      "country": "NED",
+      "nickname": null,
+      "oom_rank": null,
+      "seed": null,
+      "category": "ranked",
+      "data_quality": "sin datos",
+      "stats": null,
+      "form": {
+        "last10": [],
+        "trend_avg_3m": null
+      },
+      "series": [],
+      "worlds_history": [],
+      "pressure": {
+        "index": 0.0,
+        "raw": 0.0,
+        "n_high": 0,
+        "components": {},
+        "high_low": null,
+        "note": "Sin muestra suficiente: índice neutro (0)."
+      }
+    },
+    {
+      "id": "mal-cuming",
+      "name": "Mal Cuming",
+      "country": "AUS",
+      "nickname": null,
+      "oom_rank": null,
+      "seed": null,
+      "category": "qualifier",
+      "data_quality": "sin datos",
+      "stats": null,
+      "form": {
+        "last10": [],
+        "trend_avg_3m": null
+      },
+      "series": [],
+      "worlds_history": [],
+      "pressure": {
+        "index": 0.0,
+        "raw": 0.0,
+        "n_high": 0,
+        "components": {},
+        "high_low": null,
+        "note": "Sin muestra suficiente: índice neutro (0)."
+      }
+    },
+    {
+      "id": "man-lok-leung",
+      "name": "Man Lok Leung",
+      "country": "HKG",
+      "nickname": null,
+      "oom_rank": null,
+      "seed": null,
+      "category": "qualifier",
+      "data_quality": "sin datos",
+      "stats": null,
+      "form": {
+        "last10": [],
+        "trend_avg_3m": null
+      },
+      "series": [],
+      "worlds_history": [],
+      "pressure": {
+        "index": 0.0,
+        "raw": 0.0,
+        "n_high": 0,
+        "components": {},
+        "high_low": null,
+        "note": "Sin muestra suficiente: índice neutro (0)."
+      }
+    },
+    {
+      "id": "mario-vandenbogaerde",
+      "name": "Mario Vandenbogaerde",
+      "country": "BEL",
+      "nickname": null,
+      "oom_rank": null,
+      "seed": null,
+      "category": "qualifier",
+      "data_quality": "sin datos",
+      "stats": null,
+      "form": {
+        "last10": [],
+        "trend_avg_3m": null
+      },
+      "series": [],
+      "worlds_history": [],
+      "pressure": {
+        "index": 0.0,
+        "raw": 0.0,
+        "n_high": 0,
+        "components": {},
+        "high_low": null,
+        "note": "Sin muestra suficiente: índice neutro (0)."
+      }
+    },
+    {
+      "id": "max-hopp",
+      "name": "Max Hopp",
+      "country": "GER",
+      "nickname": null,
+      "oom_rank": null,
+      "seed": null,
+      "category": "ranked",
+      "data_quality": "sin datos",
+      "stats": null,
+      "form": {
+        "last10": [],
+        "trend_avg_3m": null
+      },
+      "series": [],
+      "worlds_history": [],
+      "pressure": {
+        "index": 0.0,
+        "raw": 0.0,
+        "n_high": 0,
+        "components": {},
+        "high_low": null,
+        "note": "Sin muestra suficiente: índice neutro (0)."
+      }
+    },
+    {
+      "id": "mensur-suljovic",
+      "name": "Mensur Suljovic",
+      "country": "AUT",
+      "nickname": null,
+      "oom_rank": null,
+      "seed": null,
+      "category": "ranked",
+      "data_quality": "sin datos",
+      "stats": null,
+      "form": {
+        "last10": [],
+        "trend_avg_3m": null
+      },
+      "series": [],
+      "worlds_history": [],
+      "pressure": {
+        "index": 0.0,
+        "raw": 0.0,
+        "n_high": 0,
+        "components": {},
+        "high_low": null,
+        "note": "Sin muestra suficiente: índice neutro (0)."
+      }
+    },
+    {
+      "id": "michael-smith",
+      "name": "Michael Smith",
+      "country": "ENG",
+      "nickname": "Bully Boy",
+      "oom_rank": null,
+      "seed": null,
+      "category": "ranked",
+      "data_quality": "sin datos",
+      "stats": null,
+      "form": {
+        "last10": [],
+        "trend_avg_3m": null
+      },
+      "series": [],
+      "worlds_history": [],
+      "pressure": {
+        "index": 0.0,
+        "raw": 0.0,
+        "n_high": 0,
+        "components": {},
+        "high_low": null,
+        "note": "Sin muestra suficiente: índice neutro (0)."
+      }
+    },
+    {
+      "id": "mickey-mansell",
+      "name": "Mickey Mansell",
+      "country": "NIR",
+      "nickname": null,
+      "oom_rank": null,
+      "seed": null,
+      "category": "ranked",
+      "data_quality": "sin datos",
+      "stats": null,
+      "form": {
+        "last10": [],
+        "trend_avg_3m": null
+      },
+      "series": [],
+      "worlds_history": [],
+      "pressure": {
+        "index": 0.0,
+        "raw": 0.0,
+        "n_high": 0,
+        "components": {},
+        "high_low": null,
+        "note": "Sin muestra suficiente: índice neutro (0)."
+      }
+    },
+    {
+      "id": "mike-de-decker",
+      "name": "Mike De Decker",
+      "country": "BEL",
+      "nickname": null,
+      "oom_rank": null,
+      "seed": null,
+      "category": "ranked",
+      "data_quality": "sin datos",
+      "stats": null,
+      "form": {
+        "last10": [],
+        "trend_avg_3m": null
+      },
+      "series": [],
+      "worlds_history": [],
+      "pressure": {
+        "index": 0.0,
+        "raw": 0.0,
+        "n_high": 0,
+        "components": {},
+        "high_low": null,
+        "note": "Sin muestra suficiente: índice neutro (0)."
+      }
+    },
+    {
+      "id": "motomu-sakai",
+      "name": "Motomu Sakai",
+      "country": "JPN",
+      "nickname": null,
+      "oom_rank": null,
+      "seed": null,
+      "category": "qualifier",
+      "data_quality": "sin datos",
+      "stats": null,
+      "form": {
+        "last10": [],
+        "trend_avg_3m": null
+      },
+      "series": [],
+      "worlds_history": [],
+      "pressure": {
+        "index": 0.0,
+        "raw": 0.0,
+        "n_high": 0,
+        "components": {},
+        "high_low": null,
+        "note": "Sin muestra suficiente: índice neutro (0)."
+      }
+    },
+    {
+      "id": "nitin-kumar",
+      "name": "Nitin Kumar",
+      "country": "IND",
+      "nickname": null,
+      "oom_rank": null,
+      "seed": null,
+      "category": "qualifier",
+      "data_quality": "sin datos",
+      "stats": null,
+      "form": {
+        "last10": [],
+        "trend_avg_3m": null
+      },
+      "series": [],
+      "worlds_history": [],
+      "pressure": {
+        "index": 0.0,
+        "raw": 0.0,
+        "n_high": 0,
+        "components": {},
+        "high_low": null,
+        "note": "Sin muestra suficiente: índice neutro (0)."
+      }
+    },
+    {
+      "id": "owen-bates",
+      "name": "Owen Bates",
+      "country": "ENG",
+      "nickname": null,
+      "oom_rank": null,
+      "seed": null,
+      "category": "qualifier",
+      "data_quality": "sin datos",
+      "stats": null,
+      "form": {
+        "last10": [],
+        "trend_avg_3m": null
+      },
+      "series": [],
+      "worlds_history": [],
+      "pressure": {
+        "index": 0.0,
+        "raw": 0.0,
+        "n_high": 0,
+        "components": {},
+        "high_low": null,
+        "note": "Sin muestra suficiente: índice neutro (0)."
+      }
+    },
+    {
+      "id": "paolo-nebrida",
+      "name": "Paolo Nebrida",
+      "country": "PHI",
+      "nickname": null,
+      "oom_rank": null,
+      "seed": null,
+      "category": "qualifier",
+      "data_quality": "sin datos",
+      "stats": null,
+      "form": {
+        "last10": [],
+        "trend_avg_3m": null
+      },
+      "series": [],
+      "worlds_history": [],
+      "pressure": {
+        "index": 0.0,
+        "raw": 0.0,
+        "n_high": 0,
+        "components": {},
+        "high_low": null,
+        "note": "Sin muestra suficiente: índice neutro (0)."
+      }
+    },
+    {
+      "id": "paul-krohne",
+      "name": "Paul Krohne",
+      "country": "GER",
+      "nickname": null,
+      "oom_rank": null,
+      "seed": null,
+      "category": "qualifier",
+      "data_quality": "sin datos",
+      "stats": null,
+      "form": {
+        "last10": [],
+        "trend_avg_3m": null
+      },
+      "series": [],
+      "worlds_history": [],
+      "pressure": {
+        "index": 0.0,
+        "raw": 0.0,
+        "n_high": 0,
+        "components": {},
+        "high_low": null,
+        "note": "Sin muestra suficiente: índice neutro (0)."
+      }
+    },
+    {
+      "id": "peter-wright",
+      "name": "Peter Wright",
+      "country": "SCO",
+      "nickname": "Snakebite",
+      "oom_rank": null,
+      "seed": null,
+      "category": "ranked",
+      "data_quality": "sin datos",
+      "stats": null,
+      "form": {
+        "last10": [],
+        "trend_avg_3m": null
+      },
+      "series": [],
+      "worlds_history": [],
+      "pressure": {
+        "index": 0.0,
+        "raw": 0.0,
+        "n_high": 0,
+        "components": {},
+        "high_low": null,
+        "note": "Sin muestra suficiente: índice neutro (0)."
+      }
+    },
+    {
+      "id": "raymond-smith",
+      "name": "Raymond Smith",
+      "country": "AUS",
+      "nickname": null,
+      "oom_rank": null,
+      "seed": null,
+      "category": "qualifier",
+      "data_quality": "sin datos",
+      "stats": null,
+      "form": {
+        "last10": [],
+        "trend_avg_3m": null
+      },
+      "series": [],
+      "worlds_history": [],
+      "pressure": {
+        "index": 0.0,
+        "raw": 0.0,
+        "n_high": 0,
+        "components": {},
+        "high_low": null,
+        "note": "Sin muestra suficiente: índice neutro (0)."
+      }
+    },
+    {
+      "id": "raymond-van-barneveld",
+      "name": "Raymond van Barneveld",
+      "country": "NED",
+      "nickname": "Barney",
+      "oom_rank": null,
+      "seed": null,
+      "category": "ranked",
+      "data_quality": "sin datos",
+      "stats": null,
+      "form": {
+        "last10": [],
+        "trend_avg_3m": null
+      },
+      "series": [],
+      "worlds_history": [],
+      "pressure": {
+        "index": 0.0,
+        "raw": 0.0,
+        "n_high": 0,
+        "components": {},
+        "high_low": null,
+        "note": "Sin muestra suficiente: índice neutro (0)."
+      }
+    },
+    {
+      "id": "ricardo-pietreczko",
+      "name": "Ricardo Pietreczko",
+      "country": "GER",
+      "nickname": null,
+      "oom_rank": null,
+      "seed": null,
+      "category": "ranked",
+      "data_quality": "sin datos",
+      "stats": null,
+      "form": {
+        "last10": [],
+        "trend_avg_3m": null
+      },
+      "series": [],
+      "worlds_history": [],
+      "pressure": {
+        "index": 0.0,
+        "raw": 0.0,
+        "n_high": 0,
+        "components": {},
+        "high_low": null,
+        "note": "Sin muestra suficiente: índice neutro (0)."
+      }
+    },
+    {
+      "id": "richard-veenstra",
+      "name": "Richard Veenstra",
+      "country": "NED",
+      "nickname": null,
+      "oom_rank": null,
+      "seed": null,
+      "category": "ranked",
+      "data_quality": "sin datos",
+      "stats": null,
+      "form": {
+        "last10": [],
+        "trend_avg_3m": null
+      },
+      "series": [],
+      "worlds_history": [],
+      "pressure": {
+        "index": 0.0,
+        "raw": 0.0,
+        "n_high": 0,
+        "components": {},
+        "high_low": null,
+        "note": "Sin muestra suficiente: índice neutro (0)."
+      }
+    },
+    {
+      "id": "ricky-evans",
+      "name": "Ricky Evans",
+      "country": "ENG",
+      "nickname": null,
+      "oom_rank": null,
+      "seed": null,
+      "category": "ranked",
+      "data_quality": "sin datos",
+      "stats": null,
+      "form": {
+        "last10": [],
+        "trend_avg_3m": null
+      },
+      "series": [],
+      "worlds_history": [],
+      "pressure": {
+        "index": 0.0,
+        "raw": 0.0,
+        "n_high": 0,
+        "components": {},
+        "high_low": null,
+        "note": "Sin muestra suficiente: índice neutro (0)."
+      }
+    },
+    {
+      "id": "ritchie-edhouse",
+      "name": "Ritchie Edhouse",
+      "country": "ENG",
+      "nickname": null,
+      "oom_rank": null,
+      "seed": null,
+      "category": "ranked",
+      "data_quality": "sin datos",
+      "stats": null,
+      "form": {
+        "last10": [],
+        "trend_avg_3m": null
+      },
+      "series": [],
+      "worlds_history": [],
+      "pressure": {
+        "index": 0.0,
+        "raw": 0.0,
+        "n_high": 0,
+        "components": {},
+        "high_low": null,
+        "note": "Sin muestra suficiente: índice neutro (0)."
+      }
+    },
+    {
+      "id": "rob-owen",
+      "name": "Rob Owen",
+      "country": "WAL",
+      "nickname": null,
+      "oom_rank": null,
+      "seed": null,
+      "category": "ranked",
+      "data_quality": "sin datos",
+      "stats": null,
+      "form": {
+        "last10": [],
+        "trend_avg_3m": null
+      },
+      "series": [],
+      "worlds_history": [],
+      "pressure": {
+        "index": 0.0,
+        "raw": 0.0,
+        "n_high": 0,
+        "components": {},
+        "high_low": null,
+        "note": "Sin muestra suficiente: índice neutro (0)."
+      }
+    },
+    {
+      "id": "rudie-van-staden",
+      "name": "Rudie van Staden",
+      "country": "RSA",
+      "nickname": null,
+      "oom_rank": null,
+      "seed": null,
+      "category": "qualifier",
+      "data_quality": "sin datos",
+      "stats": null,
+      "form": {
+        "last10": [],
+        "trend_avg_3m": null
+      },
+      "series": [],
+      "worlds_history": [],
+      "pressure": {
+        "index": 0.0,
+        "raw": 0.0,
+        "n_high": 0,
+        "components": {},
+        "high_low": null,
+        "note": "Sin muestra suficiente: índice neutro (0)."
+      }
+    },
+    {
+      "id": "rusty-jake-rodriguez",
+      "name": "Rusty-Jake Rodriguez",
+      "country": "AUT",
+      "nickname": null,
+      "oom_rank": null,
+      "seed": null,
+      "category": "qualifier",
+      "data_quality": "sin datos",
+      "stats": null,
+      "form": {
+        "last10": [],
+        "trend_avg_3m": null
+      },
+      "series": [],
+      "worlds_history": [],
+      "pressure": {
+        "index": 0.0,
+        "raw": 0.0,
+        "n_high": 0,
+        "components": {},
+        "high_low": null,
+        "note": "Sin muestra suficiente: índice neutro (0)."
+      }
+    },
+    {
+      "id": "ryuta-arihara",
+      "name": "Ryuta Arihara",
+      "country": "JPN",
+      "nickname": null,
+      "oom_rank": null,
+      "seed": null,
+      "category": "qualifier",
+      "data_quality": "sin datos",
+      "stats": null,
+      "form": {
+        "last10": [],
+        "trend_avg_3m": null
+      },
+      "series": [],
+      "worlds_history": [],
+      "pressure": {
+        "index": 0.0,
+        "raw": 0.0,
+        "n_high": 0,
+        "components": {},
+        "high_low": null,
+        "note": "Sin muestra suficiente: índice neutro (0)."
+      }
+    },
+    {
+      "id": "scott-williams",
+      "name": "Scott Williams",
+      "country": "ENG",
+      "nickname": null,
+      "oom_rank": null,
+      "seed": null,
+      "category": "ranked",
+      "data_quality": "sin datos",
+      "stats": null,
+      "form": {
+        "last10": [],
+        "trend_avg_3m": null
+      },
+      "series": [],
+      "worlds_history": [],
+      "pressure": {
+        "index": 0.0,
+        "raw": 0.0,
+        "n_high": 0,
+        "components": {},
+        "high_low": null,
+        "note": "Sin muestra suficiente: índice neutro (0)."
+      }
+    },
+    {
+      "id": "sebastian-bialecki",
+      "name": "Sebastian Bialecki",
+      "country": "POL",
+      "nickname": null,
+      "oom_rank": null,
+      "seed": null,
+      "category": "ranked",
+      "data_quality": "sin datos",
+      "stats": null,
+      "form": {
+        "last10": [],
+        "trend_avg_3m": null
+      },
+      "series": [],
+      "worlds_history": [],
+      "pressure": {
+        "index": 0.0,
+        "raw": 0.0,
+        "n_high": 0,
+        "components": {},
+        "high_low": null,
+        "note": "Sin muestra suficiente: índice neutro (0)."
+      }
+    },
+    {
+      "id": "stef-kosters",
+      "name": "Stef Kosters",
+      "country": "NED",
+      "nickname": null,
+      "oom_rank": null,
+      "seed": null,
+      "category": "qualifier",
+      "data_quality": "sin datos",
+      "stats": null,
+      "form": {
+        "last10": [],
+        "trend_avg_3m": null
+      },
+      "series": [],
+      "worlds_history": [],
+      "pressure": {
+        "index": 0.0,
+        "raw": 0.0,
+        "n_high": 0,
+        "components": {},
+        "high_low": null,
+        "note": "Sin muestra suficiente: índice neutro (0)."
+      }
+    },
+    {
+      "id": "tom-bissell",
+      "name": "Tom Bissell",
+      "country": "ENG",
+      "nickname": null,
+      "oom_rank": null,
+      "seed": null,
+      "category": "qualifier",
+      "data_quality": "sin datos",
+      "stats": null,
+      "form": {
+        "last10": [],
+        "trend_avg_3m": null
+      },
+      "series": [],
+      "worlds_history": [],
+      "pressure": {
+        "index": 0.0,
+        "raw": 0.0,
+        "n_high": 0,
+        "components": {},
+        "high_low": null,
+        "note": "Sin muestra suficiente: índice neutro (0)."
+      }
+    },
+    {
+      "id": "tom-sykes",
+      "name": "Tom Sykes",
+      "country": "ENG",
+      "nickname": null,
+      "oom_rank": null,
+      "seed": null,
+      "category": "qualifier",
+      "data_quality": "sin datos",
+      "stats": null,
+      "form": {
+        "last10": [],
+        "trend_avg_3m": null
+      },
+      "series": [],
+      "worlds_history": [],
+      "pressure": {
+        "index": 0.0,
+        "raw": 0.0,
+        "n_high": 0,
+        "components": {},
+        "high_low": null,
+        "note": "Sin muestra suficiente: índice neutro (0)."
+      }
+    },
+    {
+      "id": "tommy-morris",
+      "name": "Tommy Morris",
+      "country": null,
+      "nickname": null,
+      "oom_rank": null,
+      "seed": null,
+      "category": "qualifier",
+      "data_quality": "sin datos",
+      "stats": null,
+      "form": {
+        "last10": [],
+        "trend_avg_3m": null
+      },
+      "series": [],
+      "worlds_history": [],
+      "pressure": {
+        "index": 0.0,
+        "raw": 0.0,
+        "n_high": 0,
+        "components": {},
+        "high_low": null,
+        "note": "Sin muestra suficiente: índice neutro (0)."
+      }
+    },
+    {
+      "id": "vicky-pruim",
+      "name": "Vicky Pruim",
+      "country": "NED",
+      "nickname": null,
+      "oom_rank": null,
+      "seed": null,
+      "category": "qualifier",
+      "data_quality": "sin datos",
+      "stats": null,
+      "form": {
+        "last10": [],
+        "trend_avg_3m": null
+      },
+      "series": [],
+      "worlds_history": [],
+      "pressure": {
+        "index": 0.0,
+        "raw": 0.0,
+        "n_high": 0,
+        "components": {},
+        "high_low": null,
+        "note": "Sin muestra suficiente: índice neutro (0)."
+      }
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "odds.json (cuotas decimales)",
+  "type": "object",
+  "properties": {
+    "updated_utc": {"type": ["string", "null"]},
+    "bookmaker": {"type": "string"},
+    "matches": {"type": "object", "additionalProperties": {"type": "object"}},
+    "outright": {"type": "object", "additionalProperties": {"type": "number", "exclusiveMinimum": 1}}
+  }
+}

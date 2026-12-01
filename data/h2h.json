@@ -1,0 +1,70 @@
+{
+  "christian-kist|luke-littler": {
+    "w": [
+      0,
+      1
+    ],
+    "last": [
+      {
+        "date": "2023-12-20",
+        "event": "Mundial 2024",
+        "score": [
+          0,
+          3
+        ],
+        "winner": "luke-littler"
+      }
+    ]
+  },
+  "gian-van-veen|luke-littler": {
+    "w": [
+      0,
+      1
+    ],
+    "last": [
+      {
+        "date": "2026-01-03",
+        "event": "Mundial 2026",
+        "score": [
+          1,
+          7
+        ],
+        "winner": "luke-littler"
+      }
+    ]
+  },
+  "luke-humphries|luke-littler": {
+    "w": [
+      1,
+      0
+    ],
+    "last": [
+      {
+        "date": "2024-01-03",
+        "event": "Mundial 2024",
+        "score": [
+          7,
+          4
+        ],
+        "winner": "luke-humphries"
+      }
+    ]
+  },
+  "luke-littler|michael-van-gerwen": {
+    "w": [
+      1,
+      0
+    ],
+    "last": [
+      {
+        "date": "2025-01-03",
+        "event": "Mundial 2025",
+        "score": [
+          7,
+          3
+        ],
+        "winner": "luke-littler"
+      }
+    ]
+  }
+}

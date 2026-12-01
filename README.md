@@ -1,0 +1,217 @@
+# El Oche: estadísticas y predicciones del Mundial PDC 2026/27
+
+Web estática para GitHub Pages que analiza a los 128 jugadores del Mundial de dardos de la PDC (Alexandra Palace, 11 de diciembre de 2026 al 3 de enero de 2027), calcula un **índice de presión** para cada uno y predice todos los mercados de cada partido. El cuadro se actualiza solo durante el torneo.
+
+- **Inicio:** próximo partido, partidos del día, favoritos al título y selecciones con valor según tus cuotas.
+- **Cuadro:** el bracket completo; avanza con los resultados reales.
+- **Primera ronda:** los 64 partidos del sorteo, ordenables y filtrables.
+- **Jugadores** y **ficha de jugador:** estadísticas, índice de presión, evolución e historial en el Mundial.
+- **Cara a cara:** dos jugadores cualesquiera en cualquier ronda.
+- **Cómo funciona:** el modelo explicado, más el backtest.
+
+Todo se calcula en el navegador o en GitHub Actions a partir de los JSON del repo. No hay servidor ni base de datos, y el navegador nunca llama a webs externas (solo carga las fuentes y Chart.js desde un CDN).
+
+> Las probabilidades son estimaciones de un modelo, no garantías.
+
+---
+
+## Estructura
+
+```
+index.html               Página única (rutas con #/…)
+css/styles.css           Estilos, móvil primero, modo claro y oscuro
+js/
+  model.js               EL MODELO: leg → set → partido, Monte Carlo, torneo (lo usan la web y Node)
+  markets.js             Mercados, cuota justa, valor esperado frente a odds.json
+  rng.js                 Aleatorio con semilla (resultados reproducibles)
+  app.js, ui.js          Arranque, router y componentes
+  views/*.js             Una vista por página
+data/
+  config.json            Formato del torneo y parámetros del modelo (editable)
+  draw.json              Cuadro (lo genera scripts/load_draw.py)
+  results.json           Resultados del Mundial en curso (editable a mano)
+  odds.json              Tus cuotas (a mano)
+  players.json           Fichas + índice de presión (generado)
+  matches.json           Histórico de partidos (generado)
+  predictions.json       Predicciones precalculadas (generado)
+  h2h.json, backtest.json, meta.json, player_matches/*.json   (generados)
+manual/
+  draw_2026-27.csv       Sorteo en orden de cuadro
+  players_meta.csv       País, ranking, apodo e identificador en fuentes externas
+  player_stats.csv       Estadísticas cargadas a mano (rellenan huecos)
+  matches/*.csv          Tus partidos históricos en CSV (plan B universal)
+  plantillas/            Plantillas de CSV
+  sources.json           Qué fuentes descargar
+scripts/
+  fetch_history.py       Histórico → matches.json
+  build_players.py       Estadísticas + índice de presión → players.json
+  load_draw.py           CSV del sorteo → draw.json
+  update_results.py      Resultados del día → results.json
+  compute_predictions.mjs  Predicciones → predictions.json (Node, mismo modelo que la web)
+  backtest.py / .mjs     Backtest con Mundiales anteriores
+  validate.py            Valida todo antes de publicar
+  lib/, sources/         Descarga con caché y robots.txt; fuentes Wikipedia, tablas HTML y CSV
+schemas/                 JSON Schema de cada archivo
+.github/workflows/update.yml
+```
+
+---
+
+## 1. Activar GitHub Pages y Actions
+
+1. **Visibilidad del repo.** GitHub Pages en un repositorio **privado** solo funciona con un plan de pago (Pro, Team o Enterprise). Con la cuenta gratuita, hazlo público en *Settings → General → Danger Zone → Change visibility*.
+2. **Pages.** En *Settings → Pages → Build and deployment → Source*, elige **GitHub Actions**. El propio workflow publica la web.
+3. **Permisos del workflow.** En *Settings → Actions → General → Workflow permissions*, marca **Read and write permissions** y guarda. Sin esto el workflow no puede hacer commit de los datos.
+4. **Primera publicación.** En la pestaña *Actions*, abre «Actualizar datos y publicar» y pulsa **Run workflow** (marca «Descargar también el histórico completo» la primera vez). Cuando termine, la web estará en `https://<tu-usuario>.github.io/<repo>/`.
+5. Opcional: añade un secreto o variable `DARDOS_CONTACT` con tu email o la URL del repo, para que el User-Agent de las descargas sea identificable.
+
+### Cuándo se ejecuta solo
+
+| Cuándo | Hora UTC | Hora en España | Qué hace |
+|---|---|---|---|
+| 11–31 dic y 1–3 ene | 16:45 | 17:45 | Resultados tras la sesión de tarde |
+| 11–31 dic y 1–3 ene | 23:50 | 00:50 | Resultados tras la sesión de noche |
+| 12 dic – 4 ene | 07:15 | 08:15 | Repaso por si algo llegó tarde |
+| Todos los lunes | 04:00 | 05:00 | Histórico completo, estadísticas y backtest |
+| Cada push a `main` | — | — | Recalcula predicciones y vuelve a publicar |
+
+En cada ejecución: descarga, reconstruye las estadísticas, recalcula las predicciones, **valida** todo y solo hace commit si hay cambios. Si la validación falla, restaura los datos anteriores, no publica y el workflow sale en rojo para que te enteres.
+
+---
+
+## 2. Ejecutar en local
+
+```bash
+pip install -r scripts/requirements.txt          # Python 3.10+
+cd scripts
+python load_draw.py                              # cuadro (ya está generado)
+python fetch_history.py                          # histórico (o --only csv para no usar la red)
+python build_players.py                          # fichas + índice de presión
+cd ..
+node scripts/compute_predictions.mjs             # predicciones (Node 18+, sin dependencias)
+python scripts/backtest.py                       # backtest
+python scripts/validate.py
+python -m http.server 8000                       # abre http://localhost:8000
+```
+
+Abrir `index.html` con doble clic no funciona: el navegador bloquea la lectura de los JSON desde el disco. Usa el servidor local.
+
+---
+
+## 3. Datos: de dónde salen y qué hacer si una fuente falla
+
+| Fuente | Para qué | Estado |
+|---|---|---|
+| `manual/matches/*.csv` | Histórico con todas las estadísticas | Siempre activa; la más fiable |
+| Wikipedia (API de MediaWiki) | Mundiales anteriores y resultados en directo | Activa. Lee las plantillas de cuadro (`RDn-teamNN` / `RDn-scoreNN`) |
+| Tablas de resultados por jugador (p. ej. dartsdatabase.co.uk) | Partidos de todo el circuito con medias | **Desactivada** hasta que revises sus términos y rellenes los identificadores |
+
+Las descargas respetan `robots.txt`, esperan 4 s entre peticiones al mismo dominio y guardan caché en `.cache/`.
+
+**Importante, sobre la verificación:** desde el entorno donde se escribió este código no había acceso a esas webs, así que los lectores de Wikipedia y de tablas HTML **no se han probado contra las páginas reales**. Están hechos a la defensiva: si no reconocen nada, no tocan los datos y dejan el aviso en `data/meta.json` y en el log del workflow. Revisa el log de la primera ejecución. Si no carga partidos, el plan B es el CSV.
+
+### Activar las tablas por jugador
+1. Comprueba los términos de uso de la web.
+2. En `manual/sources.json` pon `"enabled": true` en `player_tables` y ajusta `url_template` a la URL real de la página de resultados de un jugador, con `{key}` donde va su identificador.
+3. Rellena la columna `dartsdatabase_key` de `manual/players_meta.csv`.
+
+El lector detecta las columnas por el texto de la cabecera (fecha, torneo, rival, resultado, media…).
+
+### Cargar el histórico desde CSV
+Copia `manual/plantillas/matches_template.csv` a `manual/matches/mis_partidos.csv` y añade una fila por partido. Solo son obligatorias `date, p1, p2, score1, score2`, aunque cuantas más columnas rellenes, mejor sale el índice de presión:
+- `tier`: `worlds`, `tv_major`, `euro_tour`, `floor` u `other`.
+- `decider`: `1` si llegó al set o leg decisivo.
+- `md_hit/md_att`: dardos de partido.
+- `comeback`: `1` o `2`, el jugador que remontó.
+
+### Estadísticas sueltas a mano
+`manual/player_stats.csv` rellena los huecos de cualquier jugador. Ahora lleva **10 jugadores con valores de ejemplo aproximados** (columna `source = ejemplo`) para que la web funcione desde el primer día; la web los marca como «ejemplo». En cuanto el histórico real tenga al menos 5 partidos con media de un jugador, sus datos reales mandan. Si pones `source = override`, tus valores sustituyen a los calculados.
+
+### Recencia
+Hay histórico desde 2015 (y Mundiales desde 2008), pero lo reciente pesa más: cada partido pierde la mitad de su peso cada 180 días, con un suelo del 5%. Se ajusta en `data/config.json → history`.
+
+---
+
+## 4. Cargar el cuadro del sorteo
+
+El sorteo de esta edición ya está en `manual/draw_2026-27.csv` y `data/draw.json`. El orden se contrastó con el comunicado de la PDC del 30/11/2026. Para otra edición o para corregirlo:
+
+1. Edita el CSV: **64 filas en orden de cuadro, de arriba abajo**. Los partidos 1 y 2 se cruzan en segunda ronda, el 3 y el 4, etc. `cat_a`/`cat_b` valen `seed`, `ranked` o `qualifier`.
+2. Opcional: rellena `scheduled_utc` (hora UTC, p. ej. `2026-12-12T12:30:00Z`) cuando la PDC publique el orden de juego. Ahora solo está confirmada la hora de Littler contra Kist.
+3. Ejecuta `python scripts/load_draw.py`, o haz push y el workflow regenera todo.
+
+---
+
+## 5. Corregir resultados a mano (plan B)
+
+Si la descarga automática falla o se equivoca, edita `data/results.json` **desde la web de GitHub**:
+
+1. Abre `data/results.json` en el repo y pulsa el lápiz (*Edit this file*).
+2. Añade o corrige la entrada del partido. La clave es el id de `draw.json` (`R1-01` … `R1-64`, `R2-01` … `F-01`):
+
+```json
+"results": {
+  "R1-01": { "score": [3, 1], "locked": true, "source": "manual",
+             "stats": { "a": { "avg": 101.4, "s180": 9, "highest_co": 130 },
+                        "b": { "avg": 90.2,  "s180": 3, "highest_co": 88 } } }
+}
+```
+
+- `score` = `[sets del jugador a, sets del jugador b]`. En primera ronda, `a` y `b` son los de `draw.json`. De segunda ronda en adelante, **`a` es el ganador del primer partido de `from`** (el de arriba en el cuadro).
+- `locked: true` impide que la actualización automática lo sobrescriba.
+- `stats` es opcional.
+- Cuidado con las comas: entre entradas va coma y tras la última no.
+
+3. Pulsa *Commit changes*. El workflow se lanza solo, valida el archivo y, si hay un error (un 4-1 en un partido a 5 sets, por ejemplo), sale en rojo sin publicar nada. Corrige y vuelve a guardar.
+
+---
+
+## 6. Añadir cuotas
+
+Edita `data/odds.json` con cuotas **decimales**. `a` y `b` son los jugadores del partido en `draw.json`:
+
+```json
+{
+  "bookmaker": "Mi casa",
+  "matches": {
+    "R1-09": {
+      "winner":        { "a": 1.55, "b": 2.40 },
+      "correct_score": { "3-0": 4.5, "3-1": 4.0, "3-2": 5.5, "2-3": 6.5, "1-3": 7.0, "0-3": 11 },
+      "total_sets":    { "line": 3.5, "over": 1.60, "under": 2.25 },
+      "handicap_sets": { "line": 1.5, "a": 2.6, "b": 4.5 },
+      "total_legs":    { "line": 13.5, "over": 1.85, "under": 1.90 },
+      "first_set":     { "a": 1.7, "b": 2.1 },
+      "first_leg":     { "a": 1.6, "b": 2.3 },
+      "total_180s":    { "line": 7.5, "over": 1.85, "under": 1.90 },
+      "a_180s":        { "line": 3.5, "over": 1.8, "under": 1.95 },
+      "b_180s":        { "line": 3.5, "over": 1.8, "under": 1.95 },
+      "most_180s":     { "a": 1.9, "b": 2.0, "tie": 9.0 },
+      "co_100plus":    { "yes": 1.15 },
+      "co_170":        { "yes": 9.0 },
+      "bull_finish":   { "yes": 2.5 },
+      "highest_co":    { "<100": 6.0, "100-129": 2.6, "130-149": 3.2, "150-169": 5.5, "170": 12 },
+      "nine_darter":   { "yes": 21 },
+      "avg_a":         { "line": 94.5, "over": 1.85, "under": 1.90 },
+      "avg_b":         { "line": 93.5, "over": 1.85, "under": 1.90 }
+    }
+  },
+  "outright": { "luke-littler": 2.25, "gian-van-veen": 8.0 }
+}
+```
+
+Pon solo los mercados que tengas. En el handicap, `line: 1.5` significa «−1.5 sets» para el lado que elijas. La web calcula la probabilidad implícita, el valor esperado (`probabilidad × cuota − 1`) y marca en latón lo que supere el umbral `value_threshold_ev` de `config.json` (5% por defecto). El archivo trae unas cuotas de **ejemplo**: bórralas al meter las tuyas.
+
+---
+
+## 7. Ajustar el modelo
+
+Todos los parámetros están en `data/config.json → model` y se explican en la página *Cómo funciona*. Los más útiles:
+
+- `day_sd`: variabilidad de la «forma del día». Si sube, hay más sorpresas.
+- `beta_avg`: lo que pesa cada punto de diferencia de media.
+- `pressure_weight_by_round` y `pressure_decider_multiplier`: cuánto influye el índice de presión.
+- `pressure_shrinkage_k`: cuántos partidos hacen falta para fiarse del índice.
+
+Tras cambiarlos, el backtest (cada lunes, o a mano) te dice si el modelo mejora: menor Brier y log-loss es mejor.
+
+Si el reglamento oficial de esta edición dice otra cosa sobre el set decisivo (dos legs de diferencia y muerte súbita a 5-5), cámbialo en `config.json → deciding_set`.

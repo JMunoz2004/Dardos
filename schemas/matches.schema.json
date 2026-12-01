@@ -1,0 +1,16 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "matches.json",
+  "type": "object",
+  "required": ["matches"],
+  "properties": {
+    "matches": {"type": "array", "items": {
+      "type": "object", "required": ["id", "date", "p1", "p2", "score"],
+      "properties": {
+        "date": {"type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"},
+        "tier": {"enum": ["worlds", "tv_major", "euro_tour", "floor", "other"]},
+        "format": {"type": "object", "properties": {"type": {"enum": ["sets", "legs"]}, "best_of": {"type": "integer"}}},
+        "score": {"type": "array", "minItems": 2, "maxItems": 2}
+      }}}
+  }
+}

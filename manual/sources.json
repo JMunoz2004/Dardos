@@ -1,0 +1,17 @@
+{
+  "comment": "Fuentes para scripts/fetch_history.py. Activa solo las que permitan sus términos de uso. Los CSV de manual/matches/ se cargan siempre.",
+  "wikipedia_worlds": { "enabled": true, "from_year": 2008 },
+  "player_tables": {
+    "enabled": false,
+    "comment": "Plantilla de URL con {key}. Rellena la columna dartsdatabase_key de manual/players_meta.csv con el identificador de cada jugador en esa web. Comprueba antes la URL exacta de la página de resultados del jugador y sus términos de uso.",
+    "url_template": "https://www.dartsdatabase.co.uk/PlayerResults.aspx?playerKey={key}",
+    "max_age_hours": 20
+  },
+  "aliases": {
+    "comment": "nombre-en-la-fuente-en-slug: id-del-jugador",
+    "luke-humphries-darts-player": "luke-humphries",
+    "michael-smith-darts-player": "michael-smith",
+    "ross-smith-darts-player": "ross-smith",
+    "raymond-smith-darts-player": "raymond-smith"
+  }
+}

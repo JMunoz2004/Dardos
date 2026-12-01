@@ -1,0 +1,143 @@
+name: Actualizar datos y publicar
+
+on:
+  # Durante el Mundial (11 dic – 3 ene). El cron va en UTC; España = UTC+1.
+  # Sesión de tarde 12:30 UTC (acaba ~16:30) y de noche 19:00 UTC (acaba ~23:30).
+  schedule:
+    - cron: "45 16 11-31 12 *"   # 17:45 en España, tras la sesión de tarde
+    - cron: "50 23 11-31 12 *"   # 00:50 en España, tras la sesión de noche
+    - cron: "15 7 12-31 12 *"    # 08:15 en España, repaso por si algo llegó tarde
+    - cron: "45 16 1-3 1 *"
+    - cron: "50 23 1-3 1 *"
+    - cron: "15 7 1-4 1 *"
+    - cron: "0 4 * * 1"          # lunes 05:00 en España: histórico completo (todo el año)
+  # Botón "Run workflow" en la pestaña Actions
+  workflow_dispatch:
+    inputs:
+      history:
+        description: "Descargar también el histórico completo (tarda más)"
+        type: boolean
+        default: false
+      results:
+        description: "Buscar resultados nuevos del Mundial"
+        type: boolean
+        default: true
+  # Cualquier cambio en main (p. ej. corregir results.json o odds.json desde la web de GitHub)
+  # recalcula las predicciones y vuelve a publicar.
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: actualizar-datos
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: scripts/requirements.txt
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Instalar dependencias
+        run: pip install -r scripts/requirements.txt
+
+      - name: Restaurar caché de descargas
+        uses: actions/cache@v4
+        with:
+          path: .cache
+          key: http-${{ github.run_id }}
+          restore-keys: http-
+
+      - name: Decidir qué toca hacer
+        id: plan
+        run: |
+          EVENT="${{ github.event_name }}"
+          CRON="${{ github.event.schedule }}"
+          HISTORY=false; RESULTS=false
+          if [ "$EVENT" = "schedule" ]; then
+            if [ "$CRON" = "0 4 * * 1" ]; then HISTORY=true; else RESULTS=true; fi
+          elif [ "$EVENT" = "workflow_dispatch" ]; then
+            HISTORY="${{ inputs.history }}"; RESULTS="${{ inputs.results }}"
+          fi
+          echo "history=$HISTORY" >> "$GITHUB_OUTPUT"
+          echo "results=$RESULTS" >> "$GITHUB_OUTPUT"
+          echo "Histórico: $HISTORY. Resultados: $RESULTS."
+
+      - name: Copia de seguridad de data/
+        run: cp -r data /tmp/data-backup
+
+      - name: Histórico de partidos
+        if: steps.plan.outputs.history == 'true'
+        working-directory: scripts
+        run: python fetch_history.py || echo "::warning::La descarga del histórico falló; se conservan los datos anteriores"
+
+      - name: Resultados del Mundial
+        if: steps.plan.outputs.results == 'true'
+        working-directory: scripts
+        run: python update_results.py || echo "::warning::La descarga de resultados falló; results.json no se ha tocado"
+
+      - name: Estadísticas de jugadores e índice de presión
+        working-directory: scripts
+        run: python build_players.py
+
+      - name: Predicciones (mismo modelo que la web)
+        run: node scripts/compute_predictions.mjs
+
+      - name: Backtest
+        if: steps.plan.outputs.history == 'true'
+        working-directory: scripts
+        run: python backtest.py || echo "::warning::El backtest falló"
+
+      - name: Validar antes de publicar
+        working-directory: scripts
+        run: |
+          if ! python validate.py; then
+            echo "::error::Los datos nuevos no pasan la validación. Se restauran los anteriores y no se publica nada."
+            rm -rf ../data && cp -r /tmp/data-backup ../data
+            exit 1
+          fi
+
+      - name: Commit solo si hay cambios
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data
+          if git diff --cached --quiet; then
+            echo "Sin cambios en los datos."
+          else
+            git commit -m "Datos: actualización automática $(date -u +'%Y-%m-%d %H:%M') UTC"
+            git pull --rebase --autostash origin main
+            git push
+          fi
+
+      - name: Preparar la web
+        run: |
+          mkdir -p _site
+          cp -r index.html .nojekyll css js data _site/
+          rm -rf _site/data/snapshots
+
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+      - name: Publicar en GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

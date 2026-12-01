@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "draw.json",
+  "type": "object",
+  "required": ["edition", "players", "matches"],
+  "properties": {
+    "edition": {"type": "string"},
+    "players": {"type": "object", "additionalProperties": {
+      "type": "object", "required": ["name"],
+      "properties": {"name": {"type": "string"}, "seed": {"type": ["integer", "null"]},
+                     "category": {"enum": ["seed", "ranked", "qualifier"]}}}},
+    "matches": {"type": "array", "minItems": 127, "maxItems": 127, "items": {
+      "type": "object", "required": ["id", "round"],
+      "properties": {
+        "id": {"type": "string", "pattern": "^(R1|R2|R3|R4|QF|SF|F)-[0-9]{2}$"},
+        "round": {"enum": ["R1", "R2", "R3", "R4", "QF", "SF", "F"]},
+        "a": {"type": "string"}, "b": {"type": "string"},
+        "from": {"type": "array", "minItems": 2, "maxItems": 2, "items": {"type": "string"}},
+        "scheduled_utc": {"type": ["string", "null"]}
+      }}}
+  }
+}

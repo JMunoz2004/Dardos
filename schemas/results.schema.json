@@ -1,0 +1,30 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "results.json",
+  "type": "object",
+  "required": ["results"],
+  "properties": {
+    "updated_utc": {"type": ["string", "null"]},
+    "results": {"type": "object",
+      "propertyNames": {"pattern": "^(R1|R2|R3|R4|QF|SF|F)-[0-9]{2}$"},
+      "additionalProperties": {
+        "type": "object", "required": ["score"],
+        "properties": {
+          "score": {"type": "array", "minItems": 2, "maxItems": 2, "items": {"type": "integer", "minimum": 0, "maximum": 7}},
+          "winner": {"type": "string"},
+          "walkover": {"type": "boolean"},
+          "locked": {"type": "boolean"},
+          "source": {"type": "string"},
+          "legs": {"type": "array", "items": {"type": "array", "minItems": 2, "maxItems": 2, "items": {"type": "integer", "minimum": 0}}},
+          "stats": {"type": "object", "properties": {
+            "a": {"$ref": "#/$defs/pstats"}, "b": {"$ref": "#/$defs/pstats"}}}
+        }}}
+  },
+  "$defs": {
+    "pstats": {"type": "object", "properties": {
+      "avg": {"type": ["number", "null"]}, "first9": {"type": ["number", "null"]},
+      "checkout_pct": {"type": ["number", "null"]}, "s180": {"type": ["integer", "null"]},
+      "s140": {"type": ["integer", "null"]}, "s100": {"type": ["integer", "null"]},
+      "highest_co": {"type": ["integer", "null"]}, "co_100plus": {"type": ["integer", "null"]}}}
+  }
+}

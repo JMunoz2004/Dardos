@@ -1,0 +1,1793 @@
+{
+  "edition": "2026/27",
+  "status": "confirmado",
+  "source": "Sorteo oficial PDC (30/11/2026). Orden de cuadro contrastado con pdc.tv",
+  "generated_utc": "2026-11-30T23:54:24Z",
+  "players": {
+    "luke-littler": {
+      "name": "Luke Littler",
+      "category": "seed",
+      "seed": 1
+    },
+    "christian-kist": {
+      "name": "Christian Kist",
+      "category": "qualifier",
+      "seed": null
+    },
+    "maik-kuivenhoven": {
+      "name": "Maik Kuivenhoven",
+      "category": "ranked",
+      "seed": null
+    },
+    "adam-sevada": {
+      "name": "Adam Sevada",
+      "category": "qualifier",
+      "seed": null
+    },
+    "joe-cullen": {
+      "name": "Joe Cullen",
+      "category": "seed",
+      "seed": 32
+    },
+    "tommy-morris": {
+      "name": "Tommy Morris",
+      "category": "qualifier",
+      "seed": null
+    },
+    "scott-williams": {
+      "name": "Scott Williams",
+      "category": "ranked",
+      "seed": null
+    },
+    "jeffrey-de-zwaan": {
+      "name": "Jeffrey de Zwaan",
+      "category": "qualifier",
+      "seed": null
+    },
+    "chris-dobey": {
+      "name": "Chris Dobey",
+      "category": "seed",
+      "seed": 16
+    },
+    "cor-dekker": {
+      "name": "Cor Dekker",
+      "category": "qualifier",
+      "seed": null
+    },
+    "ian-white": {
+      "name": "Ian White",
+      "category": "ranked",
+      "seed": null
+    },
+    "kam-weng-cheng": {
+      "name": "Kam Weng Cheng",
+      "category": "qualifier",
+      "seed": null
+    },
+    "kevin-doets": {
+      "name": "Kevin Doets",
+      "category": "seed",
+      "seed": 17
+    },
+    "dawid-herberg": {
+      "name": "Dawid Herberg",
+      "category": "qualifier",
+      "seed": null
+    },
+    "connor-scutt": {
+      "name": "Connor Scutt",
+      "category": "ranked",
+      "seed": null
+    },
+    "carl-wilson": {
+      "name": "Carl Wilson",
+      "category": "qualifier",
+      "seed": null
+    },
+    "james-wade": {
+      "name": "James Wade",
+      "category": "seed",
+      "seed": 8
+    },
+    "beau-greaves": {
+      "name": "Beau Greaves",
+      "category": "qualifier",
+      "seed": null
+    },
+    "gabriel-clemens": {
+      "name": "Gabriel Clemens",
+      "category": "ranked",
+      "seed": null
+    },
+    "mal-cuming": {
+      "name": "Mal Cuming",
+      "category": "qualifier",
+      "seed": null
+    },
+    "cameron-menzies": {
+      "name": "Cameron Menzies",
+      "category": "seed",
+      "seed": 25
+    },
+    "jack-drayton": {
+      "name": "Jack Drayton",
+      "category": "qualifier",
+      "seed": null
+    },
+    "jeffrey-de-graaf": {
+      "name": "Jeffrey de Graaf",
+      "category": "ranked",
+      "seed": null
+    },
+    "david-fidler": {
+      "name": "David Fidler",
+      "category": "qualifier",
+      "seed": null
+    },
+    "nathan-aspinall": {
+      "name": "Nathan Aspinall",
+      "category": "seed",
+      "seed": 9
+    },
+    "jimmy-van-schie": {
+      "name": "Jimmy van Schie",
+      "category": "qualifier",
+      "seed": null
+    },
+    "callan-rydz": {
+      "name": "Callan Rydz",
+      "category": "ranked",
+      "seed": null
+    },
+    "kaya-baysal": {
+      "name": "Kaya Baysal",
+      "category": "qualifier",
+      "seed": null
+    },
+    "rob-cross": {
+      "name": "Rob Cross",
+      "category": "seed",
+      "seed": 24
+    },
+    "derek-coulson": {
+      "name": "Derek Coulson",
+      "category": "qualifier",
+      "seed": null
+    },
+    "ricardo-pietreczko": {
+      "name": "Ricardo Pietreczko",
+      "category": "ranked",
+      "seed": null
+    },
+    "daniel-klose": {
+      "name": "Daniel Klose",
+      "category": "qualifier",
+      "seed": null
+    },
+    "luke-humphries": {
+      "name": "Luke Humphries",
+      "category": "seed",
+      "seed": 4
+    },
+    "owen-bates": {
+      "name": "Owen Bates",
+      "category": "qualifier",
+      "seed": null
+    },
+    "bradley-brooks": {
+      "name": "Bradley Brooks",
+      "category": "ranked",
+      "seed": null
+    },
+    "paul-krohne": {
+      "name": "Paul Krohne",
+      "category": "qualifier",
+      "seed": null
+    },
+    "william-o-connor": {
+      "name": "William O'Connor",
+      "category": "seed",
+      "seed": 29
+    },
+    "lihao-wen": {
+      "name": "Lihao Wen",
+      "category": "qualifier",
+      "seed": null
+    },
+    "ritchie-edhouse": {
+      "name": "Ritchie Edhouse",
+      "category": "ranked",
+      "seed": null
+    },
+    "darius-labanauskas": {
+      "name": "Darius Labanauskas",
+      "category": "qualifier",
+      "seed": null
+    },
+    "josh-rock": {
+      "name": "Josh Rock",
+      "category": "seed",
+      "seed": 13
+    },
+    "adam-gawlas": {
+      "name": "Adam Gawlas",
+      "category": "qualifier",
+      "seed": null
+    },
+    "james-hurrell": {
+      "name": "James Hurrell",
+      "category": "ranked",
+      "seed": null
+    },
+    "charlie-manby": {
+      "name": "Charlie Manby",
+      "category": "qualifier",
+      "seed": null
+    },
+    "jermaine-wattimena": {
+      "name": "Jermaine Wattimena",
+      "category": "seed",
+      "seed": 20
+    },
+    "jesus-salate": {
+      "name": "Jesus Salate",
+      "category": "qualifier",
+      "seed": null
+    },
+    "ricky-evans": {
+      "name": "Ricky Evans",
+      "category": "ranked",
+      "seed": null
+    },
+    "darryl-pilgrim": {
+      "name": "Darryl Pilgrim",
+      "category": "qualifier",
+      "seed": null
+    },
+    "jonny-clayton": {
+      "name": "Jonny Clayton",
+      "category": "seed",
+      "seed": 5
+    },
+    "joe-hunt": {
+      "name": "Joe Hunt",
+      "category": "qualifier",
+      "seed": null
+    },
+    "cristo-reyes": {
+      "name": "Cristo Reyes",
+      "category": "ranked",
+      "seed": null
+    },
+    "archie-self": {
+      "name": "Archie Self",
+      "category": "qualifier",
+      "seed": null
+    },
+    "andrew-gilding": {
+      "name": "Andrew Gilding",
+      "category": "seed",
+      "seed": 28
+    },
+    "lok-yin-lee": {
+      "name": "Lok Yin Lee",
+      "category": "qualifier",
+      "seed": null
+    },
+    "kim-huybrechts": {
+      "name": "Kim Huybrechts",
+      "category": "ranked",
+      "seed": null
+    },
+    "haruki-muramatsu": {
+      "name": "Haruki Muramatsu",
+      "category": "qualifier",
+      "seed": null
+    },
+    "martin-schindler": {
+      "name": "Martin Schindler",
+      "category": "seed",
+      "seed": 12
+    },
+    "mario-vandenbogaerde": {
+      "name": "Mario Vandenbogaerde",
+      "category": "qualifier",
+      "seed": null
+    },
+    "karel-sedlacek": {
+      "name": "Karel Sedlacek",
+      "category": "ranked",
+      "seed": null
+    },
+    "david-munyua": {
+      "name": "David Munyua",
+      "category": "qualifier",
+      "seed": null
+    },
+    "krzysztof-ratajski": {
+      "name": "Krzysztof Ratajski",
+      "category": "seed",
+      "seed": 21
+    },
+    "jim-long": {
+      "name": "Jim Long",
+      "category": "qualifier",
+      "seed": null
+    },
+    "sebastian-bialecki": {
+      "name": "Sebastian Bialecki",
+      "category": "ranked",
+      "seed": null
+    },
+    "christian-perez": {
+      "name": "Christian Perez",
+      "category": "qualifier",
+      "seed": null
+    },
+    "gian-van-veen": {
+      "name": "Gian van Veen",
+      "category": "seed",
+      "seed": 2
+    },
+    "fred-krueger": {
+      "name": "Fred Krueger",
+      "category": "qualifier",
+      "seed": null
+    },
+    "peter-wright": {
+      "name": "Peter Wright",
+      "category": "ranked",
+      "seed": null
+    },
+    "henry-coates": {
+      "name": "Henry Coates",
+      "category": "qualifier",
+      "seed": null
+    },
+    "daryl-gurney": {
+      "name": "Daryl Gurney",
+      "category": "seed",
+      "seed": 31
+    },
+    "andras-borbely": {
+      "name": "Andras Borbely",
+      "category": "qualifier",
+      "seed": null
+    },
+    "mensur-suljovic": {
+      "name": "Mensur Suljovic",
+      "category": "ranked",
+      "seed": null
+    },
+    "stef-kosters": {
+      "name": "Stef Kosters",
+      "category": "qualifier",
+      "seed": null
+    },
+    "danny-noppert": {
+      "name": "Danny Noppert",
+      "category": "seed",
+      "seed": 15
+    },
+    "brayden-hall": {
+      "name": "Brayden Hall",
+      "category": "qualifier",
+      "seed": null
+    },
+    "justin-hood": {
+      "name": "Justin Hood",
+      "category": "ranked",
+      "seed": null
+    },
+    "daniel-larsson": {
+      "name": "Daniel Larsson",
+      "category": "qualifier",
+      "seed": null
+    },
+    "gary-anderson": {
+      "name": "Gary Anderson",
+      "category": "seed",
+      "seed": 18
+    },
+    "jurjen-van-der-velde": {
+      "name": "Jurjen van der Velde",
+      "category": "qualifier",
+      "seed": null
+    },
+    "michael-smith": {
+      "name": "Michael Smith",
+      "category": "ranked",
+      "seed": null
+    },
+    "brody-klinge": {
+      "name": "Brody Klinge",
+      "category": "qualifier",
+      "seed": null
+    },
+    "ross-smith": {
+      "name": "Ross Smith",
+      "category": "seed",
+      "seed": 7
+    },
+    "rusty-jake-rodriguez": {
+      "name": "Rusty-Jake Rodriguez",
+      "category": "qualifier",
+      "seed": null
+    },
+    "rob-owen": {
+      "name": "Rob Owen",
+      "category": "ranked",
+      "seed": null
+    },
+    "david-cameron": {
+      "name": "David Cameron",
+      "category": "qualifier",
+      "seed": null
+    },
+    "niels-zonneveld": {
+      "name": "Niels Zonneveld",
+      "category": "seed",
+      "seed": 26
+    },
+    "gary-mawson": {
+      "name": "Gary Mawson",
+      "category": "qualifier",
+      "seed": null
+    },
+    "madars-razma": {
+      "name": "Madars Razma",
+      "category": "ranked",
+      "seed": null
+    },
+    "paolo-nebrida": {
+      "name": "Paolo Nebrida",
+      "category": "qualifier",
+      "seed": null
+    },
+    "stephen-bunting": {
+      "name": "Stephen Bunting",
+      "category": "seed",
+      "seed": 10
+    },
+    "motomu-sakai": {
+      "name": "Motomu Sakai",
+      "category": "qualifier",
+      "seed": null
+    },
+    "lukas-wenig": {
+      "name": "Lukas Wenig",
+      "category": "ranked",
+      "seed": null
+    },
+    "vicky-pruim": {
+      "name": "Vicky Pruim",
+      "category": "qualifier",
+      "seed": null
+    },
+    "dirk-van-duijvenbode": {
+      "name": "Dirk van Duijvenbode",
+      "category": "seed",
+      "seed": 23
+    },
+    "rudie-van-staden": {
+      "name": "Rudie van Staden",
+      "category": "qualifier",
+      "seed": null
+    },
+    "raymond-van-barneveld": {
+      "name": "Raymond van Barneveld",
+      "category": "ranked",
+      "seed": null
+    },
+    "gemma-hayter": {
+      "name": "Gemma Hayter",
+      "category": "qualifier",
+      "seed": null
+    },
+    "gerwyn-price": {
+      "name": "Gerwyn Price",
+      "category": "seed",
+      "seed": 3
+    },
+    "raymond-smith": {
+      "name": "Raymond Smith",
+      "category": "qualifier",
+      "seed": null
+    },
+    "alan-soutar": {
+      "name": "Alan Soutar",
+      "category": "ranked",
+      "seed": null
+    },
+    "alexander-merkx": {
+      "name": "Alexander Merkx",
+      "category": "qualifier",
+      "seed": null
+    },
+    "niko-springer": {
+      "name": "Niko Springer",
+      "category": "seed",
+      "seed": 30
+    },
+    "tom-bissell": {
+      "name": "Tom Bissell",
+      "category": "qualifier",
+      "seed": null
+    },
+    "brendan-dolan": {
+      "name": "Brendan Dolan",
+      "category": "ranked",
+      "seed": null
+    },
+    "ryuta-arihara": {
+      "name": "Ryuta Arihara",
+      "category": "qualifier",
+      "seed": null
+    },
+    "ryan-searle": {
+      "name": "Ryan Searle",
+      "category": "seed",
+      "seed": 14
+    },
+    "tom-sykes": {
+      "name": "Tom Sykes",
+      "category": "qualifier",
+      "seed": null
+    },
+    "mickey-mansell": {
+      "name": "Mickey Mansell",
+      "category": "ranked",
+      "seed": null
+    },
+    "cam-crabtree": {
+      "name": "Cam Crabtree",
+      "category": "qualifier",
+      "seed": null
+    },
+    "luke-woodhouse": {
+      "name": "Luke Woodhouse",
+      "category": "seed",
+      "seed": 19
+    },
+    "ben-robb": {
+      "name": "Ben Robb",
+      "category": "qualifier",
+      "seed": null
+    },
+    "richard-veenstra": {
+      "name": "Richard Veenstra",
+      "category": "ranked",
+      "seed": null
+    },
+    "man-lok-leung": {
+      "name": "Man Lok Leung",
+      "category": "qualifier",
+      "seed": null
+    },
+    "michael-van-gerwen": {
+      "name": "Michael van Gerwen",
+      "category": "seed",
+      "seed": 6
+    },
+    "jose-marques": {
+      "name": "Jose Marques",
+      "category": "qualifier",
+      "seed": null
+    },
+    "keane-barry": {
+      "name": "Keane Barry",
+      "category": "ranked",
+      "seed": null
+    },
+    "fallon-sherrock": {
+      "name": "Fallon Sherrock",
+      "category": "qualifier",
+      "seed": null
+    },
+    "ryan-joyce": {
+      "name": "Ryan Joyce",
+      "category": "seed",
+      "seed": 27
+    },
+    "leon-weber": {
+      "name": "Leon Weber",
+      "category": "qualifier",
+      "seed": null
+    },
+    "mike-de-decker": {
+      "name": "Mike De Decker",
+      "category": "ranked",
+      "seed": null
+    },
+    "nitin-kumar": {
+      "name": "Nitin Kumar",
+      "category": "qualifier",
+      "seed": null
+    },
+    "wessel-nijman": {
+      "name": "Wessel Nijman",
+      "category": "seed",
+      "seed": 11
+    },
+    "jamai-van-den-herik": {
+      "name": "Jamai van den Herik",
+      "category": "qualifier",
+      "seed": null
+    },
+    "max-hopp": {
+      "name": "Max Hopp",
+      "category": "ranked",
+      "seed": null
+    },
+    "greg-ritchie": {
+      "name": "Greg Ritchie",
+      "category": "qualifier",
+      "seed": null
+    },
+    "damon-heta": {
+      "name": "Damon Heta",
+      "category": "seed",
+      "seed": 22
+    },
+    "anton-ostlund": {
+      "name": "Anton Ostlund",
+      "category": "qualifier",
+      "seed": null
+    },
+    "dave-chisnall": {
+      "name": "Dave Chisnall",
+      "category": "ranked",
+      "seed": null
+    },
+    "lisa-ashton": {
+      "name": "Lisa Ashton",
+      "category": "qualifier",
+      "seed": null
+    }
+  },
+  "matches": [
+    {
+      "id": "R1-01",
+      "round": "R1",
+      "quarter": 1,
+      "a": "luke-littler",
+      "b": "christian-kist",
+      "seed_a": 1,
+      "scheduled_utc": "2026-12-11T19:00:00Z"
+    },
+    {
+      "id": "R1-02",
+      "round": "R1",
+      "quarter": 1,
+      "a": "maik-kuivenhoven",
+      "b": "adam-sevada",
+      "seed_a": null,
+      "scheduled_utc": null
+    },
+    {
+      "id": "R1-03",
+      "round": "R1",
+      "quarter": 1,
+      "a": "joe-cullen",
+      "b": "tommy-morris",
+      "seed_a": 32,
+      "scheduled_utc": null
+    },
+    {
+      "id": "R1-04",
+      "round": "R1",
+      "quarter": 1,
+      "a": "scott-williams",
+      "b": "jeffrey-de-zwaan",
+      "seed_a": null,
+      "scheduled_utc": null
+    },
+    {
+      "id": "R1-05",
+      "round": "R1",
+      "quarter": 1,
+      "a": "chris-dobey",
+      "b": "cor-dekker",
+      "seed_a": 16,
+      "scheduled_utc": null
+    },
+    {
+      "id": "R1-06",
+      "round": "R1",
+      "quarter": 1,
+      "a": "ian-white",
+      "b": "kam-weng-cheng",
+      "seed_a": null,
+      "scheduled_utc": null
+    },
+    {
+      "id": "R1-07",
+      "round": "R1",
+      "quarter": 1,
+      "a": "kevin-doets",
+      "b": "dawid-herberg",
+      "seed_a": 17,
+      "scheduled_utc": null
+    },
+    {
+      "id": "R1-08",
+      "round": "R1",
+      "quarter": 1,
+      "a": "connor-scutt",
+      "b": "carl-wilson",
+      "seed_a": null,
+      "scheduled_utc": null
+    },
+    {
+      "id": "R1-09",
+      "round": "R1",
+      "quarter": 1,
+      "a": "james-wade",
+      "b": "beau-greaves",
+      "seed_a": 8,
+      "scheduled_utc": null
+    },
+    {
+      "id": "R1-10",
+      "round": "R1",
+      "quarter": 1,
+      "a": "gabriel-clemens",
+      "b": "mal-cuming",
+      "seed_a": null,
+      "scheduled_utc": null
+    },
+    {
+      "id": "R1-11",
+      "round": "R1",
+      "quarter": 1,
+      "a": "cameron-menzies",
+      "b": "jack-drayton",
+      "seed_a": 25,
+      "scheduled_utc": null
+    },
+    {
+      "id": "R1-12",
+      "round": "R1",
+      "quarter": 1,
+      "a": "jeffrey-de-graaf",
+      "b": "david-fidler",
+      "seed_a": null,
+      "scheduled_utc": null
+    },
+    {
+      "id": "R1-13",
+      "round": "R1",
+      "quarter": 1,
+      "a": "nathan-aspinall",
+      "b": "jimmy-van-schie",
+      "seed_a": 9,
+      "scheduled_utc": null
+    },
+    {
+      "id": "R1-14",
+      "round": "R1",
+      "quarter": 1,
+      "a": "callan-rydz",
+      "b": "kaya-baysal",
+      "seed_a": null,
+      "scheduled_utc": null
+    },
+    {
+      "id": "R1-15",
+      "round": "R1",
+      "quarter": 1,
+      "a": "rob-cross",
+      "b": "derek-coulson",
+      "seed_a": 24,
+      "scheduled_utc": null
+    },
+    {
+      "id": "R1-16",
+      "round": "R1",
+      "quarter": 1,
+      "a": "ricardo-pietreczko",
+      "b": "daniel-klose",
+      "seed_a": null,
+      "scheduled_utc": null
+    },
+    {
+      "id": "R1-17",
+      "round": "R1",
+      "quarter": 2,
+      "a": "luke-humphries",
+      "b": "owen-bates",
+      "seed_a": 4,
+      "scheduled_utc": null
+    },
+    {
+      "id": "R1-18",
+      "round": "R1",
+      "quarter": 2,
+      "a": "bradley-brooks",
+      "b": "paul-krohne",
+      "seed_a": null,
+      "scheduled_utc": null
+    },
+    {
+      "id": "R1-19",
+      "round": "R1",
+      "quarter": 2,
+      "a": "william-o-connor",
+      "b": "lihao-wen",
+      "seed_a": 29,
+      "scheduled_utc": null
+    },
+    {
+      "id": "R1-20",
+      "round": "R1",
+      "quarter": 2,
+      "a": "ritchie-edhouse",
+      "b": "darius-labanauskas",
+      "seed_a": null,
+      "scheduled_utc": null
+    },
+    {
+      "id": "R1-21",
+      "round": "R1",
+      "quarter": 2,
+      "a": "josh-rock",
+      "b": "adam-gawlas",
+      "seed_a": 13,
+      "scheduled_utc": null
+    },
+    {
+      "id": "R1-22",
+      "round": "R1",
+      "quarter": 2,
+      "a": "james-hurrell",
+      "b": "charlie-manby",
+      "seed_a": null,
+      "scheduled_utc": null
+    },
+    {
+      "id": "R1-23",
+      "round": "R1",
+      "quarter": 2,
+      "a": "jermaine-wattimena",
+      "b": "jesus-salate",
+      "seed_a": 20,
+      "scheduled_utc": null
+    },
+    {
+      "id": "R1-24",
+      "round": "R1",
+      "quarter": 2,
+      "a": "ricky-evans",
+      "b": "darryl-pilgrim",
+      "seed_a": null,
+      "scheduled_utc": null
+    },
+    {
+      "id": "R1-25",
+      "round": "R1",
+      "quarter": 2,
+      "a": "jonny-clayton",
+      "b": "joe-hunt",
+      "seed_a": 5,
+      "scheduled_utc": null
+    },
+    {
+      "id": "R1-26",
+      "round": "R1",
+      "quarter": 2,
+      "a": "cristo-reyes",
+      "b": "archie-self",
+      "seed_a": null,
+      "scheduled_utc": null
+    },
+    {
+      "id": "R1-27",
+      "round": "R1",
+      "quarter": 2,
+      "a": "andrew-gilding",
+      "b": "lok-yin-lee",
+      "seed_a": 28,
+      "scheduled_utc": null
+    },
+    {
+      "id": "R1-28",
+      "round": "R1",
+      "quarter": 2,
+      "a": "kim-huybrechts",
+      "b": "haruki-muramatsu",
+      "seed_a": null,
+      "scheduled_utc": null
+    },
+    {
+      "id": "R1-29",
+      "round": "R1",
+      "quarter": 2,
+      "a": "martin-schindler",
+      "b": "mario-vandenbogaerde",
+      "seed_a": 12,
+      "scheduled_utc": null
+    },
+    {
+      "id": "R1-30",
+      "round": "R1",
+      "quarter": 2,
+      "a": "karel-sedlacek",
+      "b": "david-munyua",
+      "seed_a": null,
+      "scheduled_utc": null
+    },
+    {
+      "id": "R1-31",
+      "round": "R1",
+      "quarter": 2,
+      "a": "krzysztof-ratajski",
+      "b": "jim-long",
+      "seed_a": 21,
+      "scheduled_utc": null
+    },
+    {
+      "id": "R1-32",
+      "round": "R1",
+      "quarter": 2,
+      "a": "sebastian-bialecki",
+      "b": "christian-perez",
+      "seed_a": null,
+      "scheduled_utc": null
+    },
+    {
+      "id": "R1-33",
+      "round": "R1",
+      "quarter": 3,
+      "a": "gian-van-veen",
+      "b": "fred-krueger",
+      "seed_a": 2,
+      "scheduled_utc": null
+    },
+    {
+      "id": "R1-34",
+      "round": "R1",
+      "quarter": 3,
+      "a": "peter-wright",
+      "b": "henry-coates",
+      "seed_a": null,
+      "scheduled_utc": null
+    },
+    {
+      "id": "R1-35",
+      "round": "R1",
+      "quarter": 3,
+      "a": "daryl-gurney",
+      "b": "andras-borbely",
+      "seed_a": 31,
+      "scheduled_utc": null
+    },
+    {
+      "id": "R1-36",
+      "round": "R1",
+      "quarter": 3,
+      "a": "mensur-suljovic",
+      "b": "stef-kosters",
+      "seed_a": null,
+      "scheduled_utc": null
+    },
+    {
+      "id": "R1-37",
+      "round": "R1",
+      "quarter": 3,
+      "a": "danny-noppert",
+      "b": "brayden-hall",
+      "seed_a": 15,
+      "scheduled_utc": null
+    },
+    {
+      "id": "R1-38",
+      "round": "R1",
+      "quarter": 3,
+      "a": "justin-hood",
+      "b": "daniel-larsson",
+      "seed_a": null,
+      "scheduled_utc": null
+    },
+    {
+      "id": "R1-39",
+      "round": "R1",
+      "quarter": 3,
+      "a": "gary-anderson",
+      "b": "jurjen-van-der-velde",
+      "seed_a": 18,
+      "scheduled_utc": null
+    },
+    {
+      "id": "R1-40",
+      "round": "R1",
+      "quarter": 3,
+      "a": "michael-smith",
+      "b": "brody-klinge",
+      "seed_a": null,
+      "scheduled_utc": null
+    },
+    {
+      "id": "R1-41",
+      "round": "R1",
+      "quarter": 3,
+      "a": "ross-smith",
+      "b": "rusty-jake-rodriguez",
+      "seed_a": 7,
+      "scheduled_utc": null
+    },
+    {
+      "id": "R1-42",
+      "round": "R1",
+      "quarter": 3,
+      "a": "rob-owen",
+      "b": "david-cameron",
+      "seed_a": null,
+      "scheduled_utc": null
+    },
+    {
+      "id": "R1-43",
+      "round": "R1",
+      "quarter": 3,
+      "a": "niels-zonneveld",
+      "b": "gary-mawson",
+      "seed_a": 26,
+      "scheduled_utc": null
+    },
+    {
+      "id": "R1-44",
+      "round": "R1",
+      "quarter": 3,
+      "a": "madars-razma",
+      "b": "paolo-nebrida",
+      "seed_a": null,
+      "scheduled_utc": null
+    },
+    {
+      "id": "R1-45",
+      "round": "R1",
+      "quarter": 3,
+      "a": "stephen-bunting",
+      "b": "motomu-sakai",
+      "seed_a": 10,
+      "scheduled_utc": null
+    },
+    {
+      "id": "R1-46",
+      "round": "R1",
+      "quarter": 3,
+      "a": "lukas-wenig",
+      "b": "vicky-pruim",
+      "seed_a": null,
+      "scheduled_utc": null
+    },
+    {
+      "id": "R1-47",
+      "round": "R1",
+      "quarter": 3,
+      "a": "dirk-van-duijvenbode",
+      "b": "rudie-van-staden",
+      "seed_a": 23,
+      "scheduled_utc": null
+    },
+    {
+      "id": "R1-48",
+      "round": "R1",
+      "quarter": 3,
+      "a": "raymond-van-barneveld",
+      "b": "gemma-hayter",
+      "seed_a": null,
+      "scheduled_utc": null
+    },
+    {
+      "id": "R1-49",
+      "round": "R1",
+      "quarter": 4,
+      "a": "gerwyn-price",
+      "b": "raymond-smith",
+      "seed_a": 3,
+      "scheduled_utc": null
+    },
+    {
+      "id": "R1-50",
+      "round": "R1",
+      "quarter": 4,
+      "a": "alan-soutar",
+      "b": "alexander-merkx",
+      "seed_a": null,
+      "scheduled_utc": null
+    },
+    {
+      "id": "R1-51",
+      "round": "R1",
+      "quarter": 4,
+      "a": "niko-springer",
+      "b": "tom-bissell",
+      "seed_a": 30,
+      "scheduled_utc": null
+    },
+    {
+      "id": "R1-52",
+      "round": "R1",
+      "quarter": 4,
+      "a": "brendan-dolan",
+      "b": "ryuta-arihara",
+      "seed_a": null,
+      "scheduled_utc": null
+    },
+    {
+      "id": "R1-53",
+      "round": "R1",
+      "quarter": 4,
+      "a": "ryan-searle",
+      "b": "tom-sykes",
+      "seed_a": 14,
+      "scheduled_utc": null
+    },
+    {
+      "id": "R1-54",
+      "round": "R1",
+      "quarter": 4,
+      "a": "mickey-mansell",
+      "b": "cam-crabtree",
+      "seed_a": null,
+      "scheduled_utc": null
+    },
+    {
+      "id": "R1-55",
+      "round": "R1",
+      "quarter": 4,
+      "a": "luke-woodhouse",
+      "b": "ben-robb",
+      "seed_a": 19,
+      "scheduled_utc": null
+    },
+    {
+      "id": "R1-56",
+      "round": "R1",
+      "quarter": 4,
+      "a": "richard-veenstra",
+      "b": "man-lok-leung",
+      "seed_a": null,
+      "scheduled_utc": null
+    },
+    {
+      "id": "R1-57",
+      "round": "R1",
+      "quarter": 4,
+      "a": "michael-van-gerwen",
+      "b": "jose-marques",
+      "seed_a": 6,
+      "scheduled_utc": null
+    },
+    {
+      "id": "R1-58",
+      "round": "R1",
+      "quarter": 4,
+      "a": "keane-barry",
+      "b": "fallon-sherrock",
+      "seed_a": null,
+      "scheduled_utc": null
+    },
+    {
+      "id": "R1-59",
+      "round": "R1",
+      "quarter": 4,
+      "a": "ryan-joyce",
+      "b": "leon-weber",
+      "seed_a": 27,
+      "scheduled_utc": null
+    },
+    {
+      "id": "R1-60",
+      "round": "R1",
+      "quarter": 4,
+      "a": "mike-de-decker",
+      "b": "nitin-kumar",
+      "seed_a": null,
+      "scheduled_utc": null
+    },
+    {
+      "id": "R1-61",
+      "round": "R1",
+      "quarter": 4,
+      "a": "wessel-nijman",
+      "b": "jamai-van-den-herik",
+      "seed_a": 11,
+      "scheduled_utc": null
+    },
+    {
+      "id": "R1-62",
+      "round": "R1",
+      "quarter": 4,
+      "a": "max-hopp",
+      "b": "greg-ritchie",
+      "seed_a": null,
+      "scheduled_utc": null
+    },
+    {
+      "id": "R1-63",
+      "round": "R1",
+      "quarter": 4,
+      "a": "damon-heta",
+      "b": "anton-ostlund",
+      "seed_a": 22,
+      "scheduled_utc": null
+    },
+    {
+      "id": "R1-64",
+      "round": "R1",
+      "quarter": 4,
+      "a": "dave-chisnall",
+      "b": "lisa-ashton",
+      "seed_a": null,
+      "scheduled_utc": null
+    },
+    {
+      "id": "R2-01",
+      "round": "R2",
+      "from": [
+        "R1-01",
+        "R1-02"
+      ],
+      "scheduled_utc": null
+    },
+    {
+      "id": "R2-02",
+      "round": "R2",
+      "from": [
+        "R1-03",
+        "R1-04"
+      ],
+      "scheduled_utc": null
+    },
+    {
+      "id": "R2-03",
+      "round": "R2",
+      "from": [
+        "R1-05",
+        "R1-06"
+      ],
+      "scheduled_utc": null
+    },
+    {
+      "id": "R2-04",
+      "round": "R2",
+      "from": [
+        "R1-07",
+        "R1-08"
+      ],
+      "scheduled_utc": null
+    },
+    {
+      "id": "R2-05",
+      "round": "R2",
+      "from": [
+        "R1-09",
+        "R1-10"
+      ],
+      "scheduled_utc": null
+    },
+    {
+      "id": "R2-06",
+      "round": "R2",
+      "from": [
+        "R1-11",
+        "R1-12"
+      ],
+      "scheduled_utc": null
+    },
+    {
+      "id": "R2-07",
+      "round": "R2",
+      "from": [
+        "R1-13",
+        "R1-14"
+      ],
+      "scheduled_utc": null
+    },
+    {
+      "id": "R2-08",
+      "round": "R2",
+      "from": [
+        "R1-15",
+        "R1-16"
+      ],
+      "scheduled_utc": null
+    },
+    {
+      "id": "R2-09",
+      "round": "R2",
+      "from": [
+        "R1-17",
+        "R1-18"
+      ],
+      "scheduled_utc": null
+    },
+    {
+      "id": "R2-10",
+      "round": "R2",
+      "from": [
+        "R1-19",
+        "R1-20"
+      ],
+      "scheduled_utc": null
+    },
+    {
+      "id": "R2-11",
+      "round": "R2",
+      "from": [
+        "R1-21",
+        "R1-22"
+      ],
+      "scheduled_utc": null
+    },
+    {
+      "id": "R2-12",
+      "round": "R2",
+      "from": [
+        "R1-23",
+        "R1-24"
+      ],
+      "scheduled_utc": null
+    },
+    {
+      "id": "R2-13",
+      "round": "R2",
+      "from": [
+        "R1-25",
+        "R1-26"
+      ],
+      "scheduled_utc": null
+    },
+    {
+      "id": "R2-14",
+      "round": "R2",
+      "from": [
+        "R1-27",
+        "R1-28"
+      ],
+      "scheduled_utc": null
+    },
+    {
+      "id": "R2-15",
+      "round": "R2",
+      "from": [
+        "R1-29",
+        "R1-30"
+      ],
+      "scheduled_utc": null
+    },
+    {
+      "id": "R2-16",
+      "round": "R2",
+      "from": [
+        "R1-31",
+        "R1-32"
+      ],
+      "scheduled_utc": null
+    },
+    {
+      "id": "R2-17",
+      "round": "R2",
+      "from": [
+        "R1-33",
+        "R1-34"
+      ],
+      "scheduled_utc": null
+    },
+    {
+      "id": "R2-18",
+      "round": "R2",
+      "from": [
+        "R1-35",
+        "R1-36"
+      ],
+      "scheduled_utc": null
+    },
+    {
+      "id": "R2-19",
+      "round": "R2",
+      "from": [
+        "R1-37",
+        "R1-38"
+      ],
+      "scheduled_utc": null
+    },
+    {
+      "id": "R2-20",
+      "round": "R2",
+      "from": [
+        "R1-39",
+        "R1-40"
+      ],
+      "scheduled_utc": null
+    },
+    {
+      "id": "R2-21",
+      "round": "R2",
+      "from": [
+        "R1-41",
+        "R1-42"
+      ],
+      "scheduled_utc": null
+    },
+    {
+      "id": "R2-22",
+      "round": "R2",
+      "from": [
+        "R1-43",
+        "R1-44"
+      ],
+      "scheduled_utc": null
+    },
+    {
+      "id": "R2-23",
+      "round": "R2",
+      "from": [
+        "R1-45",
+        "R1-46"
+      ],
+      "scheduled_utc": null
+    },
+    {
+      "id": "R2-24",
+      "round": "R2",
+      "from": [
+        "R1-47",
+        "R1-48"
+      ],
+      "scheduled_utc": null
+    },
+    {
+      "id": "R2-25",
+      "round": "R2",
+      "from": [
+        "R1-49",
+        "R1-50"
+      ],
+      "scheduled_utc": null
+    },
+    {
+      "id": "R2-26",
+      "round": "R2",
+      "from": [
+        "R1-51",
+        "R1-52"
+      ],
+      "scheduled_utc": null
+    },
+    {
+      "id": "R2-27",
+      "round": "R2",
+      "from": [
+        "R1-53",
+        "R1-54"
+      ],
+      "scheduled_utc": null
+    },
+    {
+      "id": "R2-28",
+      "round": "R2",
+      "from": [
+        "R1-55",
+        "R1-56"
+      ],
+      "scheduled_utc": null
+    },
+    {
+      "id": "R2-29",
+      "round": "R2",
+      "from": [
+        "R1-57",
+        "R1-58"
+      ],
+      "scheduled_utc": null
+    },
+    {
+      "id": "R2-30",
+      "round": "R2",
+      "from": [
+        "R1-59",
+        "R1-60"
+      ],
+      "scheduled_utc": null
+    },
+    {
+      "id": "R2-31",
+      "round": "R2",
+      "from": [
+        "R1-61",
+        "R1-62"
+      ],
+      "scheduled_utc": null
+    },
+    {
+      "id": "R2-32",
+      "round": "R2",
+      "from": [
+        "R1-63",
+        "R1-64"
+      ],
+      "scheduled_utc": null
+    },
+    {
+      "id": "R3-01",
+      "round": "R3",
+      "from": [
+        "R2-01",
+        "R2-02"
+      ],
+      "scheduled_utc": null
+    },
+    {
+      "id": "R3-02",
+      "round": "R3",
+      "from": [
+        "R2-03",
+        "R2-04"
+      ],
+      "scheduled_utc": null
+    },
+    {
+      "id": "R3-03",
+      "round": "R3",
+      "from": [
+        "R2-05",
+        "R2-06"
+      ],
+      "scheduled_utc": null
+    },
+    {
+      "id": "R3-04",
+      "round": "R3",
+      "from": [
+        "R2-07",
+        "R2-08"
+      ],
+      "scheduled_utc": null
+    },
+    {
+      "id": "R3-05",
+      "round": "R3",
+      "from": [
+        "R2-09",
+        "R2-10"
+      ],
+      "scheduled_utc": null
+    },
+    {
+      "id": "R3-06",
+      "round": "R3",
+      "from": [
+        "R2-11",
+        "R2-12"
+      ],
+      "scheduled_utc": null
+    },
+    {
+      "id": "R3-07",
+      "round": "R3",
+      "from": [
+        "R2-13",
+        "R2-14"
+      ],
+      "scheduled_utc": null
+    },
+    {
+      "id": "R3-08",
+      "round": "R3",
+      "from": [
+        "R2-15",
+        "R2-16"
+      ],
+      "scheduled_utc": null
+    },
+    {
+      "id": "R3-09",
+      "round": "R3",
+      "from": [
+        "R2-17",
+        "R2-18"
+      ],
+      "scheduled_utc": null
+    },
+    {
+      "id": "R3-10",
+      "round": "R3",
+      "from": [
+        "R2-19",
+        "R2-20"
+      ],
+      "scheduled_utc": null
+    },
+    {
+      "id": "R3-11",
+      "round": "R3",
+      "from": [
+        "R2-21",
+        "R2-22"
+      ],
+      "scheduled_utc": null
+    },
+    {
+      "id": "R3-12",
+      "round": "R3",
+      "from": [
+        "R2-23",
+        "R2-24"
+      ],
+      "scheduled_utc": null
+    },
+    {
+      "id": "R3-13",
+      "round": "R3",
+      "from": [
+        "R2-25",
+        "R2-26"
+      ],
+      "scheduled_utc": null
+    },
+    {
+      "id": "R3-14",
+      "round": "R3",
+      "from": [
+        "R2-27",
+        "R2-28"
+      ],
+      "scheduled_utc": null
+    },
+    {
+      "id": "R3-15",
+      "round": "R3",
+      "from": [
+        "R2-29",
+        "R2-30"
+      ],
+      "scheduled_utc": null
+    },
+    {
+      "id": "R3-16",
+      "round": "R3",
+      "from": [
+        "R2-31",
+        "R2-32"
+      ],
+      "scheduled_utc": null
+    },
+    {
+      "id": "R4-01",
+      "round": "R4",
+      "from": [
+        "R3-01",
+        "R3-02"
+      ],
+      "scheduled_utc": null
+    },
+    {
+      "id": "R4-02",
+      "round": "R4",
+      "from": [
+        "R3-03",
+        "R3-04"
+      ],
+      "scheduled_utc": null
+    },
+    {
+      "id": "R4-03",
+      "round": "R4",
+      "from": [
+        "R3-05",
+        "R3-06"
+      ],
+      "scheduled_utc": null
+    },
+    {
+      "id": "R4-04",
+      "round": "R4",
+      "from": [
+        "R3-07",
+        "R3-08"
+      ],
+      "scheduled_utc": null
+    },
+    {
+      "id": "R4-05",
+      "round": "R4",
+      "from": [
+        "R3-09",
+        "R3-10"
+      ],
+      "scheduled_utc": null
+    },
+    {
+      "id": "R4-06",
+      "round": "R4",
+      "from": [
+        "R3-11",
+        "R3-12"
+      ],
+      "scheduled_utc": null
+    },
+    {
+      "id": "R4-07",
+      "round": "R4",
+      "from": [
+        "R3-13",
+        "R3-14"
+      ],
+      "scheduled_utc": null
+    },
+    {
+      "id": "R4-08",
+      "round": "R4",
+      "from": [
+        "R3-15",
+        "R3-16"
+      ],
+      "scheduled_utc": null
+    },
+    {
+      "id": "QF-01",
+      "round": "QF",
+      "from": [
+        "R4-01",
+        "R4-02"
+      ],
+      "scheduled_utc": null
+    },
+    {
+      "id": "QF-02",
+      "round": "QF",
+      "from": [
+        "R4-03",
+        "R4-04"
+      ],
+      "scheduled_utc": null
+    },
+    {
+      "id": "QF-03",
+      "round": "QF",
+      "from": [
+        "R4-05",
+        "R4-06"
+      ],
+      "scheduled_utc": null
+    },
+    {
+      "id": "QF-04",
+      "round": "QF",
+      "from": [
+        "R4-07",
+        "R4-08"
+      ],
+      "scheduled_utc": null
+    },
+    {
+      "id": "SF-01",
+      "round": "SF",
+      "from": [
+        "QF-01",
+        "QF-02"
+      ],
+      "scheduled_utc": null
+    },
+    {
+      "id": "SF-02",
+      "round": "SF",
+      "from": [
+        "QF-03",
+        "QF-04"
+      ],
+      "scheduled_utc": null
+    },
+    {
+      "id": "F-01",
+      "round": "F",
+      "from": [
+        "SF-01",
+        "SF-02"
+      ],
+      "scheduled_utc": null
+    }
+  ]
+}
