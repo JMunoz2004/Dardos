@@ -17,6 +17,8 @@ const results = read('results.json', { results: {} });
 if (fast) { cfg.model.simulations = 2000; cfg.model.tournament_simulations = 4000; }
 
 const profiles = buildProfiles(players, cfg);
+const byId = Object.fromEntries(players.players.map((p) => [p.id, p]));
+const noData = (id) => !byId[id] || !byId[id].stats || ['sin datos', 'ejemplo'].includes(byId[id].data_quality);
 const prof = (id) => profiles[id] || (profiles[id] = unknownProfile(id, cfg));
 const seedOf = (id) => [...id].reduce((h, c) => (h * 31 + c.charCodeAt(0)) >>> 0, cfg.model.seed);
 
@@ -28,6 +30,7 @@ const matches = {};
 let n = 0;
 for (const m of Object.values(bracket)) {
   if (!m.a || !m.b || m.winner) continue;
+  if (noData(m.a) || noData(m.b)) continue; // sin datos → sin predicción
   const A = prof(m.a), B = prof(m.b), seed = seedOf(m.id);
   matches[m.id] = {
     a: m.a, b: m.b, round: m.round,

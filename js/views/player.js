@@ -30,7 +30,7 @@ export default async function player(el, ctx, [id]) {
       ${stat('100+ por leg', s.per_leg?.s100, 2)}${stat('Cierre más alto', s.highest_co, 0)}${stat('Checkouts de 100+', s.co_100plus, 0)}${stat('Checkouts de 170', s.co_170, 0)}
       ${stat('Cierres en bull', s.bull_finishes, 0)}${stat('Legs ganados con su saque', s.hold_pct, 1, '%')}${stat('Legs ganados al saque rival', s.break_pct, 1, '%')}${stat('Legs de 12 dardos o menos', s.legs_12_or_less, 0)}
       ${stat('Nueve dardos', s.nine_darters, 0)}${stat('Partidos', s.matches, 0)}${stat('Legs jugados', s.legs_played, 0)}${stat('Fuente', p.data_quality)}
-    </div>${s.checkout_pct == null ? '<p class="muted" style="font-size:.85rem">Checkout, 180s y hold/break no están en las fuentes públicas usadas; el modelo emplea valores medios del circuito ajustados por nivel. Puedes añadirlos con <code>manual/player_stats.csv</code>.</p>' : ''}` : `<div class="notice">Todavía no hay estadísticas de ${esc(p.name)}. El modelo usa una estimación de nivel ${fmt(prof.avg)} de media según ${p.seed ? `su cabeza de serie (${p.seed})` : p.category === 'ranked' ? 'su ranking (33-64)' : 'que es clasificado'}.</div>`;
+    </div>${s.checkout_pct == null ? '<p class="muted" style="font-size:.85rem">Checkout, 180s y hold/break no están en las fuentes públicas usadas; el modelo emplea valores medios del circuito ajustados por nivel. Puedes añadirlos con <code>manual/player_stats.csv</code>.</p>' : ''}` : `<div class="notice">No hay datos de ${esc(p.name)} en las fuentes (no ha jugado torneos con cuadro y medias publicadas), así que no se dan predicciones de sus partidos.</div>`;
 
   const pi = pr.index || 0;
   const pos = 50 + Math.max(-1, Math.min(1, pi / 0.05)) * 50;
@@ -52,7 +52,7 @@ export default async function player(el, ctx, [id]) {
   const maxP = Math.max(...keys.map((k) => tp[k] || 0), 0.0001);
   const nextMatch = Object.values(ctx.bracket).filter((m) => (m.a === id || m.b === id) && !m.winner).sort((x, y) => ROUND_ORDER.indexOf(x.round) - ROUND_ORDER.indexOf(y.round))[0];
   const out = Object.values(ctx.bracket).find((m) => m.winner && (m.a === id || m.b === id) && m.winner !== id);
-  const tournBlock = `<section><h2>En este Mundial</h2>
+  const tournBlock = ctx.noData(id) ? `<section><h2>En este Mundial</h2>${out ? `<p>Eliminado en ${esc(ctx.cfg.rounds.find((r) => r.id === out.round).name.toLowerCase())}.</p>` : ''}<p class="muted">Sin datos: no se calculan sus probabilidades.</p>${nextMatch ? `<h3>Próximo partido</h3><div style="max-width:360px">${matchCard(ctx, nextMatch)}</div>` : ''}</section>` : `<section><h2>En este Mundial</h2>
     ${out ? `<p>Eliminado en ${esc(ctx.cfg.rounds.find((r) => r.id === out.round).name.toLowerCase())}.</p>` : ''}
     <p class="muted" style="font-size:.9rem">Probabilidad de llegar a cada ronda (${t.n.toLocaleString('es-ES')} simulaciones del cuadro).</p>
     <div class="round-probs-vals">${keys.map((k) => `<span>${pct(tp[k] || 0)}</span>`).join('')}</div>
@@ -69,10 +69,10 @@ export default async function player(el, ctx, [id]) {
 
   el.innerHTML = `<p class="muted"><a href="#/jugadores">Jugadores</a></p>
     <h1>${flag(p.country)} ${esc(p.name)}</h1>
-    <p class="lede">${[p.nickname ? `«${esc(p.nickname)}»` : '', p.seed ? `Cabeza de serie ${p.seed}` : p.category === 'ranked' ? 'Sin cabeza de serie (ranking 33-64)' : 'Clasificado', p.oom_rank ? `número ${p.oom_rank} del Order of Merit` : ''].filter(Boolean).join(', ')}. Nivel que usa el modelo: <b>${fmt(prof.avg, 1)}</b> de media${p.form?.trend_avg_3m != null ? `, tendencia ${signed(p.form.trend_avg_3m)} en los últimos 3 meses` : ''}.</p>
+    ${ctx.noData(id) ? `<p class="lede">${p.seed ? `Cabeza de serie ${p.seed}` : p.category === 'ranked' ? 'Sin cabeza de serie (ranking 33-64)' : 'Clasificado'}. Sin datos.</p>` : `<p class="lede">${[p.nickname ? `«${esc(p.nickname)}»` : '', p.seed ? `Cabeza de serie ${p.seed}` : p.category === 'ranked' ? 'Sin cabeza de serie (ranking 33-64)' : 'Clasificado', p.oom_rank ? `número ${p.oom_rank} del Order of Merit` : ''].filter(Boolean).join(', ')}. Nivel que usa el modelo: <b>${fmt(prof.avg, 1)}</b> de media${p.form?.trend_avg_3m != null ? `, tendencia ${signed(p.form.trend_avg_3m)} en los últimos 3 meses` : ''}.</p>`}
     ${form ? `<p>Forma reciente: ${form}</p>` : ''}
     ${statsGrid}
-    <div class="two-col">${tournBlock}${pressureBlock}</div>
+    <div class="two-col">${tournBlock}${ctx.noData(id) ? '' : pressureBlock}</div>
     <section><h2>Evolución</h2><div class="chart-box"><canvas id="chart" aria-label="Media y checkout por mes"></canvas></div><p id="chart-note" class="muted" style="font-size:.85rem"></p></section>
     ${histBlock}
     <section><h2>Últimos partidos</h2><div id="recent"><p class="muted">Cargando…</p></div></section>

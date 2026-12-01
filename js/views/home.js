@@ -8,7 +8,7 @@ export default function home(el, ctx) {
     .sort((x, y) => (x.scheduled_utc || '9999').localeCompare(y.scheduled_utc || '9999') || ROUND_ORDER.indexOf(x.round) - ROUND_ORDER.indexOf(y.round) || x.id.localeCompare(y.id));
   const today = madridDate();
   const todays = ms.filter((m) => m.scheduled_utc && madridDate(new Date(m.scheduled_utc)) === today);
-  const next = pending[0];
+  const next = pending.find((m) => ctx.hasData(m));
   const champion = ctx.bracket['F-01']?.winner;
 
   let hero = '';
@@ -38,11 +38,11 @@ export default function home(el, ctx) {
     </section>`;
   }
 
-  const list = todays.length ? todays : pending.slice(1, 9);
+  const list = todays.length ? todays : pending.filter((m) => m !== next).slice(0, 8);
   const listTitle = todays.length ? 'Partidos de hoy' : 'Siguientes partidos';
 
   const t = ctx.tournament();
-  const out = outrightRows(t, ctx.byId, ctx.odds.outright, ctx.cfg).slice(0, 12);
+  const out = outrightRows(t, ctx.byId, ctx.odds.outright, ctx.cfg).filter((r) => !ctx.noData(r.id)).slice(0, 12);
   const maxW = out[0]?.p || 1;
   const favs = out.map((r, i) => {
     const id = r.id;
@@ -52,17 +52,17 @@ export default function home(el, ctx) {
   const valueRows = [];
   for (const mid of Object.keys(ctx.odds.matches || {})) {
     const m = ctx.bracket[mid];
-    if (!m?.a || !m?.b || m.winner) continue;
+    if (!m?.a || !m?.b || m.winner || !ctx.hasData(m)) continue;
     const pred = ctx.matchPred(mid);
     for (const r of marketRows(pred, { a: pname(ctx, m.a), b: pname(ctx, m.b) }, ctx.oddsFor(mid), ctx.cfg)) if (r.value) valueRows.push({ m, r });
   }
   valueRows.sort((x, y) => y.r.ev - x.r.ev);
 
-  const sample = ctx.players.filter((p) => p.data_quality === 'ejemplo').length;
-  const nodata = ctx.players.filter((p) => p.data_quality === 'sin datos').length;
+  const sample = 0;
+  const nodata = ctx.players.filter((p) => ctx.noData(p.id)).length;
 
   el.innerHTML = `
-    ${sample || nodata ? `<div class="notice">${sample ? `${sample} jugadores llevan estadísticas de ejemplo aproximadas` : ''}${sample && nodata ? ' y ' : ''}${nodata ? `${nodata} aún no tienen datos (el modelo usa una estimación según su cabeza de serie)` : ''}. Se sustituyen automáticamente cuando se ejecuta la descarga del histórico. <a href="#/como-funciona">Cómo cargar datos reales</a>.</div>` : ''}
+    ${sample || nodata ? `<div class="notice">${sample ? `${sample} jugadores llevan estadísticas de ejemplo aproximadas` : ''}${sample && nodata ? ' y ' : ''}${nodata ? `${nodata} jugadores no tienen datos en las fuentes, así que sus partidos aparecen como «sin datos», sin predicción` : ''}. <a href="#/como-funciona">De dónde salen los datos</a>.</div>` : ''}
     ${hero}
     <h2>${listTitle}</h2>
     ${list.length ? `<div class="grid">${list.map((m) => matchCard(ctx, m)).join('')}</div>` : '<p class="muted">No hay partidos pendientes con los dos jugadores decididos.</p>'}

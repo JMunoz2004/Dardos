@@ -49,6 +49,9 @@ async function load() {
     backtest, meta, bracket: br, profiles, predFresh,
     pressure: store.get('oche-pressure', '0') === '1',
     _live: new Map(), _tourn: {}, _sub: new Map(), _value: new Map(),
+    /** Jugador sin estadísticas reales: no se muestran predicciones suyas. */
+    noData(id) { const p = byId[id]; return !p || !p.stats || p.data_quality === 'sin datos' || p.data_quality === 'ejemplo'; },
+    hasData(m) { return !!(m && m.a && m.b && !this.noData(m.a) && !this.noData(m.b)); },
     prof(id) { return profiles[id] || (profiles[id] = unknownProfile(id, cfg, byId[id]?.category)); },
     variant() { return this.pressure ? 'with' : 'without'; },
     simulate(aId, bId, round, n) {
@@ -60,7 +63,7 @@ async function load() {
     },
     matchPred(mid, { liveIfMissing = true } = {}) {
       const m = br[mid];
-      if (!m || !m.a || !m.b) return null;
+      if (!m || !m.a || !m.b || !this.hasData(m)) return null;
       const pre = predictions?.matches?.[mid];
       if (pre && pre.a === m.a && pre.b === m.b) return pre[this.variant()];
       return liveIfMissing || !m.winner ? this.simulate(m.a, m.b, m.round, liveIfMissing ? undefined : 3000) : null;
@@ -84,7 +87,7 @@ async function load() {
       if (!this._value.has(key)) {
         const o = oddsJson.matches?.[mid];
         const m = br[mid];
-        const pred = o && this.matchPred(mid, { liveIfMissing: false });
+        const pred = o && this.hasData(m) && this.matchPred(mid, { liveIfMissing: false });
         this._value.set(key, pred ? marketRows(pred, { a: m.a, b: m.b }, o, cfg).filter((r) => r.value).length : 0);
       }
       return this._value.get(key);

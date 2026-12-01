@@ -32,6 +32,11 @@ export default function h2h(el, ctx, [aId, bId, rId]) {
 
 function render(out, ctx, a, b, r) {
   if (a === b) { out.innerHTML = '<p class="muted">Elige dos jugadores distintos.</p>'; return; }
+  if (ctx.noData(a) || ctx.noData(b)) {
+    const who = [a, b].filter((id) => ctx.noData(id)).map((id) => esc(pname(ctx, id))).join(' ni de ');
+    out.innerHTML = `<div class="notice">No hay datos de ${who} en las fuentes, así que no se da ninguna predicción.</div>`;
+    return;
+  }
   const pred = ctx.simulate(a, b, r);
   const A = ctx.byId[a], B = ctx.byId[b];
   const pa = ctx.prof(a), pb = ctx.prof(b);

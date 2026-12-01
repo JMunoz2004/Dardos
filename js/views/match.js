@@ -22,8 +22,21 @@ export default function match(el, ctx, [mid]) {
   }
 
   const res = m.result && m.winner ? m.result : null;
-  const pred = ctx.matchPred(mid) || ctx.simulate(m.a, m.b, m.round);
   const A = ctx.byId[m.a], B = ctx.byId[m.b];
+  if (!ctx.hasData(m)) {
+    const who = [m.a, m.b].filter((id) => ctx.noData(id)).map((id) => esc(pname(ctx, id))).join(' ni de ');
+    const s = res?.stats || {};
+    el.innerHTML = `${head}
+      <section class="oche"><div class="duel">
+        <div class="side a"><div class="name"><a href="#/jugador/${esc(m.a)}">${esc(A?.name)}</a></div><div class="meta">${flag(A?.country)} ${ctx.noData(m.a) ? 'sin datos' : ''}</div></div>
+        <div class="vs">contra</div>
+        <div class="side b"><div class="name"><a href="#/jugador/${esc(m.b)}">${esc(B?.name)}</a></div><div class="meta">${ctx.noData(m.b) ? 'sin datos' : ''} ${flag(B?.country)}</div></div>
+      </div></section>
+      ${res ? `<section><h2>Resultado</h2><p class="num" style="font-size:2.4rem;margin:0"><span class="pa">${res.score[0]}</span> – <span class="pb">${res.score[1]}</span></p>${s.a?.avg || s.b?.avg ? `<p>Medias: ${fmt(s.a?.avg, 2)} / ${fmt(s.b?.avg, 2)}</p>` : ''}</section>` : ''}
+      <div class="notice">No hay datos de ${who} en las fuentes, así que no se da ninguna predicción para este partido.</div>`;
+    return;
+  }
+  const pred = ctx.matchPred(mid) || ctx.simulate(m.a, m.b, m.round);
   let resultBlock = '';
   if (res) {
     const s = res.stats || {};

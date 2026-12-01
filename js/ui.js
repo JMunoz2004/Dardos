@@ -80,6 +80,7 @@ export function matchCard(ctx, m, { showWhen = true } = {}) {
       v = res.score[side === 'a' ? 0 : 1];
       cls = m.winner === id ? 'won' : 'lost';
     } else if (pred) v = pct(pred.winner[side]);
+    else if (id && ctx.noData(id)) v = '<span class="tag warn">sin datos</span>';
     const label = id ? `${p?.seed ? `<span class="seed">(${p.seed})</span>` : ''}${esc(pname(ctx, id))}` : candidates(ctx, m, side);
     return `<div class="row ${cls}"><span class="n">${flag(p?.country)} ${label}</span><span class="v ${side === 'a' ? 'pa' : 'pb'}">${v}</span></div>`;
   };
@@ -91,6 +92,8 @@ export function matchCard(ctx, m, { showWhen = true } = {}) {
     if (s.a?.s180 != null || s.b?.s180 != null) bits.push(`180s ${s.a?.s180 ?? '—'} / ${s.b?.s180 ?? '—'}`);
     if (s.a?.highest_co || s.b?.highest_co) bits.push(`Cierre máx. ${Math.max(s.a?.highest_co || 0, s.b?.highest_co || 0)}`);
     foot = `<div class="foot"><span>${bits.join('. ') || 'Jugado'}</span><span class="tag played">Final</span></div>`;
+  } else if (m.a && m.b && !pred) {
+    foot = `<div class="foot"><span>${showWhen && m.scheduled_utc ? esc(when(m.scheduled_utc).replace(' (hora de España)', '')) : 'Sin predicción'}</span><span>No hay datos</span></div>`;
   } else if (pred) {
     const top = Object.entries(pred.correct_score).sort((x, y) => y[1] - x[1])[0];
     const val = ctx.valueCount(m.id);
@@ -105,7 +108,7 @@ export function candidates(ctx, m, side) {
   if (!occ || !m.from) return 'Por decidir';
   const sub = ctx.subtree(m.from[side === 'a' ? 0 : 1]);
   const list = Object.entries(occ).filter(([id]) => sub.has(id)).slice(0, 3);
-  return `<span class="slot-cands">${list.map(([id, p]) => `${esc(pname(ctx, id))} ${pct(p)}`).join(', ') || 'Por decidir'}</span>`;
+  return `<span class="slot-cands">${list.map(([id, p]) => `${esc(pname(ctx, id))} ${ctx.noData(id) ? '(sin datos)' : pct(p)}`).join(', ') || 'Por decidir'}</span>`;
 }
 
 /** Bloque completo de mercados de un partido. */

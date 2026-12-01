@@ -7,9 +7,11 @@ export default function players(el, ctx) {
     const a = s.avg || {};
     return {
       id: p.id, name: p.name, country: p.country || '', seed: p.seed, oom: p.oom_rank,
-      eff: ctx.prof(p.id).avg, avg: a.weighted ?? a.all, m3: a.m3, m12: a.m12, worlds: a.worlds, sets: a.sets,
+      avg: a.weighted ?? a.all, m3: a.m3, m12: a.m12, worlds: a.worlds, sets: a.sets,
       f9: s.first9, co: s.checkout_pct, dbl: s.doubles_pct, s180: s.per_leg?.s180, hold: s.hold_pct, brk: s.break_pct,
-      pi: p.pressure?.index ?? 0, pin: p.pressure?.n_high ?? 0, win: t.players[p.id]?.W ?? 0, qf: t.players[p.id]?.QF ?? 0,
+      pi: p.pressure?.index ?? 0, pin: p.pressure?.n_high ?? 0,
+      win: ctx.noData(p.id) ? null : t.players[p.id]?.W ?? 0, qf: ctx.noData(p.id) ? null : t.players[p.id]?.QF ?? 0,
+      eff: ctx.noData(p.id) ? null : ctx.prof(p.id).avg,
       dq: p.data_quality,
     };
   });
@@ -28,8 +30,8 @@ export default function players(el, ctx) {
     { ...n('hold'), label: 'Hold %' },
     { ...n('brk'), label: 'Break %' },
     { key: 'pi', label: 'Presión', title: 'Índice de presión en puntos de probabilidad de ganar un leg', fmt: (r) => `<span class="${r.pi > 0.002 ? 'pa' : r.pi < -0.002 ? 'pb' : ''}">${signed(100 * r.pi, 1)}</span> <small>n=${r.pin}</small>` },
-    { key: 'qf', label: 'Cuartos', fmt: (r) => pct(r.qf) },
-    { key: 'win', label: 'Título', fmt: (r) => `<b>${pct(r.win, 1)}</b>` },
+    { key: 'qf', label: 'Cuartos', fmt: (r) => (r.qf == null ? '—' : pct(r.qf)) },
+    { key: 'win', label: 'Título', fmt: (r) => (r.win == null ? '—' : `<b>${pct(r.win, 1)}</b>`) },
     { key: 'dq', label: 'Datos', fmt: (r) => `<span class="tag ${r.dq === 'sin datos' ? 'warn' : ''}">${esc(r.dq)}</span>` },
   ];
   el.innerHTML = `<h1>Jugadores</h1>
