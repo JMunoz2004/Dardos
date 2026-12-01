@@ -22,7 +22,7 @@ export default async function player(el, ctx, [id]) {
   const t = ctx.tournament();
   const tp = t.players[id] || {};
 
-  const stat = (label, v, d = 1, suffix = '') => `<div><b>${v == null ? '—' : typeof v === 'number' ? fmt(v, d) + suffix : esc(v)}</b><span>${label}</span></div>`;
+  const stat = (label, v, d = 1, suffix = '') => (v == null ? '' : `<div><b>${typeof v === 'number' ? fmt(v, d) + suffix : esc(v)}</b><span>${label}</span></div>`);
   const statsGrid = p.stats ? `<div class="stat-grid">
       ${stat('Media ponderada por recencia', a.weighted, 2)}${stat('Últimos 3 meses', a.m3, 2)}${stat('Últimos 6 meses', a.m6, 2)}${stat('Últimos 12 meses', a.m12, 2)}
       ${stat('Global', a.all, 2)}${stat('Solo Mundial', a.worlds, 2)}${stat('Solo formato sets', a.sets, 2)}${stat('Primeros 9 dardos', s.first9, 2)}
@@ -30,7 +30,7 @@ export default async function player(el, ctx, [id]) {
       ${stat('100+ por leg', s.per_leg?.s100, 2)}${stat('Cierre más alto', s.highest_co, 0)}${stat('Checkouts de 100+', s.co_100plus, 0)}${stat('Checkouts de 170', s.co_170, 0)}
       ${stat('Cierres en bull', s.bull_finishes, 0)}${stat('Legs ganados con su saque', s.hold_pct, 1, '%')}${stat('Legs ganados al saque rival', s.break_pct, 1, '%')}${stat('Legs de 12 dardos o menos', s.legs_12_or_less, 0)}
       ${stat('Nueve dardos', s.nine_darters, 0)}${stat('Partidos', s.matches, 0)}${stat('Legs jugados', s.legs_played, 0)}${stat('Fuente', p.data_quality)}
-    </div>` : `<div class="notice">Todavía no hay estadísticas de ${esc(p.name)}. El modelo usa una estimación de nivel ${fmt(prof.avg)} de media según ${p.seed ? `su cabeza de serie (${p.seed})` : p.category === 'ranked' ? 'su ranking (33-64)' : 'que es clasificado'}.</div>`;
+    </div>${s.checkout_pct == null ? '<p class="muted" style="font-size:.85rem">Checkout, 180s y hold/break no están en las fuentes públicas usadas; el modelo emplea valores medios del circuito ajustados por nivel. Puedes añadirlos con <code>manual/player_stats.csv</code>.</p>' : ''}` : `<div class="notice">Todavía no hay estadísticas de ${esc(p.name)}. El modelo usa una estimación de nivel ${fmt(prof.avg)} de media según ${p.seed ? `su cabeza de serie (${p.seed})` : p.category === 'ranked' ? 'su ranking (33-64)' : 'que es clasificado'}.</div>`;
 
   const pi = pr.index || 0;
   const pos = 50 + Math.max(-1, Math.min(1, pi / 0.05)) * 50;
