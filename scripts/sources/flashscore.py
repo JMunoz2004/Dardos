@@ -31,9 +31,16 @@ EXTRACT_ROWS_JS = r"""
     if (n.classList.contains('event__round')) { round = n.innerText.trim(); continue; }
     const home = n.querySelector('.event__participant--home, .event__homeParticipant');
     const away = n.querySelector('.event__participant--away, .event__awayParticipant');
-    const sh = n.querySelector('.event__score--home');
-    const sa = n.querySelector('.event__score--away');
-    out.push({ id: n.id, round, home: txt(home), away: txt(away), sh: txt(sh), sa: txt(sa),
+    let sh = n.querySelector('.event__score--home'), sa = n.querySelector('.event__score--away');
+    let shv = txt(sh), sav = txt(sa);
+    if (shv == null || sav == null) {
+      // marcador: hojas del DOM con un entero, en elementos de "score" que no sean la hora
+      const nums = [...n.querySelectorAll('[class*="score" i], [data-testid*="core"]')]
+        .filter((e) => !e.children.length && !e.closest('[data-testid="wcl-stageTime"]') && /^\d{1,2}$/.test(e.innerText.trim()))
+        .map((e) => e.innerText.trim());
+      if (nums.length >= 2) { shv = nums[0]; sav = nums[1]; }
+    }
+    out.push({ id: n.id, round, home: txt(home), away: txt(away), sh: shv, sa: sav,
                stage: txt(n.querySelector('.event__stage')), time: txt(n.querySelector('.event__time')) });
   }
   return out;
@@ -129,7 +136,7 @@ def fetch(url: str, want_stats: set[str] | None = None, max_stats: int = 20, tim
             raw = page.evaluate(EXTRACT_ROWS_JS)
             if os.environ.get("FS_DEBUG"):
                 log("DEBUG filas:", len(raw), raw[:3])
-                log("DEBUG html:", page.evaluate("() => { const n = document.querySelector('[id^=\\'g_\\']'); return n ? n.outerHTML.slice(0, 2500) : 'nada'; }"))
+                log("DEBUG html (final):", page.evaluate("() => { const n = document.querySelector('[id^=\\'g_\\']'); return n ? n.outerHTML.replace(/src=\\"data:[^\\"]*\\"/g, '').slice(-1800) : 'nada'; }"))
         except PWTimeout:
             log(f"flashscore: la página no cargó a tiempo o no muestra partidos ({url})")
             browser.close()
