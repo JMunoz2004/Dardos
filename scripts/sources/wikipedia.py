@@ -73,6 +73,13 @@ def clean_name(raw: str) -> str | None:
     return name or None
 
 
+def first_int(raw: str) -> int | None:
+    """Primer número suelto de la casilla, ignorando notas <ref>, <sup> y plantillas."""
+    raw = re.sub(r"<ref[^>]*/>|<ref.*?</ref>|<sup.*?</sup>|\{\{efn.*?\}\}", "", raw or "", flags=re.S | re.I)
+    m = re.search(r"(?<![\d.])(\d{1,2})(?![\d.])", raw)
+    return int(m.group(1)) if m else None
+
+
 def parse_brackets(wikitext: str) -> list[dict]:
     """Devuelve partidos {p1, p2, names, score, avg, rd, template}. Sin fechas ni ronda oficial."""
     out = []
@@ -96,9 +103,8 @@ def parse_brackets(wikitext: str) -> list[dict]:
             o = slots.get((rd, idx + 1))
             if not o or "team" not in s or "team" not in o:
                 continue
-            try:
-                sc1, sc2 = int(re.sub(r"\D", "", s.get("score", "")) or -1), int(re.sub(r"\D", "", o.get("score", "")) or -1)
-            except ValueError:
+            sc1, sc2 = first_int(s.get("score", "")), first_int(o.get("score", ""))
+            if sc1 is None or sc2 is None or max(sc1, sc2) > 7:
                 continue
             n1, n2 = clean_name(s["team"]), clean_name(o["team"])
             if not n1 or not n2 or sc1 < 0 or sc2 < 0 or sc1 == sc2:

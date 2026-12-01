@@ -44,6 +44,14 @@ def wmean(pairs):
     return num / den if den > 0 else None
 
 
+def blend(pairs, prior, k):
+    num = sum(v * w for v, w in pairs)
+    den = sum(w for _, w in pairs)
+    if prior is None:
+        return num / den if den else None
+    return (num + prior * k) / (den + k)
+
+
 def mean(xs):
     xs = [x for x in xs if x is not None]
     return sum(xs) / len(xs) if xs else None
@@ -132,7 +140,16 @@ def other(s):
     return "p2" if s == "p1" else "p1"
 
 
-def player_stats(pid, ms, ref: date, hist_cfg) -> dict | None:
+def prior_avg(info: dict, priors: dict) -> float:
+    seed = info.get("seed")
+    if seed:
+        return priors["seed_top_avg"] - (seed - 1) / 31 * (priors["seed_top_avg"] - priors["seed_bottom_avg"])
+    if info.get("category") == "qualifier":
+        return priors["qualifier_avg"]
+    return priors["ranked_avg"]
+
+
+def player_stats(pid, ms, ref: date, hist_cfg, prior: float | None = None) -> dict | None:
     rows = []
     for m in ms:
         s = side(m, pid)
@@ -171,7 +188,10 @@ def player_stats(pid, ms, ref: date, hist_cfg) -> dict | None:
     opp_throw = (legs_played - lt) if (legs_played and lt is not None) else None
     return {
         "avg": {
-            "weighted": r1(wmean([(st["avg"], w(m)) for m, s, st in with_avg]), 2),
+            # media ponderada por recencia, encogida hacia el prior según el peso reciente:
+            # con pocos partidos recientes, manda la estimación por ranking/cabeza de serie
+            "weighted": r1(blend([(st["avg"], w(m)) for m, s, st in with_avg], prior, hist_cfg.get("prior_matches", 3)), 2),
+            "recent_weight": r1(sum(w(m) for m, s, st in with_avg), 2),
             "all": avg_since(),
             "m3": avg_since(92), "m6": avg_since(183), "m12": avg_since(365),
             "worlds": avg_since(pred=lambda m: m.get("tier") == "worlds"),
@@ -377,13 +397,13 @@ def main():
     for pid, info in roster.items():
         meta = meta_rows.get(pid, {})
         ms = sorted(by_player.get(pid, []), key=lambda m: m["date"])
-        stats = player_stats(pid, ms, ref, hist_cfg)
+        stats = player_stats(pid, ms, ref, hist_cfg, prior_avg(info, config["model"]["priors"]))
         man = manual_rows.get(pid)
+        if man and stats and man.get("source") == "ejemplo":
+            man = None  # los valores de ejemplo solo sirven mientras no haya histórico real
         if man:
             mstats = manual_stats(man)
             stats = merge(stats, mstats, override=(man.get("source") == "override"))
-            if stats and stats.get("source") == "histórico" and mstats["source"] == "ejemplo":
-                stats["source"] = "histórico"
 
         pressure = pressure_for(pid, ms, baselines, top16, k)
         if man and man.get("pressure_raw") and not pressure["components"]:

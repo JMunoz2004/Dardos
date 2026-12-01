@@ -110,7 +110,8 @@
     "from_year": 2015,
     "worlds_from_year": 2008,
     "recency_half_life_days": 180,
-    "recency_floor_weight": 0.05
+    "recency_floor_weight": 0.05,
+    "prior_matches": 3
   },
   "model": {
     "simulations": 10000,

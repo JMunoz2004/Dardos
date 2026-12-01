@@ -1,7 +1,7 @@
 {
-  "generated_utc": "2026-12-01T00:38:16Z",
+  "generated_utc": "2026-12-01T00:40:23Z",
   "reference_date": "2026-12-01",
-  "n_matches_history": 1585,
+  "n_matches_history": 1523,
   "players": [
     {
       "id": "luke-littler",
@@ -14,49 +14,50 @@
       "data_quality": "histórico",
       "stats": {
         "avg": {
-          "weighted": 102.92,
-          "all": 102.2,
-          "m3": 98.9,
-          "m6": 99.2,
-          "m12": 103.4,
-          "worlds": 102.2,
-          "sets": 102.2
+          "weighted": 99.93,
+          "recent_weight": 1.98,
+          "all": 101.8,
+          "m3": null,
+          "m6": null,
+          "m12": 102.2,
+          "worlds": 101.8,
+          "sets": 101.8
         },
-        "first9": 111.4,
-        "checkout_pct": 41.8,
-        "doubles_pct": 41.0,
+        "first9": null,
+        "checkout_pct": null,
+        "doubles_pct": null,
         "per_leg": {
-          "s180": 0.41,
-          "s140": 0.53,
-          "s100": 0.72
+          "s180": null,
+          "s140": null,
+          "s100": null
         },
-        "highest_co": 170,
-        "co_100plus": 390,
-        "co_170": 12,
-        "bull_finishes": 64,
-        "hold_pct": 71.0,
-        "break_pct": 41.5,
-        "legs_12_or_less": 1290,
-        "nine_darters": 6,
-        "legs_played": 6500,
-        "legs_won": 4320,
-        "matches": 25,
+        "highest_co": null,
+        "co_100plus": null,
+        "co_170": null,
+        "bull_finishes": null,
+        "hold_pct": null,
+        "break_pct": null,
+        "legs_12_or_less": null,
+        "nine_darters": null,
+        "legs_played": null,
+        "legs_won": null,
+        "matches": 19,
         "source": "histórico"
       },
       "form": {
         "last10": [
           "W",
-          "L",
-          "L",
           "W",
           "W",
           "W",
           "W",
           "W",
           "W",
-          "L"
+          "W",
+          "W",
+          "W"
         ],
-        "trend_avg_3m": -4.5
+        "trend_avg_3m": null
       },
       "series": [
         {
@@ -67,9 +68,9 @@
         },
         {
           "month": "2024-01",
-          "avg": 102.8,
+          "avg": 104.0,
           "co_pct": null,
-          "n": 4
+          "n": 2
         },
         {
           "month": "2024-12",
@@ -79,9 +80,9 @@
         },
         {
           "month": "2025-01",
-          "avg": 102.8,
+          "avg": 103.5,
           "co_pct": null,
-          "n": 4
+          "n": 2
         },
         {
           "month": "2025-12",
@@ -91,9 +92,9 @@
         },
         {
           "month": "2026-01",
-          "avg": 104.5,
+          "avg": 102.7,
           "co_pct": null,
-          "n": 4
+          "n": 2
         }
       ],
       "worlds_history": [
@@ -150,26 +151,6 @@
               ],
               "won": true,
               "avg": 105.35
-            },
-            {
-              "round": "F",
-              "opp": "gian-van-veen",
-              "score": [
-                7,
-                11
-              ],
-              "won": false,
-              "avg": 106.02
-            },
-            {
-              "round": "F",
-              "opp": "rob-cross",
-              "score": [
-                4,
-                22
-              ],
-              "won": false,
-              "avg": 106.58
             },
             {
               "round": "F",
@@ -236,26 +217,6 @@
               ],
               "won": true,
               "avg": 105.48
-            },
-            {
-              "round": "F",
-              "opp": "michael-van-gerwen",
-              "score": [
-                7,
-                31
-              ],
-              "won": false,
-              "avg": 102.73
-            },
-            {
-              "round": "F",
-              "opp": "nathan-aspinall",
-              "score": [
-                5,
-                23
-              ],
-              "won": false,
-              "avg": 101.54
             },
             {
               "round": "F",
@@ -335,26 +296,6 @@
             },
             {
               "round": "F",
-              "opp": "brendan-dolan",
-              "score": [
-                5,
-                13
-              ],
-              "won": false,
-              "avg": 101.93
-            },
-            {
-              "round": "F",
-              "opp": "luke-humphries",
-              "score": [
-                4,
-                71
-              ],
-              "won": false,
-              "avg": 101.13
-            },
-            {
-              "round": "F",
               "opp": "luke-humphries",
               "score": [
                 4,
@@ -367,27 +308,27 @@
         }
       ],
       "pressure": {
-        "index": 0.0401,
-        "raw": 0.1042,
-        "shrink": 0.385,
-        "n_high": 25,
+        "index": 0.035,
+        "raw": 0.1087,
+        "shrink": 0.322,
+        "n_high": 19,
         "components": {
           "late_vs_early": {
-            "delta_rating": 3.94,
-            "value": 0.0886,
-            "n": 12,
+            "delta_rating": 3.72,
+            "value": 0.0836,
+            "n": 6,
             "n_ref": 5
           },
           "vs_top16": {
-            "delta_rating": 1.9,
-            "value": 0.0428,
-            "n": 7,
-            "n_ref": 15
+            "delta_rating": 2.6,
+            "value": 0.0584,
+            "n": 3,
+            "n_ref": 13
           },
           "deciders": {
             "win_pct": 100.0,
-            "expected_pct": 70.7,
-            "value": 0.1467,
+            "expected_pct": 69.5,
+            "value": 0.1526,
             "n": 1
           }
         },
@@ -405,33 +346,34 @@
       "data_quality": "histórico",
       "stats": {
         "avg": {
-          "weighted": 101.02,
+          "weighted": 99.42,
+          "recent_weight": 1.46,
           "all": 99.0,
-          "m3": 98.6,
-          "m6": 98.4,
-          "m12": 101.7,
+          "m3": null,
+          "m6": null,
+          "m12": 102.7,
           "worlds": 99.0,
           "sets": 99.0
         },
-        "first9": 108.2,
-        "checkout_pct": 41.0,
-        "doubles_pct": 40.2,
+        "first9": null,
+        "checkout_pct": null,
+        "doubles_pct": null,
         "per_leg": {
-          "s180": 0.33,
-          "s140": 0.5,
-          "s100": 0.71
+          "s180": null,
+          "s140": null,
+          "s100": null
         },
-        "highest_co": 170,
-        "co_100plus": 300,
-        "co_170": 7,
-        "bull_finishes": 48,
-        "hold_pct": 68.5,
-        "break_pct": 37.0,
-        "legs_12_or_less": 1000,
-        "nine_darters": 3,
-        "legs_played": 5600,
-        "legs_won": 3450,
-        "matches": 10,
+        "highest_co": null,
+        "co_100plus": null,
+        "co_170": null,
+        "bull_finishes": null,
+        "hold_pct": null,
+        "break_pct": null,
+        "legs_12_or_less": null,
+        "nine_darters": null,
+        "legs_played": null,
+        "legs_won": null,
+        "matches": 8,
         "source": "histórico"
       },
       "form": {
@@ -442,12 +384,10 @@
           "W",
           "W",
           "W",
-          "W",
-          "W",
           "L",
           "L"
         ],
-        "trend_avg_3m": -3.1
+        "trend_avg_3m": null
       },
       "series": [
         {
@@ -470,9 +410,9 @@
         },
         {
           "month": "2026-01",
-          "avg": 101.7,
+          "avg": 104.2,
           "co_pct": null,
-          "n": 4
+          "n": 2
         }
       ],
       "worlds_history": [
@@ -532,26 +472,6 @@
             },
             {
               "round": "F",
-              "opp": "charlie-manby",
-              "score": [
-                47,
-                1
-              ],
-              "won": true,
-              "avg": 98.48
-            },
-            {
-              "round": "F",
-              "opp": "luke-littler",
-              "score": [
-                11,
-                7
-              ],
-              "won": true,
-              "avg": 99.94
-            },
-            {
-              "round": "F",
               "opp": "luke-littler",
               "score": [
                 1,
@@ -596,27 +516,27 @@
         }
       ],
       "pressure": {
-        "index": -0.0195,
-        "raw": -0.0976,
-        "shrink": 0.2,
-        "n_high": 10,
+        "index": -0.0079,
+        "raw": -0.0474,
+        "shrink": 0.167,
+        "n_high": 8,
         "components": {
           "late_vs_early": {
-            "delta_rating": 3.38,
-            "value": 0.076,
-            "n": 4,
+            "delta_rating": 7.52,
+            "value": 0.1693,
+            "n": 2,
             "n_ref": 4
           },
           "vs_top16": {
-            "delta_rating": 3.71,
-            "value": 0.0835,
-            "n": 2,
-            "n_ref": 7
+            "delta_rating": 7.47,
+            "value": 0.1682,
+            "n": 1,
+            "n_ref": 6
           },
           "deciders": {
             "win_pct": 0.0,
-            "expected_pct": 63.7,
-            "value": -0.3183,
+            "expected_pct": 63.6,
+            "value": -0.3178,
             "n": 1
           }
         },
@@ -634,49 +554,50 @@
       "data_quality": "histórico",
       "stats": {
         "avg": {
-          "weighted": 95.27,
-          "all": 95.2,
-          "m3": 96.0,
-          "m6": 96.2,
+          "weighted": 96.86,
+          "recent_weight": 2.03,
+          "all": 94.8,
+          "m3": null,
+          "m6": null,
           "m12": 96.1,
-          "worlds": 95.2,
-          "sets": 95.2
+          "worlds": 94.8,
+          "sets": 94.8
         },
-        "first9": 106.5,
-        "checkout_pct": 40.2,
-        "doubles_pct": 39.5,
+        "first9": null,
+        "checkout_pct": null,
+        "doubles_pct": null,
         "per_leg": {
-          "s180": 0.32,
-          "s140": 0.49,
-          "s100": 0.7
+          "s180": null,
+          "s140": null,
+          "s100": null
         },
-        "highest_co": 170,
-        "co_100plus": 410,
-        "co_170": 10,
-        "bull_finishes": 70,
-        "hold_pct": 67.0,
-        "break_pct": 35.0,
-        "legs_12_or_less": 1150,
-        "nine_darters": 4,
-        "legs_played": 9000,
-        "legs_won": 5250,
-        "matches": 37,
+        "highest_co": null,
+        "co_100plus": null,
+        "co_170": null,
+        "bull_finishes": null,
+        "hold_pct": null,
+        "break_pct": null,
+        "legs_12_or_less": null,
+        "nine_darters": null,
+        "legs_played": null,
+        "legs_won": null,
+        "matches": 31,
         "source": "histórico"
       },
       "form": {
         "last10": [
           "L",
           "W",
-          "W",
           "L",
           "W",
           "W",
           "W",
           "L",
           "W",
-          "L"
+          "L",
+          "W"
         ],
-        "trend_avg_3m": -0.1
+        "trend_avg_3m": null
       },
       "series": [
         {
@@ -717,9 +638,9 @@
         },
         {
           "month": "2020-01",
-          "avg": 96.4,
+          "avg": 94.8,
           "co_pct": null,
-          "n": 3
+          "n": 2
         },
         {
           "month": "2020-12",
@@ -729,9 +650,9 @@
         },
         {
           "month": "2021-01",
-          "avg": 98.4,
+          "avg": 98.6,
           "co_pct": null,
-          "n": 4
+          "n": 2
         },
         {
           "month": "2021-12",
@@ -743,7 +664,7 @@
           "month": "2022-01",
           "avg": 99.6,
           "co_pct": null,
-          "n": 2
+          "n": 1
         },
         {
           "month": "2022-12",
@@ -755,7 +676,7 @@
           "month": "2023-01",
           "avg": 94.6,
           "co_pct": null,
-          "n": 2
+          "n": 1
         },
         {
           "month": "2023-12",
@@ -773,7 +694,7 @@
           "month": "2025-01",
           "avg": 92.7,
           "co_pct": null,
-          "n": 2
+          "n": 1
         },
         {
           "month": "2025-12",
@@ -811,7 +732,7 @@
         },
         {
           "year": 2025,
-          "reached": "Campeón",
+          "reached": "QF",
           "matches": [
             {
               "round": "R1",
@@ -852,16 +773,6 @@
               ],
               "won": false,
               "avg": 92.74
-            },
-            {
-              "round": "F",
-              "opp": "chris-dobey",
-              "score": [
-                34,
-                5
-              ],
-              "won": true,
-              "avg": 92.74
             }
           ]
         },
@@ -893,7 +804,7 @@
         },
         {
           "year": 2023,
-          "reached": "F",
+          "reached": "QF",
           "matches": [
             {
               "round": "R1",
@@ -934,22 +845,12 @@
               ],
               "won": false,
               "avg": 94.58
-            },
-            {
-              "round": "F",
-              "opp": "gabriel-clemens",
-              "score": [
-                1,
-                52
-              ],
-              "won": false,
-              "avg": 94.58
             }
           ]
         },
         {
           "year": 2022,
-          "reached": "F",
+          "reached": "QF",
           "matches": [
             {
               "round": "R1",
@@ -990,22 +891,12 @@
               ],
               "won": false,
               "avg": 99.57
-            },
-            {
-              "round": "F",
-              "opp": "michael-smith",
-              "score": [
-                4,
-                52
-              ],
-              "won": false,
-              "avg": 99.57
             }
           ]
         },
         {
           "year": 2021,
-          "reached": "F",
+          "reached": "SF",
           "matches": [
             {
               "round": "R1",
@@ -1056,32 +947,12 @@
               ],
               "won": true,
               "avg": 100.92
-            },
-            {
-              "round": "F",
-              "opp": "gary-anderson",
-              "score": [
-                71,
-                3
-              ],
-              "won": true,
-              "avg": 100.08
-            },
-            {
-              "round": "F",
-              "opp": "daryl-gurney",
-              "score": [
-                5,
-                480152020100140180
-              ],
-              "won": false,
-              "avg": 96.36
             }
           ]
         },
         {
           "year": 2020,
-          "reached": "Campeón",
+          "reached": "SF",
           "matches": [
             {
               "round": "R1",
@@ -1132,16 +1003,6 @@
               ],
               "won": false,
               "avg": 89.94
-            },
-            {
-              "round": "F",
-              "opp": "glen-durrant",
-              "score": [
-                59011,
-                1
-              ],
-              "won": true,
-              "avg": 99.69
             }
           ]
         },
@@ -1227,27 +1088,27 @@
         }
       ],
       "pressure": {
-        "index": 0.0251,
-        "raw": 0.0521,
-        "shrink": 0.481,
-        "n_high": 37,
+        "index": 0.0252,
+        "raw": 0.0576,
+        "shrink": 0.437,
+        "n_high": 31,
         "components": {
           "late_vs_early": {
-            "delta_rating": 2.35,
-            "value": 0.0529,
-            "n": 13,
+            "delta_rating": 2.56,
+            "value": 0.0575,
+            "n": 7,
             "n_ref": 13
           },
           "vs_top16": {
-            "delta_rating": -2.91,
-            "value": -0.0655,
-            "n": 6,
-            "n_ref": 31
+            "delta_rating": -2.44,
+            "value": -0.0549,
+            "n": 5,
+            "n_ref": 26
           },
           "deciders": {
             "win_pct": 75.0,
-            "expected_pct": 52.9,
-            "value": 0.1104,
+            "expected_pct": 52.2,
+            "value": 0.114,
             "n": 8
           }
         },
@@ -1265,49 +1126,50 @@
       "data_quality": "histórico",
       "stats": {
         "avg": {
-          "weighted": 98.12,
-          "all": 96.9,
-          "m3": 97.0,
-          "m6": 97.3,
-          "m12": 100.0,
-          "worlds": 96.9,
-          "sets": 96.9
+          "weighted": 97.68,
+          "recent_weight": 2.37,
+          "all": 96.3,
+          "m3": null,
+          "m6": null,
+          "m12": 99.3,
+          "worlds": 96.3,
+          "sets": 96.3
         },
-        "first9": 107.6,
-        "checkout_pct": 42.0,
-        "doubles_pct": 41.3,
+        "first9": null,
+        "checkout_pct": null,
+        "doubles_pct": null,
         "per_leg": {
-          "s180": 0.3,
-          "s140": 0.5,
-          "s100": 0.71
+          "s180": null,
+          "s140": null,
+          "s100": null
         },
-        "highest_co": 170,
-        "co_100plus": 420,
-        "co_170": 9,
-        "bull_finishes": 72,
-        "hold_pct": 68.0,
-        "break_pct": 37.5,
-        "legs_12_or_less": 1260,
-        "nine_darters": 4,
-        "legs_played": 9400,
-        "legs_won": 5600,
-        "matches": 35,
+        "highest_co": null,
+        "co_100plus": null,
+        "co_170": null,
+        "bull_finishes": null,
+        "hold_pct": null,
+        "break_pct": null,
+        "legs_12_or_less": null,
+        "nine_darters": null,
+        "legs_played": null,
+        "legs_won": null,
+        "matches": 30,
         "source": "histórico"
       },
       "form": {
         "last10": [
           "L",
-          "L",
           "W",
           "W",
           "W",
           "L",
+          "W",
           "W",
           "W",
           "W",
           "W"
         ],
-        "trend_avg_3m": -3.0
+        "trend_avg_3m": null
       },
       "series": [
         {
@@ -1320,7 +1182,7 @@
           "month": "2019-01",
           "avg": 94.2,
           "co_pct": null,
-          "n": 2
+          "n": 1
         },
         {
           "month": "2019-12",
@@ -1332,7 +1194,7 @@
           "month": "2020-01",
           "avg": 98.7,
           "co_pct": null,
-          "n": 2
+          "n": 1
         },
         {
           "month": "2020-12",
@@ -1366,9 +1228,9 @@
         },
         {
           "month": "2024-01",
-          "avg": 104.9,
+          "avg": 106.1,
           "co_pct": null,
-          "n": 4
+          "n": 2
         },
         {
           "month": "2024-12",
@@ -1384,15 +1246,15 @@
         },
         {
           "month": "2026-01",
-          "avg": 102.1,
+          "avg": 101.1,
           "co_pct": null,
-          "n": 2
+          "n": 1
         }
       ],
       "worlds_history": [
         {
           "year": 2026,
-          "reached": "F",
+          "reached": "QF",
           "matches": [
             {
               "round": "R1",
@@ -1433,16 +1295,6 @@
               ],
               "won": false,
               "avg": 101.12
-            },
-            {
-              "round": "F",
-              "opp": "kevin-doets",
-              "score": [
-                4,
-                16
-              ],
-              "won": false,
-              "avg": 103.07
             }
           ]
         },
@@ -1535,26 +1387,6 @@
               ],
               "won": true,
               "avg": 108.74
-            },
-            {
-              "round": "F",
-              "opp": "dave-chisnall",
-              "score": [
-                5,
-                19011
-              ],
-              "won": false,
-              "avg": 103.65
-            },
-            {
-              "round": "F",
-              "opp": "luke-littler",
-              "score": [
-                71,
-                4
-              ],
-              "won": true,
-              "avg": 103.67
             },
             {
               "round": "F",
@@ -1658,7 +1490,7 @@
         },
         {
           "year": 2020,
-          "reached": "F",
+          "reached": "QF",
           "matches": [
             {
               "round": "R1",
@@ -1709,22 +1541,12 @@
               ],
               "won": false,
               "avg": 98.65
-            },
-            {
-              "round": "F",
-              "opp": "peter-wright",
-              "score": [
-                3,
-                54
-              ],
-              "won": false,
-              "avg": 98.65
             }
           ]
         },
         {
           "year": 2019,
-          "reached": "F",
+          "reached": "QF",
           "matches": [
             {
               "round": "R1",
@@ -1775,42 +1597,32 @@
               ],
               "won": false,
               "avg": 94.18
-            },
-            {
-              "round": "F",
-              "opp": "michael-smith",
-              "score": [
-                1,
-                54
-              ],
-              "won": false,
-              "avg": 94.18
             }
           ]
         }
       ],
       "pressure": {
-        "index": 0.0486,
-        "raw": 0.1042,
-        "shrink": 0.467,
-        "n_high": 35,
+        "index": 0.0439,
+        "raw": 0.1024,
+        "shrink": 0.429,
+        "n_high": 30,
         "components": {
           "late_vs_early": {
-            "delta_rating": 6.1,
-            "value": 0.1373,
-            "n": 11,
+            "delta_rating": 5.93,
+            "value": 0.1334,
+            "n": 6,
             "n_ref": 13
           },
           "vs_top16": {
-            "delta_rating": 0.41,
-            "value": 0.0092,
-            "n": 5,
-            "n_ref": 29
+            "delta_rating": -0.31,
+            "value": -0.007,
+            "n": 4,
+            "n_ref": 25
           },
           "deciders": {
             "win_pct": 85.7,
-            "expected_pct": 60.4,
-            "value": 0.1268,
+            "expected_pct": 58.9,
+            "value": 0.1339,
             "n": 7
           }
         },
@@ -1828,39 +1640,39 @@
       "data_quality": "histórico",
       "stats": {
         "avg": {
-          "weighted": 93.87,
+          "weighted": 96.31,
+          "recent_weight": 1.86,
           "all": 93.6,
-          "m3": 95.2,
-          "m6": 95.4,
-          "m12": 94.4,
+          "m3": null,
+          "m6": null,
+          "m12": 94.9,
           "worlds": 93.6,
           "sets": 93.6
         },
-        "first9": 105.0,
-        "checkout_pct": 41.0,
-        "doubles_pct": 40.0,
+        "first9": null,
+        "checkout_pct": null,
+        "doubles_pct": null,
         "per_leg": {
-          "s180": 0.27,
-          "s140": 0.48,
-          "s100": 0.7
+          "s180": null,
+          "s140": null,
+          "s100": null
         },
-        "highest_co": 170,
-        "co_100plus": 380,
-        "co_170": 7,
-        "bull_finishes": 66,
-        "hold_pct": 66.0,
-        "break_pct": 34.0,
-        "legs_12_or_less": 980,
-        "nine_darters": 2,
-        "legs_played": 9100,
-        "legs_won": 5150,
-        "matches": 25,
+        "highest_co": null,
+        "co_100plus": null,
+        "co_170": null,
+        "bull_finishes": null,
+        "hold_pct": null,
+        "break_pct": null,
+        "legs_12_or_less": null,
+        "nine_darters": null,
+        "legs_played": null,
+        "legs_won": null,
+        "matches": 23,
         "source": "histórico"
       },
       "form": {
         "last10": [
           "L",
-          "L",
           "W",
           "W",
           "L",
@@ -1868,9 +1680,10 @@
           "W",
           "L",
           "W",
-          "W"
+          "W",
+          "L"
         ],
-        "trend_avg_3m": 0.8
+        "trend_avg_3m": null
       },
       "series": [
         {
@@ -1919,7 +1732,7 @@
           "month": "2023-01",
           "avg": 93.9,
           "co_pct": null,
-          "n": 2
+          "n": 1
         },
         {
           "month": "2023-12",
@@ -1941,15 +1754,15 @@
         },
         {
           "month": "2026-01",
-          "avg": 93.2,
+          "avg": 93.7,
           "co_pct": null,
-          "n": 2
+          "n": 1
         }
       ],
       "worlds_history": [
         {
           "year": 2026,
-          "reached": "F",
+          "reached": "QF",
           "matches": [
             {
               "round": "R1",
@@ -1980,16 +1793,6 @@
               ],
               "won": false,
               "avg": 93.67
-            },
-            {
-              "round": "F",
-              "opp": "andreas-harrysson",
-              "score": [
-                4,
-                25
-              ],
-              "won": false,
-              "avg": 92.79
             }
           ]
         },
@@ -2067,7 +1870,7 @@
         },
         {
           "year": 2023,
-          "reached": "Campeón",
+          "reached": "QF",
           "matches": [
             {
               "round": "R1",
@@ -2107,16 +1910,6 @@
                 5
               ],
               "won": false,
-              "avg": 93.92
-            },
-            {
-              "round": "F",
-              "opp": "dimitri-van-den-bergh",
-              "score": [
-                34,
-                5
-              ],
-              "won": true,
               "avg": 93.92
             }
           ]
@@ -2259,27 +2052,27 @@
         }
       ],
       "pressure": {
-        "index": 0.0174,
-        "raw": 0.0451,
-        "shrink": 0.385,
-        "n_high": 25,
+        "index": 0.016,
+        "raw": 0.0439,
+        "shrink": 0.365,
+        "n_high": 23,
         "components": {
           "late_vs_early": {
             "delta_rating": 1.11,
             "value": 0.0249,
-            "n": 4,
+            "n": 2,
             "n_ref": 10
           },
           "vs_top16": {
-            "delta_rating": -0.8,
-            "value": -0.0181,
+            "delta_rating": -0.97,
+            "value": -0.0218,
             "n": 5,
-            "n_ref": 20
+            "n_ref": 18
           },
           "deciders": {
             "win_pct": 71.4,
-            "expected_pct": 53.0,
-            "value": 0.092,
+            "expected_pct": 53.3,
+            "value": 0.0909,
             "n": 7
           }
         },
@@ -2297,49 +2090,50 @@
       "data_quality": "histórico",
       "stats": {
         "avg": {
-          "weighted": 99.37,
-          "all": 99.8,
-          "m3": 94.8,
-          "m6": 95.3,
-          "m12": 97.6,
-          "worlds": 99.8,
-          "sets": 99.8
+          "weighted": 98.32,
+          "recent_weight": 3.37,
+          "all": 99.5,
+          "m3": null,
+          "m6": null,
+          "m12": 96.9,
+          "worlds": 99.5,
+          "sets": 99.5
         },
-        "first9": 106.4,
-        "checkout_pct": 39.8,
-        "doubles_pct": 38.9,
+        "first9": null,
+        "checkout_pct": null,
+        "doubles_pct": null,
         "per_leg": {
-          "s180": 0.31,
-          "s140": 0.49,
-          "s100": 0.7
+          "s180": null,
+          "s140": null,
+          "s100": null
         },
-        "highest_co": 170,
-        "co_100plus": 520,
-        "co_170": 16,
-        "bull_finishes": 80,
-        "hold_pct": 66.5,
-        "break_pct": 35.0,
-        "legs_12_or_less": 1400,
-        "nine_darters": 8,
-        "legs_played": 12000,
-        "legs_won": 7000,
-        "matches": 68,
+        "highest_co": null,
+        "co_100plus": null,
+        "co_170": null,
+        "bull_finishes": null,
+        "hold_pct": null,
+        "break_pct": null,
+        "legs_12_or_less": null,
+        "nine_darters": null,
+        "legs_played": null,
+        "legs_won": null,
+        "matches": 54,
         "source": "histórico"
       },
       "form": {
         "last10": [
-          "L",
           "W",
           "W",
           "W",
           "L",
-          "L",
           "W",
           "W",
           "W",
-          "W"
+          "W",
+          "W",
+          "L"
         ],
-        "trend_avg_3m": -2.8
+        "trend_avg_3m": null
       },
       "series": [
         {
@@ -2380,9 +2174,9 @@
         },
         {
           "month": "2013-01",
-          "avg": 100.4,
+          "avg": 100.3,
           "co_pct": null,
-          "n": 3
+          "n": 2
         },
         {
           "month": "2013-12",
@@ -2392,9 +2186,9 @@
         },
         {
           "month": "2014-01",
-          "avg": 100.7,
+          "avg": 100.9,
           "co_pct": null,
-          "n": 3
+          "n": 2
         },
         {
           "month": "2014-12",
@@ -2422,9 +2216,9 @@
         },
         {
           "month": "2017-01",
-          "avg": 108.4,
+          "avg": 108.6,
           "co_pct": null,
-          "n": 3
+          "n": 2
         },
         {
           "month": "2017-12",
@@ -2446,9 +2240,9 @@
         },
         {
           "month": "2019-01",
-          "avg": 102.3,
+          "avg": 102.9,
           "co_pct": null,
-          "n": 4
+          "n": 2
         },
         {
           "month": "2019-12",
@@ -2458,9 +2252,9 @@
         },
         {
           "month": "2020-01",
-          "avg": 99.6,
+          "avg": 97.9,
           "co_pct": null,
-          "n": 4
+          "n": 2
         },
         {
           "month": "2020-12",
@@ -2472,7 +2266,7 @@
           "month": "2021-01",
           "avg": 98.3,
           "co_pct": null,
-          "n": 2
+          "n": 1
         },
         {
           "month": "2021-12",
@@ -2488,9 +2282,9 @@
         },
         {
           "month": "2023-01",
-          "avg": 103.2,
+          "avg": 105.3,
           "co_pct": null,
-          "n": 4
+          "n": 2
         },
         {
           "month": "2023-12",
@@ -2502,7 +2296,7 @@
           "month": "2024-01",
           "avg": 93.4,
           "co_pct": null,
-          "n": 2
+          "n": 1
         },
         {
           "month": "2024-12",
@@ -2512,27 +2306,21 @@
         },
         {
           "month": "2025-01",
-          "avg": 101.4,
+          "avg": 101.0,
           "co_pct": null,
-          "n": 4
+          "n": 2
         },
         {
           "month": "2025-12",
           "avg": 96.9,
           "co_pct": null,
           "n": 3
-        },
-        {
-          "month": "2026-01",
-          "avg": 99.8,
-          "co_pct": null,
-          "n": 1
         }
       ],
       "worlds_history": [
         {
           "year": 2026,
-          "reached": "F",
+          "reached": "R3",
           "matches": [
             {
               "round": "R1",
@@ -2563,16 +2351,6 @@
               ],
               "won": true,
               "avg": 99.7
-            },
-            {
-              "round": "F",
-              "opp": "gary-anderson",
-              "score": [
-                1,
-                48
-              ],
-              "won": false,
-              "avg": 99.81
             }
           ]
         },
@@ -2634,26 +2412,6 @@
               "round": "F",
               "opp": "luke-littler",
               "score": [
-                31,
-                7
-              ],
-              "won": true,
-              "avg": 100.69
-            },
-            {
-              "round": "F",
-              "opp": "callan-rydz",
-              "score": [
-                5,
-                39011
-              ],
-              "won": false,
-              "avg": 103.1
-            },
-            {
-              "round": "F",
-              "opp": "luke-littler",
-              "score": [
                 3,
                 7
               ],
@@ -2664,7 +2422,7 @@
         },
         {
           "year": 2024,
-          "reached": "F",
+          "reached": "QF",
           "matches": [
             {
               "round": "R1",
@@ -2705,22 +2463,12 @@
               ],
               "won": false,
               "avg": 93.41
-            },
-            {
-              "round": "F",
-              "opp": "scott-williams",
-              "score": [
-                3,
-                54
-              ],
-              "won": false,
-              "avg": 93.41
             }
           ]
         },
         {
           "year": 2023,
-          "reached": "F",
+          "reached": "SF",
           "matches": [
             {
               "round": "R1",
@@ -2771,26 +2519,6 @@
               ],
               "won": true,
               "avg": 108.28
-            },
-            {
-              "round": "F",
-              "opp": "michael-smith",
-              "score": [
-                41,
-                7
-              ],
-              "won": true,
-              "avg": 99.58
-            },
-            {
-              "round": "F",
-              "opp": "chris-dobey",
-              "score": [
-                5,
-                1002023205511202315202219202025202220221125161349202320551110202219202217202320230117000407100198610320232120223202320230103200634198610
-              ],
-              "won": false,
-              "avg": 102.39
             }
           ]
         },
@@ -2812,7 +2540,7 @@
         },
         {
           "year": 2021,
-          "reached": "F",
+          "reached": "QF",
           "matches": [
             {
               "round": "R1",
@@ -2853,22 +2581,12 @@
               ],
               "won": false,
               "avg": 98.29
-            },
-            {
-              "round": "F",
-              "opp": "dave-chisnall",
-              "score": [
-                0,
-                52
-              ],
-              "won": false,
-              "avg": 98.29
             }
           ]
         },
         {
           "year": 2020,
-          "reached": "F",
+          "reached": "SF",
           "matches": [
             {
               "round": "R1",
@@ -2919,32 +2637,12 @@
               ],
               "won": true,
               "avg": 96.34
-            },
-            {
-              "round": "F",
-              "opp": "darius-labanauskas",
-              "score": [
-                5,
-                22
-              ],
-              "won": false,
-              "avg": 99.5
-            },
-            {
-              "round": "F",
-              "opp": "peter-wright",
-              "score": [
-                3,
-                71
-              ],
-              "won": false,
-              "avg": 102.88
             }
           ]
         },
         {
           "year": 2019,
-          "reached": "F",
+          "reached": "SF",
           "matches": [
             {
               "round": "R1",
@@ -2995,26 +2693,6 @@
               ],
               "won": true,
               "avg": 104.76
-            },
-            {
-              "round": "F",
-              "opp": "michael-smith",
-              "score": [
-                7,
-                31
-              ],
-              "won": false,
-              "avg": 102.21
-            },
-            {
-              "round": "F",
-              "opp": "ryan-joyce",
-              "score": [
-                5,
-                12
-              ],
-              "won": false,
-              "avg": 101.12
             }
           ]
         },
@@ -3056,7 +2734,7 @@
         },
         {
           "year": 2017,
-          "reached": "F",
+          "reached": "SF",
           "matches": [
             {
               "round": "R1",
@@ -3087,16 +2765,6 @@
               ],
               "won": true,
               "avg": 114.05
-            },
-            {
-              "round": "F",
-              "opp": "gary-anderson",
-              "score": [
-                7,
-                314
-              ],
-              "won": false,
-              "avg": 108.06
             }
           ]
         },
@@ -3154,7 +2822,7 @@
         },
         {
           "year": 2014,
-          "reached": "Campeón",
+          "reached": "SF",
           "matches": [
             {
               "round": "R1",
@@ -3185,22 +2853,12 @@
               ],
               "won": true,
               "avg": 103.02
-            },
-            {
-              "round": "F",
-              "opp": "peter-wright",
-              "score": [
-                714,
-                4
-              ],
-              "won": true,
-              "avg": 100.1
             }
           ]
         },
         {
           "year": 2013,
-          "reached": "Campeón",
+          "reached": "SF",
           "matches": [
             {
               "round": "R1",
@@ -3231,16 +2889,6 @@
               ],
               "won": true,
               "avg": 97.87
-            },
-            {
-              "round": "F",
-              "opp": "phil-taylor",
-              "score": [
-                414,
-                7
-              ],
-              "won": true,
-              "avg": 100.66
             }
           ]
         },
@@ -3326,27 +2974,27 @@
         }
       ],
       "pressure": {
-        "index": 0.0342,
-        "raw": 0.0542,
-        "shrink": 0.63,
-        "n_high": 68,
+        "index": 0.0328,
+        "raw": 0.0571,
+        "shrink": 0.574,
+        "n_high": 54,
         "components": {
           "late_vs_early": {
-            "delta_rating": 5.04,
-            "value": 0.1134,
-            "n": 34,
+            "delta_rating": 5.23,
+            "value": 0.1176,
+            "n": 20,
             "n_ref": 22
           },
           "vs_top16": {
-            "delta_rating": 0.94,
-            "value": 0.0212,
-            "n": 8,
-            "n_ref": 59
+            "delta_rating": 0.16,
+            "value": 0.0037,
+            "n": 6,
+            "n_ref": 47
           },
           "deciders": {
             "win_pct": 66.7,
-            "expected_pct": 61.4,
-            "value": 0.0264,
+            "expected_pct": 59.0,
+            "value": 0.0385,
             "n": 6
           }
         },
@@ -3364,7 +3012,8 @@
       "data_quality": "histórico",
       "stats": {
         "avg": {
-          "weighted": 93.51,
+          "weighted": 96.4,
+          "recent_weight": 0.97,
           "all": 92.6,
           "m3": null,
           "m6": null,
@@ -3671,8 +3320,8 @@
         }
       ],
       "pressure": {
-        "index": -0.0068,
-        "raw": -0.0251,
+        "index": -0.0069,
+        "raw": -0.0254,
         "shrink": 0.273,
         "n_high": 15,
         "components": {
@@ -3684,8 +3333,8 @@
           },
           "deciders": {
             "win_pct": 25.0,
-            "expected_pct": 48.6,
-            "value": -0.1181,
+            "expected_pct": 48.7,
+            "value": -0.1186,
             "n": 4
           }
         },
@@ -3703,32 +3352,33 @@
       "data_quality": "histórico",
       "stats": {
         "avg": {
-          "weighted": 92.36,
+          "weighted": 95.03,
+          "recent_weight": 2.38,
           "all": 92.1,
-          "m3": 92.5,
-          "m6": 92.7,
+          "m3": null,
+          "m6": null,
           "m12": 93.6,
           "worlds": 92.1,
           "sets": 92.1
         },
-        "first9": 101.2,
-        "checkout_pct": 42.3,
-        "doubles_pct": 41.8,
+        "first9": null,
+        "checkout_pct": null,
+        "doubles_pct": null,
         "per_leg": {
-          "s180": 0.18,
-          "s140": 0.44,
-          "s100": 0.7
+          "s180": null,
+          "s140": null,
+          "s100": null
         },
-        "highest_co": 170,
-        "co_100plus": 360,
-        "co_170": 6,
-        "bull_finishes": 58,
-        "hold_pct": 63.0,
-        "break_pct": 31.0,
-        "legs_12_or_less": 700,
-        "nine_darters": 1,
-        "legs_played": 12500,
-        "legs_won": 6700,
+        "highest_co": null,
+        "co_100plus": null,
+        "co_170": null,
+        "bull_finishes": null,
+        "hold_pct": null,
+        "break_pct": null,
+        "legs_12_or_less": null,
+        "nine_darters": null,
+        "legs_played": null,
+        "legs_won": null,
         "matches": 39,
         "source": "histórico"
       },
@@ -3745,7 +3395,7 @@
           "W",
           "W"
         ],
-        "trend_avg_3m": -1.1
+        "trend_avg_3m": null
       },
       "series": [
         {
@@ -4424,8 +4074,8 @@
         }
       ],
       "pressure": {
-        "index": -0.0275,
-        "raw": -0.0565,
+        "index": -0.0276,
+        "raw": -0.0566,
         "shrink": 0.487,
         "n_high": 38,
         "components": {
@@ -4444,7 +4094,7 @@
           "deciders": {
             "win_pct": 41.7,
             "expected_pct": 51.5,
-            "value": -0.049,
+            "value": -0.0494,
             "n": 12
           }
         },
@@ -4462,13 +4112,14 @@
       "data_quality": "histórico",
       "stats": {
         "avg": {
-          "weighted": 94.38,
-          "all": 94.8,
+          "weighted": 95.85,
+          "recent_weight": 1.96,
+          "all": 94.5,
           "m3": null,
           "m6": null,
           "m12": 93.6,
-          "worlds": 94.8,
-          "sets": 94.8
+          "worlds": 94.5,
+          "sets": 94.5
         },
         "first9": null,
         "checkout_pct": null,
@@ -4488,7 +4139,7 @@
         "nine_darters": null,
         "legs_played": null,
         "legs_won": null,
-        "matches": 28,
+        "matches": 25,
         "source": "histórico"
       },
       "form": {
@@ -4496,13 +4147,13 @@
           "L",
           "W",
           "W",
-          "W",
           "L",
           "W",
           "W",
           "W",
           "L",
-          "L"
+          "L",
+          "W"
         ],
         "trend_avg_3m": null
       },
@@ -4515,9 +4166,9 @@
         },
         {
           "month": "2019-01",
-          "avg": 100.0,
+          "avg": 100.1,
           "co_pct": null,
-          "n": 3
+          "n": 2
         },
         {
           "month": "2019-12",
@@ -4527,9 +4178,9 @@
         },
         {
           "month": "2020-01",
-          "avg": 94.2,
+          "avg": 93.7,
           "co_pct": null,
-          "n": 3
+          "n": 2
         },
         {
           "month": "2020-12",
@@ -4565,7 +4216,7 @@
           "month": "2025-01",
           "avg": 96.3,
           "co_pct": null,
-          "n": 2
+          "n": 1
         },
         {
           "month": "2025-12",
@@ -4613,7 +4264,7 @@
         },
         {
           "year": 2025,
-          "reached": "Campeón",
+          "reached": "QF",
           "matches": [
             {
               "round": "R1",
@@ -4653,16 +4304,6 @@
                 5
               ],
               "won": false,
-              "avg": 96.31
-            },
-            {
-              "round": "F",
-              "opp": "luke-littler",
-              "score": [
-                23,
-                5
-              ],
-              "won": true,
               "avg": 96.31
             }
           ]
@@ -4763,7 +4404,7 @@
         },
         {
           "year": 2020,
-          "reached": "F",
+          "reached": "SF",
           "matches": [
             {
               "round": "R1",
@@ -4814,22 +4455,12 @@
               ],
               "won": false,
               "avg": 92.04
-            },
-            {
-              "round": "F",
-              "opp": "dimitri-van-den-bergh",
-              "score": [
-                5,
-                33
-              ],
-              "won": false,
-              "avg": 95.31
             }
           ]
         },
         {
           "year": 2019,
-          "reached": "F",
+          "reached": "SF",
           "matches": [
             {
               "round": "R1",
@@ -4890,42 +4521,32 @@
               ],
               "won": false,
               "avg": 100.53
-            },
-            {
-              "round": "F",
-              "opp": "brendan-dolan",
-              "score": [
-                5,
-                19011
-              ],
-              "won": false,
-              "avg": 99.72
             }
           ]
         }
       ],
       "pressure": {
-        "index": 0.0235,
-        "raw": 0.0571,
-        "shrink": 0.412,
-        "n_high": 28,
+        "index": 0.0202,
+        "raw": 0.0526,
+        "shrink": 0.385,
+        "n_high": 25,
         "components": {
           "late_vs_early": {
-            "delta_rating": 2.72,
-            "value": 0.0612,
-            "n": 8,
+            "delta_rating": 2.32,
+            "value": 0.0521,
+            "n": 5,
             "n_ref": 12
           },
           "vs_top16": {
-            "delta_rating": 0.05,
-            "value": 0.001,
-            "n": 5,
-            "n_ref": 23
+            "delta_rating": -0.42,
+            "value": -0.0093,
+            "n": 4,
+            "n_ref": 21
           },
           "deciders": {
             "win_pct": 71.4,
-            "expected_pct": 55.0,
-            "value": 0.0822,
+            "expected_pct": 54.6,
+            "value": 0.0839,
             "n": 7
           }
         },
@@ -4943,33 +4564,34 @@
       "data_quality": "histórico",
       "stats": {
         "avg": {
-          "weighted": 95.11,
-          "all": 95.5,
-          "m3": 96.3,
-          "m6": 96.1,
+          "weighted": 95.97,
+          "recent_weight": 2.22,
+          "all": 95.2,
+          "m3": null,
+          "m6": null,
           "m12": 94.0,
-          "worlds": 95.5,
-          "sets": 95.5
+          "worlds": 95.2,
+          "sets": 95.2
         },
-        "first9": 105.6,
-        "checkout_pct": 40.6,
-        "doubles_pct": 39.9,
+        "first9": null,
+        "checkout_pct": null,
+        "doubles_pct": null,
         "per_leg": {
-          "s180": 0.26,
-          "s140": 0.48,
-          "s100": 0.71
+          "s180": null,
+          "s140": null,
+          "s100": null
         },
-        "highest_co": 170,
-        "co_100plus": 350,
-        "co_170": 8,
-        "bull_finishes": 60,
-        "hold_pct": 66.0,
-        "break_pct": 34.5,
-        "legs_12_or_less": 980,
-        "nine_darters": 2,
-        "legs_played": 9600,
-        "legs_won": 5400,
-        "matches": 33,
+        "highest_co": null,
+        "co_100plus": null,
+        "co_170": null,
+        "bull_finishes": null,
+        "hold_pct": null,
+        "break_pct": null,
+        "legs_12_or_less": null,
+        "nine_darters": null,
+        "legs_played": null,
+        "legs_won": null,
+        "matches": 30,
         "source": "histórico"
       },
       "form": {
@@ -4977,15 +4599,15 @@
           "L",
           "W",
           "W",
-          "W",
           "L",
           "W",
           "W",
           "W",
           "W",
-          "L"
+          "L",
+          "W"
         ],
-        "trend_avg_3m": 2.3
+        "trend_avg_3m": null
       },
       "series": [
         {
@@ -5038,9 +4660,9 @@
         },
         {
           "month": "2021-01",
-          "avg": 99.5,
+          "avg": 98.7,
           "co_pct": null,
-          "n": 3
+          "n": 2
         },
         {
           "month": "2021-12",
@@ -5058,7 +4680,7 @@
           "month": "2023-01",
           "avg": 97.2,
           "co_pct": null,
-          "n": 2
+          "n": 1
         },
         {
           "month": "2023-12",
@@ -5074,9 +4696,9 @@
         },
         {
           "month": "2025-01",
-          "avg": 97.1,
+          "avg": 97.8,
           "co_pct": null,
-          "n": 3
+          "n": 2
         },
         {
           "month": "2025-12",
@@ -5124,7 +4746,7 @@
         },
         {
           "year": 2025,
-          "reached": "Campeón",
+          "reached": "SF",
           "matches": [
             {
               "round": "R1",
@@ -5175,16 +4797,6 @@
               ],
               "won": false,
               "avg": 100.1
-            },
-            {
-              "round": "F",
-              "opp": "peter-wright",
-              "score": [
-                52,
-                2
-              ],
-              "won": true,
-              "avg": 95.55
             }
           ]
         },
@@ -5226,7 +4838,7 @@
         },
         {
           "year": 2023,
-          "reached": "Campeón",
+          "reached": "QF",
           "matches": [
             {
               "round": "R1",
@@ -5267,16 +4879,6 @@
               ],
               "won": false,
               "avg": 97.16
-            },
-            {
-              "round": "F",
-              "opp": "michael-smith",
-              "score": [
-                33,
-                5
-              ],
-              "won": true,
-              "avg": 97.16
             }
           ]
         },
@@ -5298,7 +4900,7 @@
         },
         {
           "year": 2021,
-          "reached": "Campeón",
+          "reached": "SF",
           "matches": [
             {
               "round": "R1",
@@ -5349,16 +4951,6 @@
               ],
               "won": false,
               "avg": 96.38
-            },
-            {
-              "round": "F",
-              "opp": "krzysztof-ratajski",
-              "score": [
-                54,
-                3
-              ],
-              "won": true,
-              "avg": 101.01
             }
           ]
         },
@@ -5490,27 +5082,27 @@
         }
       ],
       "pressure": {
-        "index": 0.0028,
-        "raw": 0.0062,
-        "shrink": 0.452,
-        "n_high": 33,
+        "index": 0.0035,
+        "raw": 0.0083,
+        "shrink": 0.429,
+        "n_high": 30,
         "components": {
           "late_vs_early": {
-            "delta_rating": 5.09,
-            "value": 0.1146,
-            "n": 9,
+            "delta_rating": 5.28,
+            "value": 0.1188,
+            "n": 6,
             "n_ref": 13
           },
           "vs_top16": {
-            "delta_rating": -2.4,
-            "value": -0.0539,
+            "delta_rating": -2.5,
+            "value": -0.0563,
             "n": 10,
-            "n_ref": 23
+            "n_ref": 20
           },
           "deciders": {
             "win_pct": 50.0,
-            "expected_pct": 59.0,
-            "value": -0.045,
+            "expected_pct": 58.5,
+            "value": -0.0424,
             "n": 8
           }
         },
@@ -5528,7 +5120,8 @@
       "data_quality": "histórico",
       "stats": {
         "avg": {
-          "weighted": 96.17,
+          "weighted": 96.49,
+          "recent_weight": 0.7,
           "all": 95.7,
           "m3": null,
           "m6": null,
@@ -5684,7 +5277,8 @@
       "data_quality": "histórico",
       "stats": {
         "avg": {
-          "weighted": 93.56,
+          "weighted": 95.57,
+          "recent_weight": 1.21,
           "all": 92.0,
           "m3": null,
           "m6": null,
@@ -5927,8 +5521,8 @@
         }
       ],
       "pressure": {
-        "index": -0.0373,
-        "raw": -0.1728,
+        "index": -0.0375,
+        "raw": -0.1738,
         "shrink": 0.216,
         "n_high": 11,
         "components": {
@@ -5940,8 +5534,8 @@
           },
           "deciders": {
             "win_pct": 0.0,
-            "expected_pct": 46.5,
-            "value": -0.2327,
+            "expected_pct": 46.8,
+            "value": -0.2342,
             "n": 3
           }
         },
@@ -5959,13 +5553,14 @@
       "data_quality": "histórico",
       "stats": {
         "avg": {
-          "weighted": 95.81,
-          "all": 94.6,
+          "weighted": 96.04,
+          "recent_weight": 1.17,
+          "all": 94.4,
           "m3": null,
           "m6": null,
-          "m12": 96.7,
-          "worlds": 94.6,
-          "sets": 94.6
+          "m12": 96.8,
+          "worlds": 94.4,
+          "sets": 94.4
         },
         "first9": null,
         "checkout_pct": null,
@@ -5985,7 +5580,7 @@
         "nine_darters": null,
         "legs_played": null,
         "legs_won": null,
-        "matches": 11,
+        "matches": 10,
         "source": "histórico"
       },
       "form": {
@@ -5993,12 +5588,12 @@
           "W",
           "W",
           "W",
-          "W",
           "L",
           "W",
           "L",
           "W",
           "L",
+          "W",
           "W"
         ],
         "trend_avg_3m": null
@@ -6027,18 +5622,12 @@
           "avg": 96.8,
           "co_pct": null,
           "n": 3
-        },
-        {
-          "month": "2026-01",
-          "avg": 96.3,
-          "co_pct": null,
-          "n": 1
         }
       ],
       "worlds_history": [
         {
           "year": 2026,
-          "reached": "Campeón",
+          "reached": "R3",
           "matches": [
             {
               "round": "R1",
@@ -6069,16 +5658,6 @@
               ],
               "won": true,
               "avg": 98.98
-            },
-            {
-              "round": "F",
-              "opp": "justin-hood",
-              "score": [
-                9011,
-                4
-              ],
-              "won": true,
-              "avg": 96.31
             }
           ]
         },
@@ -6172,27 +5751,21 @@
         }
       ],
       "pressure": {
-        "index": 0.008,
-        "raw": 0.0371,
-        "shrink": 0.216,
-        "n_high": 11,
+        "index": 0.0036,
+        "raw": 0.0178,
+        "shrink": 0.2,
+        "n_high": 10,
         "components": {
-          "late_vs_early": {
-            "delta_rating": 3.62,
-            "value": 0.0815,
-            "n": 1,
-            "n_ref": 6
-          },
           "vs_top16": {
-            "delta_rating": 2.37,
-            "value": 0.0532,
+            "delta_rating": 2.71,
+            "value": 0.0609,
             "n": 3,
-            "n_ref": 8
+            "n_ref": 7
           },
           "deciders": {
             "win_pct": 50.0,
-            "expected_pct": 50.8,
-            "value": -0.0042,
+            "expected_pct": 50.7,
+            "value": -0.0037,
             "n": 2
           }
         },
@@ -6210,13 +5783,14 @@
       "data_quality": "histórico",
       "stats": {
         "avg": {
-          "weighted": 95.33,
-          "all": 93.9,
+          "weighted": 95.42,
+          "recent_weight": 2.38,
+          "all": 93.7,
           "m3": null,
           "m6": null,
-          "m12": 96.6,
-          "worlds": 93.9,
-          "sets": 93.9
+          "m12": 95.8,
+          "worlds": 93.7,
+          "sets": 93.7
         },
         "first9": null,
         "checkout_pct": null,
@@ -6236,12 +5810,11 @@
         "nine_darters": null,
         "legs_played": null,
         "legs_won": null,
-        "matches": 26,
+        "matches": 25,
         "source": "histórico"
       },
       "form": {
         "last10": [
-          "W",
           "L",
           "W",
           "W",
@@ -6250,7 +5823,8 @@
           "L",
           "W",
           "L",
-          "W"
+          "W",
+          "L"
         ],
         "trend_avg_3m": null
       },
@@ -6305,15 +5879,15 @@
         },
         {
           "month": "2026-01",
-          "avg": 95.1,
+          "avg": 92.3,
           "co_pct": null,
-          "n": 3
+          "n": 2
         }
       ],
       "worlds_history": [
         {
           "year": 2026,
-          "reached": "Campeón",
+          "reached": "SF",
           "matches": [
             {
               "round": "R1",
@@ -6364,16 +5938,6 @@
               ],
               "won": false,
               "avg": 93.31
-            },
-            {
-              "round": "F",
-              "opp": "james-hurrell",
-              "score": [
-                44,
-                0
-              ],
-              "won": true,
-              "avg": 100.57
             }
           ]
         },
@@ -6621,27 +6185,27 @@
         }
       ],
       "pressure": {
-        "index": -0.0127,
-        "raw": -0.0321,
-        "shrink": 0.394,
-        "n_high": 26,
+        "index": -0.0176,
+        "raw": -0.0457,
+        "shrink": 0.385,
+        "n_high": 25,
         "components": {
           "late_vs_early": {
-            "delta_rating": 0.82,
-            "value": 0.0185,
-            "n": 3,
+            "delta_rating": -1.3,
+            "value": -0.0293,
+            "n": 2,
             "n_ref": 14
           },
           "vs_top16": {
-            "delta_rating": 1.79,
-            "value": 0.0403,
+            "delta_rating": 2.06,
+            "value": 0.0463,
             "n": 5,
-            "n_ref": 21
+            "n_ref": 20
           },
           "deciders": {
             "win_pct": 33.3,
-            "expected_pct": 54.6,
-            "value": -0.1063,
+            "expected_pct": 54.1,
+            "value": -0.1039,
             "n": 6
           }
         },
@@ -6659,7 +6223,8 @@
       "data_quality": "histórico",
       "stats": {
         "avg": {
-          "weighted": 95.24,
+          "weighted": 95.64,
+          "recent_weight": 1.13,
           "all": 92.7,
           "m3": null,
           "m6": null,
@@ -6944,8 +6509,8 @@
         }
       ],
       "pressure": {
-        "index": 0.0031,
-        "raw": 0.012,
+        "index": 0.0019,
+        "raw": 0.0075,
         "shrink": 0.259,
         "n_high": 14,
         "components": {
@@ -6957,8 +6522,8 @@
           },
           "deciders": {
             "win_pct": 50.0,
-            "expected_pct": 40.8,
-            "value": 0.046,
+            "expected_pct": 42.2,
+            "value": 0.0391,
             "n": 2
           }
         },
@@ -6976,13 +6541,14 @@
       "data_quality": "histórico",
       "stats": {
         "avg": {
-          "weighted": 95.52,
-          "all": 96.0,
+          "weighted": 95.57,
+          "recent_weight": 1.9,
+          "all": 96.1,
           "m3": null,
           "m6": null,
           "m12": 93.9,
-          "worlds": 96.0,
-          "sets": 96.0
+          "worlds": 96.1,
+          "sets": 96.1
         },
         "first9": null,
         "checkout_pct": null,
@@ -7002,7 +6568,7 @@
         "nine_darters": null,
         "legs_played": null,
         "legs_won": null,
-        "matches": 31,
+        "matches": 28,
         "source": "histórico"
       },
       "form": {
@@ -7010,13 +6576,13 @@
           "W",
           "L",
           "L",
-          "L",
           "W",
           "W",
           "W",
           "W",
           "L",
-          "L"
+          "W",
+          "W"
         ],
         "trend_avg_3m": null
       },
@@ -7067,7 +6633,7 @@
           "month": "2023-01",
           "avg": 90.8,
           "co_pct": null,
-          "n": 2
+          "n": 1
         },
         {
           "month": "2023-12",
@@ -7079,7 +6645,7 @@
           "month": "2024-01",
           "avg": 99.8,
           "co_pct": null,
-          "n": 2
+          "n": 1
         },
         {
           "month": "2024-12",
@@ -7089,9 +6655,9 @@
         },
         {
           "month": "2025-01",
-          "avg": 95.2,
+          "avg": 95.1,
           "co_pct": null,
-          "n": 3
+          "n": 2
         },
         {
           "month": "2025-12",
@@ -7129,7 +6695,7 @@
         },
         {
           "year": 2025,
-          "reached": "F",
+          "reached": "SF",
           "matches": [
             {
               "round": "R1",
@@ -7180,22 +6746,12 @@
               ],
               "won": false,
               "avg": 94.77
-            },
-            {
-              "round": "F",
-              "opp": "gerwyn-price",
-              "score": [
-                5,
-                34
-              ],
-              "won": false,
-              "avg": 95.38
             }
           ]
         },
         {
           "year": 2024,
-          "reached": "F",
+          "reached": "QF",
           "matches": [
             {
               "round": "R1",
@@ -7236,22 +6792,12 @@
               ],
               "won": false,
               "avg": 99.84
-            },
-            {
-              "round": "F",
-              "opp": "rob-cross",
-              "score": [
-                4,
-                52
-              ],
-              "won": false,
-              "avg": 99.84
             }
           ]
         },
         {
           "year": 2023,
-          "reached": "Campeón",
+          "reached": "QF",
           "matches": [
             {
               "round": "R1",
@@ -7291,16 +6837,6 @@
                 5
               ],
               "won": false,
-              "avg": 90.81
-            },
-            {
-              "round": "F",
-              "opp": "michael-van-gerwen",
-              "score": [
-                1002023205511202315202219202025202220221125161349202320551110202219202217202320230117000407100198610320232120223202320230103200634198610,
-                5
-              ],
-              "won": true,
               "avg": 90.81
             }
           ]
@@ -7473,27 +7009,27 @@
         }
       ],
       "pressure": {
-        "index": 0.0003,
-        "raw": 0.0008,
-        "shrink": 0.437,
-        "n_high": 31,
+        "index": 0.003,
+        "raw": 0.0074,
+        "shrink": 0.412,
+        "n_high": 28,
         "components": {
           "late_vs_early": {
-            "delta_rating": -0.44,
-            "value": -0.0099,
-            "n": 7,
+            "delta_rating": 0.31,
+            "value": 0.0071,
+            "n": 4,
             "n_ref": 14
           },
           "vs_top16": {
-            "delta_rating": -0.57,
-            "value": -0.0128,
-            "n": 8,
-            "n_ref": 23
+            "delta_rating": -0.14,
+            "value": -0.0031,
+            "n": 6,
+            "n_ref": 22
           },
           "deciders": {
             "win_pct": 60.0,
-            "expected_pct": 56.9,
-            "value": 0.0156,
+            "expected_pct": 57.4,
+            "value": 0.0129,
             "n": 10
           }
         },
@@ -7511,11 +7047,12 @@
       "data_quality": "histórico",
       "stats": {
         "avg": {
-          "weighted": 92.8,
+          "weighted": 94.71,
+          "recent_weight": 1.15,
           "all": 92.6,
           "m3": null,
           "m6": null,
-          "m12": 93.0,
+          "m12": 93.2,
           "worlds": 92.6,
           "sets": 92.6
         },
@@ -7537,12 +7074,11 @@
         "nine_darters": null,
         "legs_played": null,
         "legs_won": null,
-        "matches": 10,
+        "matches": 9,
         "source": "histórico"
       },
       "form": {
         "last10": [
-          "W",
           "W",
           "W",
           "W",
@@ -7573,18 +7109,12 @@
           "avg": 93.2,
           "co_pct": null,
           "n": 3
-        },
-        {
-          "month": "2026-01",
-          "avg": 92.3,
-          "co_pct": null,
-          "n": 1
         }
       ],
       "worlds_history": [
         {
           "year": 2026,
-          "reached": "Campeón",
+          "reached": "R3",
           "matches": [
             {
               "round": "R1",
@@ -7615,16 +7145,6 @@
               ],
               "won": true,
               "avg": 97.48
-            },
-            {
-              "round": "F",
-              "opp": "luke-humphries",
-              "score": [
-                16,
-                4
-              ],
-              "won": true,
-              "avg": 92.33
             }
           ]
         },
@@ -7702,27 +7222,21 @@
         }
       ],
       "pressure": {
-        "index": 0.0059,
-        "raw": 0.0293,
-        "shrink": 0.2,
-        "n_high": 10,
+        "index": 0.0102,
+        "raw": 0.0556,
+        "shrink": 0.184,
+        "n_high": 9,
         "components": {
-          "late_vs_early": {
-            "delta_rating": -1.09,
-            "value": -0.0246,
-            "n": 1,
-            "n_ref": 6
-          },
           "vs_top16": {
-            "delta_rating": -0.23,
-            "value": -0.0051,
-            "n": 3,
+            "delta_rating": -0.06,
+            "value": -0.0015,
+            "n": 2,
             "n_ref": 7
           },
           "deciders": {
             "win_pct": 60.0,
-            "expected_pct": 42.6,
-            "value": 0.0869,
+            "expected_pct": 43.2,
+            "value": 0.0842,
             "n": 5
           }
         },
@@ -7740,13 +7254,14 @@
       "data_quality": "histórico",
       "stats": {
         "avg": {
-          "weighted": 99.25,
-          "all": 98.6,
+          "weighted": 97.36,
+          "recent_weight": 3.51,
+          "all": 98.4,
           "m3": null,
           "m6": null,
-          "m12": 100.7,
-          "worlds": 98.6,
-          "sets": 98.6
+          "m12": 101.0,
+          "worlds": 98.4,
+          "sets": 98.4
         },
         "first9": null,
         "checkout_pct": null,
@@ -7766,12 +7281,11 @@
         "nine_darters": null,
         "legs_played": null,
         "legs_won": null,
-        "matches": 56,
+        "matches": 48,
         "source": "histórico"
       },
       "form": {
         "last10": [
-          "W",
           "L",
           "W",
           "W",
@@ -7780,7 +7294,8 @@
           "L",
           "L",
           "W",
-          "W"
+          "W",
+          "L"
         ],
         "trend_avg_3m": null
       },
@@ -7799,9 +7314,9 @@
         },
         {
           "month": "2011-01",
-          "avg": 101.1,
+          "avg": 101.9,
           "co_pct": null,
-          "n": 3
+          "n": 2
         },
         {
           "month": "2011-12",
@@ -7835,9 +7350,9 @@
         },
         {
           "month": "2015-01",
-          "avg": 100.7,
+          "avg": 102.2,
           "co_pct": null,
-          "n": 3
+          "n": 2
         },
         {
           "month": "2015-12",
@@ -7847,9 +7362,9 @@
         },
         {
           "month": "2016-01",
-          "avg": 103.9,
+          "avg": 106.3,
           "co_pct": null,
-          "n": 3
+          "n": 2
         },
         {
           "month": "2016-12",
@@ -7859,9 +7374,9 @@
         },
         {
           "month": "2017-01",
-          "avg": 104.8,
+          "avg": 104.7,
           "co_pct": null,
-          "n": 3
+          "n": 2
         },
         {
           "month": "2017-12",
@@ -7883,9 +7398,9 @@
         },
         {
           "month": "2019-01",
-          "avg": 101.3,
+          "avg": 100.5,
           "co_pct": null,
-          "n": 3
+          "n": 2
         },
         {
           "month": "2019-12",
@@ -7901,9 +7416,9 @@
         },
         {
           "month": "2021-01",
-          "avg": 99.1,
+          "avg": 100.5,
           "co_pct": null,
-          "n": 4
+          "n": 2
         },
         {
           "month": "2021-12",
@@ -7943,15 +7458,15 @@
         },
         {
           "month": "2026-01",
-          "avg": 100.5,
+          "avg": 101.2,
           "co_pct": null,
-          "n": 3
+          "n": 2
         }
       ],
       "worlds_history": [
         {
           "year": 2026,
-          "reached": "Campeón",
+          "reached": "SF",
           "matches": [
             {
               "round": "R1",
@@ -8002,16 +7517,6 @@
               ],
               "won": false,
               "avg": 102.91
-            },
-            {
-              "round": "F",
-              "opp": "michael-van-gerwen",
-              "score": [
-                48,
-                1
-              ],
-              "won": true,
-              "avg": 99.1
             }
           ]
         },
@@ -8151,7 +7656,7 @@
         },
         {
           "year": 2021,
-          "reached": "F",
+          "reached": "SF",
           "matches": [
             {
               "round": "R1",
@@ -8202,26 +7707,6 @@
               ],
               "won": true,
               "avg": 100.03
-            },
-            {
-              "round": "F",
-              "opp": "dirk-van-duijvenbode",
-              "score": [
-                5,
-                13
-              ],
-              "won": false,
-              "avg": 101.07
-            },
-            {
-              "round": "F",
-              "opp": "gerwyn-price",
-              "score": [
-                3,
-                71
-              ],
-              "won": false,
-              "avg": 94.25
             }
           ]
         },
@@ -8263,7 +7748,7 @@
         },
         {
           "year": 2019,
-          "reached": "Campeón",
+          "reached": "SF",
           "matches": [
             {
               "round": "R1",
@@ -8314,16 +7799,6 @@
               ],
               "won": false,
               "avg": 97.98
-            },
-            {
-              "round": "F",
-              "opp": "dave-chisnall",
-              "score": [
-                53,
-                2
-              ],
-              "won": true,
-              "avg": 103.03
             }
           ]
         },
@@ -8355,7 +7830,7 @@
         },
         {
           "year": 2017,
-          "reached": "Campeón",
+          "reached": "SF",
           "matches": [
             {
               "round": "R1",
@@ -8386,22 +7861,12 @@
               ],
               "won": true,
               "avg": 103.45
-            },
-            {
-              "round": "F",
-              "opp": "michael-van-gerwen",
-              "score": [
-                314,
-                7
-              ],
-              "won": true,
-              "avg": 104.93
             }
           ]
         },
         {
           "year": 2016,
-          "reached": "Campeón",
+          "reached": "SF",
           "matches": [
             {
               "round": "R1",
@@ -8432,22 +7897,12 @@
               ],
               "won": true,
               "avg": 107.32
-            },
-            {
-              "round": "F",
-              "opp": "adrian-lewis",
-              "score": [
-                714,
-                5
-              ],
-              "won": true,
-              "avg": 99.26
             }
           ]
         },
         {
           "year": 2015,
-          "reached": "F",
+          "reached": "SF",
           "matches": [
             {
               "round": "R1",
@@ -8478,16 +7933,6 @@
               ],
               "won": true,
               "avg": 102.2
-            },
-            {
-              "round": "F",
-              "opp": "phil-taylor",
-              "score": [
-                7,
-                614
-              ],
-              "won": false,
-              "avg": 97.68
             }
           ]
         },
@@ -8551,7 +7996,7 @@
         },
         {
           "year": 2011,
-          "reached": "Campeón",
+          "reached": "SF",
           "matches": [
             {
               "round": "R1",
@@ -8582,16 +8027,6 @@
               ],
               "won": true,
               "avg": 101.11
-            },
-            {
-              "round": "F",
-              "opp": "adrian-lewis",
-              "score": [
-                514,
-                7
-              ],
-              "won": true,
-              "avg": 99.41
             }
           ]
         },
@@ -8614,26 +8049,26 @@
       ],
       "pressure": {
         "index": 0.05,
-        "raw": 0.0957,
-        "shrink": 0.583,
-        "n_high": 56,
+        "raw": 0.103,
+        "shrink": 0.545,
+        "n_high": 48,
         "components": {
           "late_vs_early": {
-            "delta_rating": 4.18,
-            "value": 0.0941,
-            "n": 26,
+            "delta_rating": 4.76,
+            "value": 0.1072,
+            "n": 18,
             "n_ref": 20
           },
           "vs_top16": {
-            "delta_rating": 0.91,
-            "value": 0.0205,
-            "n": 12,
-            "n_ref": 44
+            "delta_rating": 1.38,
+            "value": 0.031,
+            "n": 9,
+            "n_ref": 39
           },
           "deciders": {
             "win_pct": 90.9,
-            "expected_pct": 64.0,
-            "value": 0.1345,
+            "expected_pct": 63.7,
+            "value": 0.1359,
             "n": 11
           }
         },
@@ -8651,11 +8086,12 @@
       "data_quality": "histórico",
       "stats": {
         "avg": {
-          "weighted": 92.2,
+          "weighted": 94.13,
+          "recent_weight": 1.5,
           "all": 92.0,
           "m3": null,
           "m6": null,
-          "m12": 92.4,
+          "m12": 92.8,
           "worlds": 92.0,
           "sets": 92.0
         },
@@ -8677,12 +8113,11 @@
         "nine_darters": null,
         "legs_played": null,
         "legs_won": null,
-        "matches": 17,
+        "matches": 16,
         "source": "histórico"
       },
       "form": {
         "last10": [
-          "L",
           "W",
           "W",
           "W",
@@ -8691,7 +8126,8 @@
           "W",
           "W",
           "L",
-          "W"
+          "W",
+          "L"
         ],
         "trend_avg_3m": null
       },
@@ -8737,18 +8173,12 @@
           "avg": 92.8,
           "co_pct": null,
           "n": 3
-        },
-        {
-          "month": "2026-01",
-          "avg": 91.4,
-          "co_pct": null,
-          "n": 1
         }
       ],
       "worlds_history": [
         {
           "year": 2026,
-          "reached": "F",
+          "reached": "R3",
           "matches": [
             {
               "round": "R1",
@@ -8779,16 +8209,6 @@
               ],
               "won": true,
               "avg": 95.66
-            },
-            {
-              "round": "F",
-              "opp": "krzysztof-ratajski",
-              "score": [
-                2,
-                43
-              ],
-              "won": false,
-              "avg": 91.4
             }
           ]
         },
@@ -8960,27 +8380,21 @@
         }
       ],
       "pressure": {
-        "index": -0.0155,
-        "raw": -0.0518,
-        "shrink": 0.298,
-        "n_high": 17,
+        "index": -0.0205,
+        "raw": -0.0717,
+        "shrink": 0.286,
+        "n_high": 16,
         "components": {
-          "late_vs_early": {
-            "delta_rating": -0.61,
-            "value": -0.0137,
-            "n": 1,
-            "n_ref": 12
-          },
           "vs_top16": {
-            "delta_rating": -2.49,
-            "value": -0.0561,
+            "delta_rating": -2.56,
+            "value": -0.0577,
             "n": 2,
-            "n_ref": 15
+            "n_ref": 14
           },
           "deciders": {
             "win_pct": 33.3,
-            "expected_pct": 49.0,
-            "value": -0.0782,
+            "expected_pct": 49.1,
+            "value": -0.0786,
             "n": 3
           }
         },
@@ -8998,7 +8412,8 @@
       "data_quality": "histórico",
       "stats": {
         "avg": {
-          "weighted": 92.92,
+          "weighted": 94.16,
+          "recent_weight": 1.59,
           "all": 92.7,
           "m3": null,
           "m6": null,
@@ -9359,8 +8774,8 @@
         }
       ],
       "pressure": {
-        "index": -0.0015,
-        "raw": -0.0049,
+        "index": -0.0019,
+        "raw": -0.0061,
         "shrink": 0.31,
         "n_high": 18,
         "components": {
@@ -9372,8 +8787,8 @@
           },
           "deciders": {
             "win_pct": 42.9,
-            "expected_pct": 49.8,
-            "value": -0.0345,
+            "expected_pct": 50.1,
+            "value": -0.0363,
             "n": 7
           }
         },
@@ -9391,13 +8806,14 @@
       "data_quality": "histórico",
       "stats": {
         "avg": {
-          "weighted": 95.68,
-          "all": 94.6,
+          "weighted": 94.95,
+          "recent_weight": 1.85,
+          "all": 94.4,
           "m3": null,
           "m6": null,
           "m12": 96.7,
-          "worlds": 94.6,
-          "sets": 94.6
+          "worlds": 94.4,
+          "sets": 94.4
         },
         "first9": null,
         "checkout_pct": null,
@@ -9417,12 +8833,11 @@
         "nine_darters": null,
         "legs_played": null,
         "legs_won": null,
-        "matches": 21,
+        "matches": 19,
         "source": "histórico"
       },
       "form": {
         "last10": [
-          "W",
           "L",
           "W",
           "W",
@@ -9431,7 +8846,8 @@
           "W",
           "L",
           "W",
-          "L"
+          "L",
+          "W"
         ],
         "trend_avg_3m": null
       },
@@ -9464,7 +8880,7 @@
           "month": "2021-01",
           "avg": 97.6,
           "co_pct": null,
-          "n": 2
+          "n": 1
         },
         {
           "month": "2021-12",
@@ -9498,15 +8914,15 @@
         },
         {
           "month": "2026-01",
-          "avg": 96.7,
+          "avg": 96.8,
           "co_pct": null,
-          "n": 2
+          "n": 1
         }
       ],
       "worlds_history": [
         {
           "year": 2026,
-          "reached": "Campeón",
+          "reached": "QF",
           "matches": [
             {
               "round": "R1",
@@ -9547,16 +8963,6 @@
               ],
               "won": false,
               "avg": 96.75
-            },
-            {
-              "round": "F",
-              "opp": "luke-woodhouse",
-              "score": [
-                43,
-                2
-              ],
-              "won": true,
-              "avg": 96.68
             }
           ]
         },
@@ -9656,7 +9062,7 @@
         },
         {
           "year": 2021,
-          "reached": "F",
+          "reached": "QF",
           "matches": [
             {
               "round": "R1",
@@ -9694,16 +9100,6 @@
               "score": [
                 3,
                 5
-              ],
-              "won": false,
-              "avg": 97.58
-            },
-            {
-              "round": "F",
-              "opp": "stephen-bunting",
-              "score": [
-                3,
-                54
               ],
               "won": false,
               "avg": 97.58
@@ -9770,27 +9166,27 @@
         }
       ],
       "pressure": {
-        "index": 0.0044,
-        "raw": 0.0129,
-        "shrink": 0.344,
-        "n_high": 21,
+        "index": 0.0034,
+        "raw": 0.0107,
+        "shrink": 0.322,
+        "n_high": 19,
         "components": {
           "late_vs_early": {
-            "delta_rating": 3.95,
-            "value": 0.0888,
-            "n": 4,
+            "delta_rating": 3.74,
+            "value": 0.0841,
+            "n": 2,
             "n_ref": 10
           },
           "vs_top16": {
-            "delta_rating": 2.43,
-            "value": 0.0547,
-            "n": 5,
-            "n_ref": 16
+            "delta_rating": 2.16,
+            "value": 0.0486,
+            "n": 4,
+            "n_ref": 15
           },
           "deciders": {
             "win_pct": 40.0,
-            "expected_pct": 53.0,
-            "value": -0.065,
+            "expected_pct": 52.7,
+            "value": -0.0633,
             "n": 5
           }
         },
@@ -9808,7 +9204,8 @@
       "data_quality": "histórico",
       "stats": {
         "avg": {
-          "weighted": 92.41,
+          "weighted": 93.79,
+          "recent_weight": 1.42,
           "all": 92.9,
           "m3": null,
           "m6": null,
@@ -10092,14 +9489,14 @@
       ],
       "pressure": {
         "index": -0.0058,
-        "raw": -0.0212,
+        "raw": -0.0211,
         "shrink": 0.273,
         "n_high": 15,
         "components": {
           "deciders": {
             "win_pct": 50.0,
             "expected_pct": 54.2,
-            "value": -0.0212,
+            "value": -0.0211,
             "n": 4
           }
         },
@@ -10117,13 +9514,14 @@
       "data_quality": "histórico",
       "stats": {
         "avg": {
-          "weighted": 93.53,
-          "all": 92.6,
+          "weighted": 94.02,
+          "recent_weight": 1.23,
+          "all": 92.5,
           "m3": null,
           "m6": null,
           "m12": 95.6,
-          "worlds": 92.6,
-          "sets": 92.6
+          "worlds": 92.5,
+          "sets": 92.5
         },
         "first9": null,
         "checkout_pct": null,
@@ -10143,7 +9541,7 @@
         "nine_darters": null,
         "legs_played": null,
         "legs_won": null,
-        "matches": 17,
+        "matches": 16,
         "source": "histórico"
       },
       "form": {
@@ -10178,7 +9576,7 @@
           "month": "2021-01",
           "avg": 94.3,
           "co_pct": null,
-          "n": 2
+          "n": 1
         },
         {
           "month": "2021-12",
@@ -10344,7 +9742,7 @@
         },
         {
           "year": 2021,
-          "reached": "Campeón",
+          "reached": "QF",
           "matches": [
             {
               "round": "R1",
@@ -10395,16 +9793,6 @@
               ],
               "won": false,
               "avg": 94.29
-            },
-            {
-              "round": "F",
-              "opp": "gary-anderson",
-              "score": [
-                13,
-                5
-              ],
-              "won": true,
-              "avg": 94.29
             }
           ]
         },
@@ -10426,27 +9814,27 @@
         }
       ],
       "pressure": {
-        "index": 0.02,
-        "raw": 0.0671,
-        "shrink": 0.298,
-        "n_high": 17,
+        "index": 0.0245,
+        "raw": 0.0859,
+        "shrink": 0.286,
+        "n_high": 16,
         "components": {
           "late_vs_early": {
-            "delta_rating": 0.86,
-            "value": 0.0193,
-            "n": 2,
+            "delta_rating": 2.95,
+            "value": 0.0663,
+            "n": 1,
             "n_ref": 9
           },
           "vs_top16": {
-            "delta_rating": -4.39,
-            "value": -0.0987,
+            "delta_rating": -3.8,
+            "value": -0.0855,
             "n": 4,
-            "n_ref": 13
+            "n_ref": 12
           },
           "deciders": {
             "win_pct": 88.9,
-            "expected_pct": 51.7,
-            "value": 0.1858,
+            "expected_pct": 51.6,
+            "value": 0.1863,
             "n": 9
           }
         },
@@ -10464,13 +9852,14 @@
       "data_quality": "histórico",
       "stats": {
         "avg": {
-          "weighted": 96.01,
-          "all": 97.4,
+          "weighted": 94.45,
+          "recent_weight": 1.81,
+          "all": 96.8,
           "m3": null,
           "m6": null,
-          "m12": 93.9,
-          "worlds": 97.4,
-          "sets": 97.4
+          "m12": 92.2,
+          "worlds": 96.8,
+          "sets": 96.8
         },
         "first9": null,
         "checkout_pct": null,
@@ -10490,7 +9879,7 @@
         "nine_darters": null,
         "legs_played": null,
         "legs_won": null,
-        "matches": 26,
+        "matches": 23,
         "source": "histórico"
       },
       "form": {
@@ -10498,10 +9887,10 @@
           "W",
           "W",
           "W",
-          "W",
+          "L",
           "L",
           "W",
-          "L",
+          "W",
           "W",
           "W",
           "W"
@@ -10517,9 +9906,9 @@
         },
         {
           "month": "2018-01",
-          "avg": 101.9,
+          "avg": 99.0,
           "co_pct": null,
-          "n": 3
+          "n": 2
         },
         {
           "month": "2018-12",
@@ -10559,9 +9948,9 @@
         },
         {
           "month": "2024-01",
-          "avg": 101.4,
+          "avg": 101.7,
           "co_pct": null,
-          "n": 3
+          "n": 2
         },
         {
           "month": "2024-12",
@@ -10574,18 +9963,12 @@
           "avg": 92.2,
           "co_pct": null,
           "n": 3
-        },
-        {
-          "month": "2026-01",
-          "avg": 98.9,
-          "co_pct": null,
-          "n": 1
         }
       ],
       "worlds_history": [
         {
           "year": 2026,
-          "reached": "Campeón",
+          "reached": "R3",
           "matches": [
             {
               "round": "R1",
@@ -10616,16 +9999,6 @@
               ],
               "won": true,
               "avg": 94.11
-            },
-            {
-              "round": "F",
-              "opp": "luke-littler",
-              "score": [
-                22,
-                4
-              ],
-              "won": true,
-              "avg": 98.92
             }
           ]
         },
@@ -10647,7 +10020,7 @@
         },
         {
           "year": 2024,
-          "reached": "Campeón",
+          "reached": "SF",
           "matches": [
             {
               "round": "R1",
@@ -10698,16 +10071,6 @@
               ],
               "won": false,
               "avg": 102.77
-            },
-            {
-              "round": "F",
-              "opp": "chris-dobey",
-              "score": [
-                52,
-                4
-              ],
-              "won": true,
-              "avg": 100.7
             }
           ]
         },
@@ -10853,7 +10216,7 @@
         },
         {
           "year": 2018,
-          "reached": "F",
+          "reached": "SF",
           "matches": [
             {
               "round": "R1",
@@ -10884,42 +10247,32 @@
               ],
               "won": true,
               "avg": 100.97
-            },
-            {
-              "round": "F",
-              "opp": "phil-taylor",
-              "score": [
-                7,
-                214
-              ],
-              "won": false,
-              "avg": 107.67
             }
           ]
         }
       ],
       "pressure": {
-        "index": 0.0394,
-        "raw": 0.1001,
-        "shrink": 0.394,
-        "n_high": 26,
+        "index": 0.0358,
+        "raw": 0.098,
+        "shrink": 0.365,
+        "n_high": 23,
         "components": {
           "late_vs_early": {
-            "delta_rating": 6.91,
-            "value": 0.1555,
-            "n": 7,
+            "delta_rating": 5.53,
+            "value": 0.1243,
+            "n": 4,
             "n_ref": 12
           },
           "vs_top16": {
-            "delta_rating": 3.15,
-            "value": 0.0709,
-            "n": 8,
-            "n_ref": 18
+            "delta_rating": 4.4,
+            "value": 0.0991,
+            "n": 6,
+            "n_ref": 17
           },
           "deciders": {
             "win_pct": 66.7,
-            "expected_pct": 52.0,
-            "value": 0.0732,
+            "expected_pct": 51.1,
+            "value": 0.0776,
             "n": 6
           }
         },
@@ -10937,7 +10290,8 @@
       "data_quality": "histórico",
       "stats": {
         "avg": {
-          "weighted": 89.28,
+          "weighted": 93.17,
+          "recent_weight": 0.52,
           "all": 87.6,
           "m3": null,
           "m6": null,
@@ -11090,15 +10444,15 @@
         }
       ],
       "pressure": {
-        "index": -0.0271,
-        "raw": -0.2076,
+        "index": -0.0287,
+        "raw": -0.2198,
         "shrink": 0.13,
         "n_high": 6,
         "components": {
           "deciders": {
             "win_pct": 0.0,
-            "expected_pct": 41.5,
-            "value": -0.2076,
+            "expected_pct": 44.0,
+            "value": -0.2198,
             "n": 1
           }
         },
@@ -11116,7 +10470,8 @@
       "data_quality": "histórico",
       "stats": {
         "avg": {
-          "weighted": 93.47,
+          "weighted": 93.61,
+          "recent_weight": 1.06,
           "all": 90.1,
           "m3": null,
           "m6": null,
@@ -11304,7 +10659,7 @@
       ],
       "pressure": {
         "index": -0.0151,
-        "raw": -0.0906,
+        "raw": -0.0904,
         "shrink": 0.167,
         "n_high": 8,
         "components": {
@@ -11317,7 +10672,7 @@
           "deciders": {
             "win_pct": 0.0,
             "expected_pct": 42.1,
-            "value": -0.2105,
+            "value": -0.2103,
             "n": 1
           }
         },
@@ -11335,13 +10690,14 @@
       "data_quality": "histórico",
       "stats": {
         "avg": {
-          "weighted": 92.18,
-          "all": 92.5,
+          "weighted": 93.09,
+          "recent_weight": 1.43,
+          "all": 92.7,
           "m3": null,
           "m6": null,
           "m12": 91.0,
-          "worlds": 92.5,
-          "sets": 92.5
+          "worlds": 92.7,
+          "sets": 92.7
         },
         "first9": null,
         "checkout_pct": null,
@@ -11361,7 +10717,7 @@
         "nine_darters": null,
         "legs_played": null,
         "legs_won": null,
-        "matches": 20,
+        "matches": 19,
         "source": "histórico"
       },
       "form": {
@@ -11390,7 +10746,7 @@
           "month": "2019-01",
           "avg": 88.3,
           "co_pct": null,
-          "n": 2
+          "n": 1
         },
         {
           "month": "2019-12",
@@ -11620,7 +10976,7 @@
         },
         {
           "year": 2019,
-          "reached": "Campeón",
+          "reached": "QF",
           "matches": [
             {
               "round": "R1",
@@ -11671,42 +11027,32 @@
               ],
               "won": false,
               "avg": 88.35
-            },
-            {
-              "round": "F",
-              "opp": "michael-van-gerwen",
-              "score": [
-                12,
-                5
-              ],
-              "won": true,
-              "avg": 88.35
             }
           ]
         }
       ],
       "pressure": {
-        "index": 0.0028,
-        "raw": 0.0084,
-        "shrink": 0.333,
-        "n_high": 20,
+        "index": -0.002,
+        "raw": -0.0062,
+        "shrink": 0.322,
+        "n_high": 19,
         "components": {
           "late_vs_early": {
-            "delta_rating": -2.35,
-            "value": -0.0529,
-            "n": 2,
+            "delta_rating": -4.15,
+            "value": -0.0933,
+            "n": 1,
             "n_ref": 16
           },
           "vs_top16": {
-            "delta_rating": -0.45,
-            "value": -0.0101,
-            "n": 7,
+            "delta_rating": -0.38,
+            "value": -0.0086,
+            "n": 6,
             "n_ref": 13
           },
           "deciders": {
             "win_pct": 62.5,
-            "expected_pct": 49.8,
-            "value": 0.0636,
+            "expected_pct": 50.4,
+            "value": 0.0603,
             "n": 8
           }
         },
@@ -11724,7 +11070,8 @@
       "data_quality": "histórico",
       "stats": {
         "avg": {
-          "weighted": 93.16,
+          "weighted": 93.24,
+          "recent_weight": 1.22,
           "all": 92.0,
           "m3": null,
           "m6": null,
@@ -11999,7 +11346,8 @@
       "data_quality": "histórico",
       "stats": {
         "avg": {
-          "weighted": 94.41,
+          "weighted": 93.49,
+          "recent_weight": 1.33,
           "all": 92.9,
           "m3": null,
           "m6": null,
@@ -12336,8 +11684,8 @@
         }
       ],
       "pressure": {
-        "index": -0.0062,
-        "raw": -0.0201,
+        "index": -0.0064,
+        "raw": -0.0206,
         "shrink": 0.31,
         "n_high": 18,
         "components": {
@@ -12349,8 +11697,8 @@
           },
           "deciders": {
             "win_pct": 40.0,
-            "expected_pct": 47.5,
-            "value": -0.0377,
+            "expected_pct": 47.7,
+            "value": -0.0385,
             "n": 5
           }
         },
@@ -12442,13 +11790,14 @@
       "data_quality": "histórico",
       "stats": {
         "avg": {
-          "weighted": 94.25,
-          "all": 95.2,
+          "weighted": 93.23,
+          "recent_weight": 1.65,
+          "all": 95.1,
           "m3": null,
           "m6": null,
           "m12": 91.5,
-          "worlds": 95.2,
-          "sets": 95.2
+          "worlds": 95.1,
+          "sets": 95.1
         },
         "first9": null,
         "checkout_pct": null,
@@ -12468,7 +11817,7 @@
         "nine_darters": null,
         "legs_played": null,
         "legs_won": null,
-        "matches": 25,
+        "matches": 24,
         "source": "histórico"
       },
       "form": {
@@ -12545,7 +11894,7 @@
           "month": "2021-01",
           "avg": 96.2,
           "co_pct": null,
-          "n": 2
+          "n": 1
         },
         {
           "month": "2021-12",
@@ -12711,7 +12060,7 @@
         },
         {
           "year": 2021,
-          "reached": "Campeón",
+          "reached": "QF",
           "matches": [
             {
               "round": "R1",
@@ -12751,16 +12100,6 @@
                 5
               ],
               "won": false,
-              "avg": 96.25
-            },
-            {
-              "round": "F",
-              "opp": "gerwyn-price",
-              "score": [
-                480152020100140180,
-                5
-              ],
-              "won": true,
               "avg": 96.25
             }
           ]
@@ -12909,27 +12248,27 @@
         }
       ],
       "pressure": {
-        "index": 0.0002,
-        "raw": 0.0005,
-        "shrink": 0.385,
-        "n_high": 25,
+        "index": 0.0007,
+        "raw": 0.0018,
+        "shrink": 0.375,
+        "n_high": 24,
         "components": {
           "late_vs_early": {
-            "delta_rating": 2.52,
-            "value": 0.0568,
-            "n": 3,
+            "delta_rating": 2.76,
+            "value": 0.062,
+            "n": 2,
             "n_ref": 15
           },
           "vs_top16": {
-            "delta_rating": 3.34,
-            "value": 0.0752,
-            "n": 6,
+            "delta_rating": 3.41,
+            "value": 0.0767,
+            "n": 5,
             "n_ref": 19
           },
           "deciders": {
             "win_pct": 37.5,
-            "expected_pct": 53.3,
-            "value": -0.079,
+            "expected_pct": 53.7,
+            "value": -0.0808,
             "n": 8
           }
         },
@@ -12947,7 +12286,8 @@
       "data_quality": "histórico",
       "stats": {
         "avg": {
-          "weighted": 93.29,
+          "weighted": 92.79,
+          "recent_weight": 1.7,
           "all": 93.4,
           "m3": null,
           "m6": null,
@@ -13438,8 +12778,8 @@
         }
       ],
       "pressure": {
-        "index": -0.0216,
-        "raw": -0.0562,
+        "index": -0.0224,
+        "raw": -0.0583,
         "shrink": 0.385,
         "n_high": 25,
         "components": {
@@ -13451,8 +12791,8 @@
           },
           "deciders": {
             "win_pct": 25.0,
-            "expected_pct": 48.7,
-            "value": -0.1184,
+            "expected_pct": 49.3,
+            "value": -0.1216,
             "n": 8
           }
         },
@@ -13630,7 +12970,8 @@
       "data_quality": "histórico",
       "stats": {
         "avg": {
-          "weighted": 91.29,
+          "weighted": 91.45,
+          "recent_weight": 0.98,
           "all": 90.1,
           "m3": null,
           "m6": null,
@@ -14099,14 +13440,14 @@
       ],
       "pressure": {
         "index": -0.0092,
-        "raw": -0.1924,
+        "raw": -0.1929,
         "shrink": 0.048,
         "n_high": 2,
         "components": {
           "deciders": {
             "win_pct": 0.0,
-            "expected_pct": 38.5,
-            "value": -0.1924,
+            "expected_pct": 38.6,
+            "value": -0.1929,
             "n": 1
           }
         },
@@ -14124,7 +13465,8 @@
       "data_quality": "histórico",
       "stats": {
         "avg": {
-          "weighted": 87.17,
+          "weighted": 87.93,
+          "recent_weight": 0.26,
           "all": 87.4,
           "m3": null,
           "m6": null,
@@ -14376,14 +13718,14 @@
       ],
       "pressure": {
         "index": -0.0197,
-        "raw": -0.2821,
+        "raw": -0.2827,
         "shrink": 0.07,
         "n_high": 3,
         "components": {
           "deciders": {
             "win_pct": 0.0,
-            "expected_pct": 56.4,
-            "value": -0.2821,
+            "expected_pct": 56.5,
+            "value": -0.2827,
             "n": 2
           }
         },
@@ -14426,13 +13768,14 @@
       "data_quality": "histórico",
       "stats": {
         "avg": {
-          "weighted": 91.64,
-          "all": 92.2,
+          "weighted": 91.59,
+          "recent_weight": 1.95,
+          "all": 92.4,
           "m3": null,
           "m6": null,
           "m12": 89.2,
-          "worlds": 92.2,
-          "sets": 92.2
+          "worlds": 92.4,
+          "sets": 92.4
         },
         "first9": null,
         "checkout_pct": null,
@@ -14452,7 +13795,7 @@
         "nine_darters": null,
         "legs_played": null,
         "legs_won": null,
-        "matches": 32,
+        "matches": 30,
         "source": "histórico"
       },
       "form": {
@@ -14461,12 +13804,12 @@
           "W",
           "L",
           "W",
-          "W",
           "L",
           "W",
           "W",
           "W",
-          "L"
+          "L",
+          "W"
         ],
         "trend_avg_3m": null
       },
@@ -14541,7 +13884,7 @@
           "month": "2019-01",
           "avg": 93.9,
           "co_pct": null,
-          "n": 2
+          "n": 1
         },
         {
           "month": "2019-12",
@@ -14577,7 +13920,7 @@
           "month": "2024-01",
           "avg": 86.5,
           "co_pct": null,
-          "n": 2
+          "n": 1
         },
         {
           "month": "2024-12",
@@ -14647,7 +13990,7 @@
         },
         {
           "year": 2024,
-          "reached": "Campeón",
+          "reached": "QF",
           "matches": [
             {
               "round": "R1",
@@ -14687,16 +14030,6 @@
                 5
               ],
               "won": false,
-              "avg": 86.45
-            },
-            {
-              "round": "F",
-              "opp": "luke-littler",
-              "score": [
-                13,
-                5
-              ],
-              "won": true,
               "avg": 86.45
             }
           ]
@@ -14797,7 +14130,7 @@
         },
         {
           "year": 2019,
-          "reached": "Campeón",
+          "reached": "QF",
           "matches": [
             {
               "round": "R1",
@@ -14847,16 +14180,6 @@
                 5
               ],
               "won": false,
-              "avg": 93.87
-            },
-            {
-              "round": "F",
-              "opp": "nathan-aspinall",
-              "score": [
-                19011,
-                5
-              ],
-              "won": true,
               "avg": 93.87
             }
           ]
@@ -15023,27 +14346,27 @@
         }
       ],
       "pressure": {
-        "index": 0.0116,
-        "raw": 0.0262,
-        "shrink": 0.444,
-        "n_high": 32,
+        "index": 0.0107,
+        "raw": 0.025,
+        "shrink": 0.429,
+        "n_high": 30,
         "components": {
           "late_vs_early": {
-            "delta_rating": -1.59,
-            "value": -0.0358,
-            "n": 4,
+            "delta_rating": -1.75,
+            "value": -0.0393,
+            "n": 2,
             "n_ref": 23
           },
           "vs_top16": {
-            "delta_rating": -0.57,
-            "value": -0.0129,
-            "n": 10,
+            "delta_rating": -0.25,
+            "value": -0.0057,
+            "n": 8,
             "n_ref": 22
           },
           "deciders": {
             "win_pct": 66.7,
-            "expected_pct": 48.2,
-            "value": 0.0922,
+            "expected_pct": 48.9,
+            "value": 0.0886,
             "n": 3
           }
         },
@@ -15086,13 +14409,14 @@
       "data_quality": "histórico",
       "stats": {
         "avg": {
-          "weighted": 94.82,
-          "all": 95.4,
+          "weighted": 92.52,
+          "recent_weight": 1.67,
+          "all": 94.9,
           "m3": null,
           "m6": null,
           "m12": 92.8,
-          "worlds": 95.4,
-          "sets": 95.4
+          "worlds": 94.9,
+          "sets": 94.9
         },
         "first9": null,
         "checkout_pct": null,
@@ -15112,7 +14436,7 @@
         "nine_darters": null,
         "legs_played": null,
         "legs_won": null,
-        "matches": 21,
+        "matches": 19,
         "source": "histórico"
       },
       "form": {
@@ -15120,12 +14444,12 @@
           "L",
           "W",
           "W",
-          "W",
           "L",
           "W",
           "W",
           "W",
           "W",
+          "L",
           "L"
         ],
         "trend_avg_3m": null
@@ -15153,7 +14477,7 @@
           "month": "2022-01",
           "avg": 97.8,
           "co_pct": null,
-          "n": 2
+          "n": 1
         },
         {
           "month": "2022-12",
@@ -15177,7 +14501,7 @@
           "month": "2025-01",
           "avg": 103.9,
           "co_pct": null,
-          "n": 2
+          "n": 1
         },
         {
           "month": "2025-12",
@@ -15225,7 +14549,7 @@
         },
         {
           "year": 2025,
-          "reached": "Campeón",
+          "reached": "QF",
           "matches": [
             {
               "round": "R1",
@@ -15276,16 +14600,6 @@
               ],
               "won": false,
               "avg": 103.88
-            },
-            {
-              "round": "F",
-              "opp": "michael-van-gerwen",
-              "score": [
-                39011,
-                5
-              ],
-              "won": true,
-              "avg": 103.88
             }
           ]
         },
@@ -15323,7 +14637,7 @@
         },
         {
           "year": 2022,
-          "reached": "Campeón",
+          "reached": "QF",
           "matches": [
             {
               "round": "R1",
@@ -15373,16 +14687,6 @@
                 5
               ],
               "won": false,
-              "avg": 97.8
-            },
-            {
-              "round": "F",
-              "opp": "peter-wright",
-              "score": [
-                44,
-                5
-              ],
-              "won": true,
               "avg": 97.8
             }
           ]
@@ -15441,27 +14745,27 @@
         }
       ],
       "pressure": {
-        "index": 0.0074,
-        "raw": 0.0214,
-        "shrink": 0.344,
-        "n_high": 21,
+        "index": 0.0106,
+        "raw": 0.0328,
+        "shrink": 0.322,
+        "n_high": 19,
         "components": {
           "late_vs_early": {
-            "delta_rating": 7.51,
-            "value": 0.169,
-            "n": 4,
+            "delta_rating": 9.4,
+            "value": 0.2114,
+            "n": 2,
             "n_ref": 12
           },
           "vs_top16": {
-            "delta_rating": -4.46,
-            "value": -0.1003,
-            "n": 8,
-            "n_ref": 13
+            "delta_rating": -5.46,
+            "value": -0.1229,
+            "n": 7,
+            "n_ref": 12
           },
           "deciders": {
             "win_pct": 50.0,
-            "expected_pct": 55.7,
-            "value": -0.0285,
+            "expected_pct": 54.7,
+            "value": -0.0233,
             "n": 6
           }
         },
@@ -15556,7 +14860,6 @@
       "stats": null,
       "form": {
         "last10": [
-          "L",
           "W",
           "W",
           "W"
@@ -15569,18 +14872,12 @@
           "avg": 90.3,
           "co_pct": null,
           "n": 3
-        },
-        {
-          "month": "2026-01",
-          "avg": 94.7,
-          "co_pct": null,
-          "n": 1
         }
       ],
       "worlds_history": [
         {
           "year": 2026,
-          "reached": "F",
+          "reached": "R3",
           "matches": [
             {
               "round": "R1",
@@ -15611,42 +14908,20 @@
               ],
               "won": true,
               "avg": 89.5
-            },
-            {
-              "round": "F",
-              "opp": "gian-van-veen",
-              "score": [
-                1,
-                47
-              ],
-              "won": false,
-              "avg": 94.74
             }
           ]
         }
       ],
       "pressure": {
-        "index": 0.0131,
-        "raw": 0.1442,
-        "shrink": 0.091,
-        "n_high": 4,
+        "index": 0.0153,
+        "raw": 0.2198,
+        "shrink": 0.07,
+        "n_high": 3,
         "components": {
-          "late_vs_early": {
-            "delta_rating": 3.99,
-            "value": 0.0898,
-            "n": 1,
-            "n_ref": 2
-          },
-          "vs_top16": {
-            "delta_rating": 4.41,
-            "value": 0.0991,
-            "n": 1,
-            "n_ref": 3
-          },
           "deciders": {
             "win_pct": 100.0,
-            "expected_pct": 58.5,
-            "value": 0.2076,
+            "expected_pct": 56.0,
+            "value": 0.2198,
             "n": 1
           }
         },
@@ -15664,32 +14939,33 @@
       "data_quality": "histórico",
       "stats": {
         "avg": {
-          "weighted": 93.71,
+          "weighted": 88.54,
+          "recent_weight": 0.31,
           "all": 93.7,
-          "m3": 89.0,
-          "m6": 89.3,
-          "m12": 89.6,
+          "m3": null,
+          "m6": null,
+          "m12": null,
           "worlds": 93.7,
           "sets": 93.7
         },
-        "first9": 97.6,
-        "checkout_pct": 38.4,
-        "doubles_pct": 37.5,
+        "first9": null,
+        "checkout_pct": null,
+        "doubles_pct": null,
         "per_leg": {
-          "s180": 0.16,
-          "s140": 0.42,
-          "s100": 0.7
+          "s180": null,
+          "s140": null,
+          "s100": null
         },
-        "highest_co": 170,
-        "co_100plus": 180,
-        "co_170": 3,
-        "bull_finishes": 34,
-        "hold_pct": 59.5,
-        "break_pct": 28.0,
-        "legs_12_or_less": 330,
-        "nine_darters": 2,
-        "legs_played": 5200,
-        "legs_won": 2650,
+        "highest_co": null,
+        "co_100plus": null,
+        "co_170": null,
+        "bull_finishes": null,
+        "hold_pct": null,
+        "break_pct": null,
+        "legs_12_or_less": null,
+        "nine_darters": null,
+        "legs_played": null,
+        "legs_won": null,
         "matches": 6,
         "source": "histórico"
       },
@@ -15702,7 +14978,7 @@
           "W",
           "L"
         ],
-        "trend_avg_3m": -0.6
+        "trend_avg_3m": null
       },
       "series": [
         {
@@ -15925,7 +15201,8 @@
       "data_quality": "histórico",
       "stats": {
         "avg": {
-          "weighted": 95.03,
+          "weighted": 92.2,
+          "recent_weight": 0.75,
           "all": 95.6,
           "m3": null,
           "m6": null,
@@ -16149,7 +15426,8 @@
       "data_quality": "histórico",
       "stats": {
         "avg": {
-          "weighted": 92.6,
+          "weighted": 91.7,
+          "recent_weight": 0.66,
           "all": 90.9,
           "m3": null,
           "m6": null,
@@ -16428,7 +15706,8 @@
       "data_quality": "histórico",
       "stats": {
         "avg": {
-          "weighted": 85.5,
+          "weighted": 87.81,
+          "recent_weight": 0.25,
           "all": 85.5,
           "m3": null,
           "m6": null,
@@ -16589,13 +15868,14 @@
       "data_quality": "histórico",
       "stats": {
         "avg": {
-          "weighted": 92.55,
-          "all": 91.9,
+          "weighted": 89.14,
+          "recent_weight": 0.97,
+          "all": 92.0,
           "m3": null,
           "m6": null,
           "m12": 95.2,
-          "worlds": 91.9,
-          "sets": 91.9
+          "worlds": 92.0,
+          "sets": 92.0
         },
         "first9": null,
         "checkout_pct": null,
@@ -16615,7 +15895,7 @@
         "nine_darters": null,
         "legs_played": null,
         "legs_won": null,
-        "matches": 16,
+        "matches": 15,
         "source": "histórico"
       },
       "form": {
@@ -16627,8 +15907,8 @@
           "L",
           "L",
           "W",
-          "W",
           "L",
+          "W",
           "W"
         ],
         "trend_avg_3m": null
@@ -16650,7 +15930,7 @@
           "month": "2020-01",
           "avg": 90.2,
           "co_pct": null,
-          "n": 2
+          "n": 1
         },
         {
           "month": "2020-12",
@@ -16786,7 +16066,7 @@
         },
         {
           "year": 2020,
-          "reached": "Campeón",
+          "reached": "QF",
           "matches": [
             {
               "round": "R1",
@@ -16837,16 +16117,6 @@
               ],
               "won": false,
               "avg": 90.25
-            },
-            {
-              "round": "F",
-              "opp": "michael-van-gerwen",
-              "score": [
-                22,
-                5
-              ],
-              "won": true,
-              "avg": 90.25
             }
           ]
         },
@@ -16888,27 +16158,27 @@
         }
       ],
       "pressure": {
-        "index": 0.0043,
-        "raw": 0.0151,
-        "shrink": 0.286,
-        "n_high": 16,
+        "index": 0.0067,
+        "raw": 0.0245,
+        "shrink": 0.273,
+        "n_high": 15,
         "components": {
           "late_vs_early": {
-            "delta_rating": -2.47,
-            "value": -0.0555,
-            "n": 2,
+            "delta_rating": -1.8,
+            "value": -0.0405,
+            "n": 1,
             "n_ref": 12
           },
           "vs_top16": {
-            "delta_rating": 0.36,
-            "value": 0.008,
-            "n": 4,
+            "delta_rating": 1.39,
+            "value": 0.0312,
+            "n": 3,
             "n_ref": 12
           },
           "deciders": {
             "win_pct": 66.7,
-            "expected_pct": 52.4,
-            "value": 0.0715,
+            "expected_pct": 52.7,
+            "value": 0.07,
             "n": 3
           }
         },
@@ -16951,13 +16221,14 @@
       "data_quality": "histórico",
       "stats": {
         "avg": {
-          "weighted": 95.6,
-          "all": 97.4,
+          "weighted": 92.93,
+          "recent_weight": 1.88,
+          "all": 97.0,
           "m3": null,
           "m6": null,
           "m12": 88.9,
-          "worlds": 97.4,
-          "sets": 97.4
+          "worlds": 97.0,
+          "sets": 97.0
         },
         "first9": null,
         "checkout_pct": null,
@@ -16977,7 +16248,7 @@
         "nine_darters": null,
         "legs_played": null,
         "legs_won": null,
-        "matches": 32,
+        "matches": 29,
         "source": "histórico"
       },
       "form": {
@@ -16985,12 +16256,12 @@
           "L",
           "W",
           "L",
-          "W",
           "L",
           "W",
           "W",
           "W",
           "L",
+          "W",
           "W"
         ],
         "trend_avg_3m": null
@@ -17054,7 +16325,7 @@
           "month": "2019-01",
           "avg": 96.5,
           "co_pct": null,
-          "n": 2
+          "n": 1
         },
         {
           "month": "2019-12",
@@ -17070,9 +16341,9 @@
         },
         {
           "month": "2021-01",
-          "avg": 104.4,
+          "avg": 103.0,
           "co_pct": null,
-          "n": 3
+          "n": 2
         },
         {
           "month": "2021-12",
@@ -17096,7 +16367,7 @@
           "month": "2024-01",
           "avg": 97.4,
           "co_pct": null,
-          "n": 2
+          "n": 1
         },
         {
           "month": "2024-12",
@@ -17156,7 +16427,7 @@
         },
         {
           "year": 2024,
-          "reached": "Campeón",
+          "reached": "QF",
           "matches": [
             {
               "round": "R1",
@@ -17197,16 +16468,6 @@
               ],
               "won": false,
               "avg": 97.38
-            },
-            {
-              "round": "F",
-              "opp": "luke-humphries",
-              "score": [
-                19011,
-                5
-              ],
-              "won": true,
-              "avg": 97.51
             }
           ]
         },
@@ -17254,7 +16515,7 @@
         },
         {
           "year": 2021,
-          "reached": "Campeón",
+          "reached": "SF",
           "matches": [
             {
               "round": "R1",
@@ -17305,16 +16566,6 @@
               ],
               "won": false,
               "avg": 98.57
-            },
-            {
-              "round": "F",
-              "opp": "michael-van-gerwen",
-              "score": [
-                52,
-                0
-              ],
-              "won": true,
-              "avg": 107.34
             }
           ]
         },
@@ -17346,7 +16597,7 @@
         },
         {
           "year": 2019,
-          "reached": "F",
+          "reached": "QF",
           "matches": [
             {
               "round": "R1",
@@ -17384,16 +16635,6 @@
               "score": [
                 2,
                 5
-              ],
-              "won": false,
-              "avg": 96.54
-            },
-            {
-              "round": "F",
-              "opp": "gary-anderson",
-              "score": [
-                2,
-                53
               ],
               "won": false,
               "avg": 96.54
@@ -17524,27 +16765,27 @@
         }
       ],
       "pressure": {
-        "index": 0.0015,
-        "raw": 0.0034,
-        "shrink": 0.444,
-        "n_high": 32,
+        "index": 0.0046,
+        "raw": 0.0109,
+        "shrink": 0.42,
+        "n_high": 29,
         "components": {
           "late_vs_early": {
-            "delta_rating": 5.49,
-            "value": 0.1236,
-            "n": 8,
+            "delta_rating": 6.08,
+            "value": 0.1368,
+            "n": 5,
             "n_ref": 18
           },
           "vs_top16": {
-            "delta_rating": 5.08,
-            "value": 0.1142,
-            "n": 6,
-            "n_ref": 26
+            "delta_rating": 5.39,
+            "value": 0.1212,
+            "n": 4,
+            "n_ref": 25
           },
           "deciders": {
             "win_pct": 33.3,
-            "expected_pct": 61.8,
-            "value": -0.1421,
+            "expected_pct": 61.1,
+            "value": -0.1387,
             "n": 6
           }
         },
@@ -17827,7 +17068,8 @@
       "data_quality": "histórico",
       "stats": {
         "avg": {
-          "weighted": 86.85,
+          "weighted": 87.8,
+          "recent_weight": 0.62,
           "all": 88.1,
           "m3": null,
           "m6": null,
@@ -18083,13 +17325,14 @@
       "data_quality": "histórico",
       "stats": {
         "avg": {
-          "weighted": 93.97,
-          "all": 93.8,
+          "weighted": 92.3,
+          "recent_weight": 1.61,
+          "all": 93.5,
           "m3": null,
           "m6": null,
           "m12": 94.1,
-          "worlds": 93.8,
-          "sets": 93.8
+          "worlds": 93.5,
+          "sets": 93.5
         },
         "first9": null,
         "checkout_pct": null,
@@ -18109,7 +17352,7 @@
         "nine_darters": null,
         "legs_played": null,
         "legs_won": null,
-        "matches": 20,
+        "matches": 19,
         "source": "histórico"
       },
       "form": {
@@ -18120,8 +17363,8 @@
           "L",
           "L",
           "W",
-          "W",
           "L",
+          "W",
           "W",
           "W"
         ],
@@ -18160,9 +17403,9 @@
         },
         {
           "month": "2023-01",
-          "avg": 99.0,
+          "avg": 98.5,
           "co_pct": null,
-          "n": 3
+          "n": 2
         },
         {
           "month": "2023-12",
@@ -18264,7 +17507,7 @@
         },
         {
           "year": 2023,
-          "reached": "Campeón",
+          "reached": "SF",
           "matches": [
             {
               "round": "R1",
@@ -18315,16 +17558,6 @@
               ],
               "won": false,
               "avg": 96.98
-            },
-            {
-              "round": "F",
-              "opp": "gerwyn-price",
-              "score": [
-                52,
-                1
-              ],
-              "won": true,
-              "avg": 99.94
             }
           ]
         },
@@ -18434,27 +17667,27 @@
         }
       ],
       "pressure": {
-        "index": 0.0111,
-        "raw": 0.0334,
-        "shrink": 0.333,
-        "n_high": 20,
+        "index": 0.0114,
+        "raw": 0.0354,
+        "shrink": 0.322,
+        "n_high": 19,
         "components": {
           "late_vs_early": {
-            "delta_rating": 7.09,
-            "value": 0.1595,
-            "n": 3,
+            "delta_rating": 7.57,
+            "value": 0.1703,
+            "n": 2,
             "n_ref": 10
           },
           "vs_top16": {
-            "delta_rating": 2.41,
-            "value": 0.0543,
-            "n": 5,
+            "delta_rating": 1.93,
+            "value": 0.0435,
+            "n": 4,
             "n_ref": 15
           },
           "deciders": {
             "win_pct": 40.0,
-            "expected_pct": 54.3,
-            "value": -0.0716,
+            "expected_pct": 54.0,
+            "value": -0.0698,
             "n": 5
           }
         },
@@ -18767,7 +18000,8 @@
       "data_quality": "histórico",
       "stats": {
         "avg": {
-          "weighted": 89.78,
+          "weighted": 90.97,
+          "recent_weight": 1.35,
           "all": 92.6,
           "m3": null,
           "m6": null,
@@ -19170,8 +18404,8 @@
         }
       ],
       "pressure": {
-        "index": 0.0043,
-        "raw": 0.0139,
+        "index": 0.0042,
+        "raw": 0.0137,
         "shrink": 0.31,
         "n_high": 18,
         "components": {
@@ -19189,8 +18423,8 @@
           },
           "deciders": {
             "win_pct": 25.0,
-            "expected_pct": 48.5,
-            "value": -0.1176,
+            "expected_pct": 48.6,
+            "value": -0.1181,
             "n": 4
           }
         },
@@ -19284,13 +18518,14 @@
       "data_quality": "histórico",
       "stats": {
         "avg": {
-          "weighted": 92.06,
-          "all": 91.3,
+          "weighted": 91.81,
+          "recent_weight": 0.92,
+          "all": 91.6,
           "m3": null,
           "m6": null,
-          "m12": 92.4,
-          "worlds": 91.3,
-          "sets": 91.3
+          "m12": 93.4,
+          "worlds": 91.6,
+          "sets": 91.6
         },
         "first9": null,
         "checkout_pct": null,
@@ -19310,12 +18545,11 @@
         "nine_darters": null,
         "legs_played": null,
         "legs_won": null,
-        "matches": 6,
+        "matches": 5,
         "source": "histórico"
       },
       "form": {
         "last10": [
-          "L",
           "W",
           "W",
           "W",
@@ -19336,18 +18570,12 @@
           "avg": 93.4,
           "co_pct": null,
           "n": 3
-        },
-        {
-          "month": "2026-01",
-          "avg": 89.5,
-          "co_pct": null,
-          "n": 1
         }
       ],
       "worlds_history": [
         {
           "year": 2026,
-          "reached": "F",
+          "reached": "R3",
           "matches": [
             {
               "round": "R1",
@@ -19378,16 +18606,6 @@
               ],
               "won": true,
               "avg": 98.48
-            },
-            {
-              "round": "F",
-              "opp": "ryan-searle",
-              "score": [
-                0,
-                44
-              ],
-              "won": false,
-              "avg": 89.51
             }
           ]
         },
@@ -19419,27 +18637,21 @@
         }
       ],
       "pressure": {
-        "index": 0.0174,
-        "raw": 0.1332,
-        "shrink": 0.13,
-        "n_high": 6,
+        "index": 0.0235,
+        "raw": 0.2115,
+        "shrink": 0.111,
+        "n_high": 5,
         "components": {
-          "late_vs_early": {
-            "delta_rating": -0.41,
-            "value": -0.0092,
-            "n": 1,
-            "n_ref": 4
-          },
           "vs_top16": {
-            "delta_rating": 2.32,
-            "value": 0.0521,
-            "n": 3,
+            "delta_rating": 3.78,
+            "value": 0.085,
+            "n": 2,
             "n_ref": 3
           },
           "deciders": {
             "win_pct": 100.0,
-            "expected_pct": 43.9,
-            "value": 0.2806,
+            "expected_pct": 45.1,
+            "value": 0.2747,
             "n": 2
           }
         },
@@ -19457,7 +18669,8 @@
       "data_quality": "histórico",
       "stats": {
         "avg": {
-          "weighted": 89.62,
+          "weighted": 91.12,
+          "recent_weight": 0.77,
           "all": 90.4,
           "m3": null,
           "m6": null,
@@ -19698,7 +18911,8 @@
       "data_quality": "histórico",
       "stats": {
         "avg": {
-          "weighted": 97.44,
+          "weighted": 89.14,
+          "recent_weight": 0.41,
           "all": 97.5,
           "m3": null,
           "m6": null,
@@ -19885,8 +19099,8 @@
         }
       ],
       "pressure": {
-        "index": -0.0034,
-        "raw": -0.0204,
+        "index": -0.0038,
+        "raw": -0.0226,
         "shrink": 0.167,
         "n_high": 8,
         "components": {
@@ -19898,8 +19112,8 @@
           },
           "deciders": {
             "win_pct": 50.0,
-            "expected_pct": 57.8,
-            "value": -0.039,
+            "expected_pct": 58.4,
+            "value": -0.0422,
             "n": 4
           }
         },
@@ -20183,41 +19397,10 @@
       "oom_rank": null,
       "seed": null,
       "category": "ranked",
-      "data_quality": "histórico",
-      "stats": {
-        "avg": {
-          "weighted": 98.32,
-          "all": 98.4,
-          "m3": null,
-          "m6": null,
-          "m12": 98.4,
-          "worlds": 98.4,
-          "sets": 98.4
-        },
-        "first9": null,
-        "checkout_pct": null,
-        "doubles_pct": null,
-        "per_leg": {
-          "s180": null,
-          "s140": null,
-          "s100": null
-        },
-        "highest_co": null,
-        "co_100plus": null,
-        "co_170": null,
-        "bull_finishes": null,
-        "hold_pct": null,
-        "break_pct": null,
-        "legs_12_or_less": null,
-        "nine_darters": null,
-        "legs_played": null,
-        "legs_won": null,
-        "matches": 5,
-        "source": "histórico"
-      },
+      "data_quality": "sin datos",
+      "stats": null,
       "form": {
         "last10": [
-          "L",
           "L",
           "W",
           "W",
@@ -20234,15 +19417,15 @@
         },
         {
           "month": "2026-01",
-          "avg": 97.3,
+          "avg": 93.4,
           "co_pct": null,
-          "n": 2
+          "n": 1
         }
       ],
       "worlds_history": [
         {
           "year": 2026,
-          "reached": "F",
+          "reached": "QF",
           "matches": [
             {
               "round": "R1",
@@ -20283,42 +19466,32 @@
               ],
               "won": false,
               "avg": 93.43
-            },
-            {
-              "round": "F",
-              "opp": "josh-rock",
-              "score": [
-                4,
-                9011
-              ],
-              "won": false,
-              "avg": 101.18
             }
           ]
         }
       ],
       "pressure": {
-        "index": 0.0094,
-        "raw": 0.0846,
-        "shrink": 0.111,
-        "n_high": 5,
+        "index": 0.0058,
+        "raw": 0.0634,
+        "shrink": 0.091,
+        "n_high": 4,
         "components": {
           "late_vs_early": {
-            "delta_rating": -3.99,
-            "value": -0.0899,
-            "n": 2,
+            "delta_rating": -7.87,
+            "value": -0.1771,
+            "n": 1,
             "n_ref": 2
           },
           "vs_top16": {
-            "delta_rating": 6.2,
-            "value": 0.1394,
-            "n": 2,
+            "delta_rating": 7.11,
+            "value": 0.16,
+            "n": 1,
             "n_ref": 3
           },
           "deciders": {
             "win_pct": 100.0,
-            "expected_pct": 62.4,
-            "value": 0.188,
+            "expected_pct": 60.9,
+            "value": 0.1954,
             "n": 1
           }
         },
@@ -20361,7 +19534,8 @@
       "data_quality": "histórico",
       "stats": {
         "avg": {
-          "weighted": 90.7,
+          "weighted": 91.38,
+          "recent_weight": 0.52,
           "all": 91.0,
           "m3": null,
           "m6": null,
@@ -20526,8 +19700,8 @@
         }
       ],
       "pressure": {
-        "index": -0.0203,
-        "raw": -0.1556,
+        "index": -0.0202,
+        "raw": -0.1552,
         "shrink": 0.13,
         "n_high": 6,
         "components": {
@@ -20539,8 +19713,8 @@
           },
           "deciders": {
             "win_pct": 0.0,
-            "expected_pct": 46.5,
-            "value": -0.2324,
+            "expected_pct": 46.4,
+            "value": -0.2318,
             "n": 2
           }
         },
@@ -20583,7 +19757,8 @@
       "data_quality": "histórico",
       "stats": {
         "avg": {
-          "weighted": 91.45,
+          "weighted": 91.49,
+          "recent_weight": 1.0,
           "all": 89.9,
           "m3": null,
           "m6": null,
@@ -20827,7 +20002,7 @@
       ],
       "pressure": {
         "index": 0.0063,
-        "raw": 0.0292,
+        "raw": 0.0293,
         "shrink": 0.216,
         "n_high": 11,
         "components": {
@@ -20840,7 +20015,7 @@
           "deciders": {
             "win_pct": 50.0,
             "expected_pct": 52.8,
-            "value": -0.0139,
+            "value": -0.0138,
             "n": 2
           }
         },
@@ -20858,7 +20033,8 @@
       "data_quality": "histórico",
       "stats": {
         "avg": {
-          "weighted": 91.55,
+          "weighted": 91.52,
+          "recent_weight": 1.47,
           "all": 92.4,
           "m3": null,
           "m6": null,
@@ -21343,8 +20519,8 @@
         }
       ],
       "pressure": {
-        "index": -0.0277,
-        "raw": -0.072,
+        "index": -0.0279,
+        "raw": -0.0725,
         "shrink": 0.385,
         "n_high": 25,
         "components": {
@@ -21362,8 +20538,8 @@
           },
           "deciders": {
             "win_pct": 25.0,
-            "expected_pct": 53.1,
-            "value": -0.1403,
+            "expected_pct": 53.3,
+            "value": -0.1414,
             "n": 4
           }
         },
@@ -21431,7 +20607,8 @@
       "data_quality": "histórico",
       "stats": {
         "avg": {
-          "weighted": 80.33,
+          "weighted": 86.98,
+          "recent_weight": 0.46,
           "all": 83.0,
           "m3": null,
           "m6": null,
@@ -21724,7 +20901,8 @@
       "data_quality": "histórico",
       "stats": {
         "avg": {
-          "weighted": 91.09,
+          "weighted": 91.37,
+          "recent_weight": 1.39,
           "all": 90.4,
           "m3": null,
           "m6": null,
@@ -22239,7 +21417,7 @@
       ],
       "pressure": {
         "index": 0.0175,
-        "raw": 0.2508,
+        "raw": 0.2505,
         "shrink": 0.07,
         "n_high": 3,
         "components": {
@@ -22251,8 +21429,8 @@
           },
           "deciders": {
             "win_pct": 100.0,
-            "expected_pct": 36.3,
-            "value": 0.3183,
+            "expected_pct": 36.4,
+            "value": 0.3178,
             "n": 1
           }
         },
@@ -22344,7 +21522,8 @@
       "data_quality": "histórico",
       "stats": {
         "avg": {
-          "weighted": 88.83,
+          "weighted": 90.8,
+          "recent_weight": 1.07,
           "all": 90.3,
           "m3": null,
           "m6": null,
@@ -22663,7 +21842,8 @@
       "data_quality": "histórico",
       "stats": {
         "avg": {
-          "weighted": 91.17,
+          "weighted": 91.38,
+          "recent_weight": 1.71,
           "all": 91.2,
           "m3": null,
           "m6": null,
@@ -23126,8 +22306,8 @@
         }
       ],
       "pressure": {
-        "index": -0.0083,
-        "raw": -0.0241,
+        "index": -0.0084,
+        "raw": -0.0243,
         "shrink": 0.344,
         "n_high": 21,
         "components": {
@@ -23140,7 +22320,7 @@
           "deciders": {
             "win_pct": 33.3,
             "expected_pct": 49.3,
-            "value": -0.0796,
+            "value": -0.08,
             "n": 6
           }
         },
@@ -23158,13 +22338,14 @@
       "data_quality": "histórico",
       "stats": {
         "avg": {
-          "weighted": 96.64,
-          "all": 97.1,
+          "weighted": 93.43,
+          "recent_weight": 1.98,
+          "all": 96.8,
           "m3": null,
           "m6": null,
           "m12": 94.6,
-          "worlds": 97.1,
-          "sets": 97.1
+          "worlds": 96.8,
+          "sets": 96.8
         },
         "first9": null,
         "checkout_pct": null,
@@ -23184,7 +22365,7 @@
         "nine_darters": null,
         "legs_played": null,
         "legs_won": null,
-        "matches": 37,
+        "matches": 31,
         "source": "histórico"
       },
       "form": {
@@ -23195,8 +22376,8 @@
           "W",
           "L",
           "W",
-          "L",
-          "L",
+          "W",
+          "W",
           "W",
           "W"
         ],
@@ -23259,9 +22440,9 @@
         },
         {
           "month": "2019-01",
-          "avg": 101.6,
+          "avg": 104.1,
           "co_pct": null,
-          "n": 4
+          "n": 2
         },
         {
           "month": "2019-12",
@@ -23283,9 +22464,9 @@
         },
         {
           "month": "2022-01",
-          "avg": 101.0,
+          "avg": 101.5,
           "co_pct": null,
-          "n": 4
+          "n": 2
         },
         {
           "month": "2022-12",
@@ -23295,9 +22476,9 @@
         },
         {
           "month": "2023-01",
-          "avg": 96.5,
+          "avg": 96.7,
           "co_pct": null,
-          "n": 4
+          "n": 2
         },
         {
           "month": "2023-12",
@@ -23399,7 +22580,7 @@
         },
         {
           "year": 2023,
-          "reached": "F",
+          "reached": "SF",
           "matches": [
             {
               "round": "R1",
@@ -23450,32 +22631,12 @@
               ],
               "won": true,
               "avg": 101.85
-            },
-            {
-              "round": "F",
-              "opp": "michael-van-gerwen",
-              "score": [
-                7,
-                41
-              ],
-              "won": false,
-              "avg": 100.87
-            },
-            {
-              "round": "F",
-              "opp": "stephen-bunting",
-              "score": [
-                5,
-                33
-              ],
-              "won": false,
-              "avg": 91.63
             }
           ]
         },
         {
           "year": 2022,
-          "reached": "F",
+          "reached": "SF",
           "matches": [
             {
               "round": "R1",
@@ -23526,26 +22687,6 @@
               ],
               "won": true,
               "avg": 100.98
-            },
-            {
-              "round": "F",
-              "opp": "gerwyn-price",
-              "score": [
-                52,
-                4
-              ],
-              "won": true,
-              "avg": 101.94
-            },
-            {
-              "round": "F",
-              "opp": "peter-wright",
-              "score": [
-                5,
-                71
-              ],
-              "won": false,
-              "avg": 99.22
             }
           ]
         },
@@ -23583,7 +22724,7 @@
         },
         {
           "year": 2019,
-          "reached": "Campeón",
+          "reached": "SF",
           "matches": [
             {
               "round": "R1",
@@ -23634,26 +22775,6 @@
               ],
               "won": true,
               "avg": 105.22
-            },
-            {
-              "round": "F",
-              "opp": "luke-humphries",
-              "score": [
-                54,
-                1
-              ],
-              "won": true,
-              "avg": 103.0
-            },
-            {
-              "round": "F",
-              "opp": "michael-van-gerwen",
-              "score": [
-                31,
-                7
-              ],
-              "won": true,
-              "avg": 95.29
             }
           ]
         },
@@ -23781,27 +22902,27 @@
         }
       ],
       "pressure": {
-        "index": 0.0408,
-        "raw": 0.085,
-        "shrink": 0.481,
-        "n_high": 37,
+        "index": 0.0474,
+        "raw": 0.1086,
+        "shrink": 0.437,
+        "n_high": 31,
         "components": {
           "late_vs_early": {
-            "delta_rating": 3.36,
-            "value": 0.0756,
-            "n": 13,
+            "delta_rating": 5.49,
+            "value": 0.1234,
+            "n": 7,
             "n_ref": 18
           },
           "vs_top16": {
-            "delta_rating": 3.05,
-            "value": 0.0686,
-            "n": 14,
-            "n_ref": 23
+            "delta_rating": 4.34,
+            "value": 0.0976,
+            "n": 9,
+            "n_ref": 22
           },
           "deciders": {
             "win_pct": 77.8,
-            "expected_pct": 57.7,
-            "value": 0.1002,
+            "expected_pct": 57.2,
+            "value": 0.1029,
             "n": 9
           }
         },
@@ -23819,7 +22940,8 @@
       "data_quality": "histórico",
       "stats": {
         "avg": {
-          "weighted": 84.64,
+          "weighted": 89.93,
+          "recent_weight": 0.89,
           "all": 85.2,
           "m3": null,
           "m6": null,
@@ -24106,8 +23228,8 @@
         }
       ],
       "pressure": {
-        "index": -0.034,
-        "raw": -0.1385,
+        "index": -0.0339,
+        "raw": -0.1382,
         "shrink": 0.245,
         "n_high": 13,
         "components": {
@@ -24119,8 +23241,8 @@
           },
           "deciders": {
             "win_pct": 0.0,
-            "expected_pct": 39.2,
-            "value": -0.1958,
+            "expected_pct": 39.0,
+            "value": -0.1952,
             "n": 3
           }
         },
@@ -24138,7 +23260,8 @@
       "data_quality": "histórico",
       "stats": {
         "avg": {
-          "weighted": 87.45,
+          "weighted": 90.76,
+          "recent_weight": 0.67,
           "all": 89.1,
           "m3": null,
           "m6": null,
@@ -24436,7 +23559,8 @@
       "data_quality": "histórico",
       "stats": {
         "avg": {
-          "weighted": 82.18,
+          "weighted": 86.86,
+          "recent_weight": 0.73,
           "all": 83.3,
           "m3": null,
           "m6": null,
@@ -24714,7 +23838,8 @@
       "data_quality": "histórico",
       "stats": {
         "avg": {
-          "weighted": 90.91,
+          "weighted": 88.45,
+          "recent_weight": 0.55,
           "all": 88.2,
           "m3": null,
           "m6": null,
@@ -24924,13 +24049,14 @@
       "data_quality": "histórico",
       "stats": {
         "avg": {
-          "weighted": 93.55,
-          "all": 95.9,
+          "weighted": 92.09,
+          "recent_weight": 2.33,
+          "all": 95.4,
           "m3": null,
           "m6": null,
           "m12": 81.4,
-          "worlds": 95.9,
-          "sets": 95.9
+          "worlds": 95.4,
+          "sets": 95.4
         },
         "first9": null,
         "checkout_pct": null,
@@ -24950,7 +24076,7 @@
         "nine_darters": null,
         "legs_played": null,
         "legs_won": null,
-        "matches": 43,
+        "matches": 37,
         "source": "histórico"
       },
       "form": {
@@ -24958,12 +24084,12 @@
           "W",
           "L",
           "L",
-          "L",
           "W",
           "W",
           "W",
           "L",
           "L",
+          "W",
           "W"
         ],
         "trend_avg_3m": null
@@ -25001,9 +24127,9 @@
         },
         {
           "month": "2014-01",
-          "avg": 97.3,
+          "avg": 98.0,
           "co_pct": null,
-          "n": 3
+          "n": 2
         },
         {
           "month": "2014-12",
@@ -25061,9 +24187,9 @@
         },
         {
           "month": "2020-01",
-          "avg": 103.2,
+          "avg": 102.1,
           "co_pct": null,
-          "n": 4
+          "n": 2
         },
         {
           "month": "2020-12",
@@ -25079,9 +24205,9 @@
         },
         {
           "month": "2022-01",
-          "avg": 100.6,
+          "avg": 102.1,
           "co_pct": null,
-          "n": 4
+          "n": 2
         },
         {
           "month": "2022-12",
@@ -25105,7 +24231,7 @@
           "month": "2025-01",
           "avg": 92.4,
           "co_pct": null,
-          "n": 2
+          "n": 1
         },
         {
           "month": "2025-12",
@@ -25143,7 +24269,7 @@
         },
         {
           "year": 2025,
-          "reached": "F",
+          "reached": "QF",
           "matches": [
             {
               "round": "R1",
@@ -25181,16 +24307,6 @@
               "score": [
                 2,
                 5
-              ],
-              "won": false,
-              "avg": 92.41
-            },
-            {
-              "round": "F",
-              "opp": "stephen-bunting",
-              "score": [
-                2,
-                52
               ],
               "won": false,
               "avg": 92.41
@@ -25241,7 +24357,7 @@
         },
         {
           "year": 2022,
-          "reached": "F",
+          "reached": "SF",
           "matches": [
             {
               "round": "R1",
@@ -25292,26 +24408,6 @@
               ],
               "won": true,
               "avg": 104.38
-            },
-            {
-              "round": "F",
-              "opp": "michael-smith",
-              "score": [
-                71,
-                5
-              ],
-              "won": true,
-              "avg": 98.34
-            },
-            {
-              "round": "F",
-              "opp": "callan-rydz",
-              "score": [
-                5,
-                44
-              ],
-              "won": false,
-              "avg": 99.75
             }
           ]
         },
@@ -25343,7 +24439,7 @@
         },
         {
           "year": 2020,
-          "reached": "Campeón",
+          "reached": "SF",
           "matches": [
             {
               "round": "R1",
@@ -25394,26 +24490,6 @@
               ],
               "won": true,
               "avg": 98.39
-            },
-            {
-              "round": "F",
-              "opp": "luke-humphries",
-              "score": [
-                54,
-                3
-              ],
-              "won": true,
-              "avg": 105.86
-            },
-            {
-              "round": "F",
-              "opp": "michael-van-gerwen",
-              "score": [
-                71,
-                3
-              ],
-              "won": true,
-              "avg": 102.79
             }
           ]
         },
@@ -25539,7 +24615,7 @@
         },
         {
           "year": 2014,
-          "reached": "F",
+          "reached": "SF",
           "matches": [
             {
               "round": "R1",
@@ -25570,16 +24646,6 @@
               ],
               "won": true,
               "avg": 100.24
-            },
-            {
-              "round": "F",
-              "opp": "michael-van-gerwen",
-              "score": [
-                4,
-                714
-              ],
-              "won": false,
-              "avg": 95.71
             }
           ]
         },
@@ -25650,26 +24716,26 @@
       ],
       "pressure": {
         "index": 0.05,
-        "raw": 0.1275,
-        "shrink": 0.518,
-        "n_high": 43,
+        "raw": 0.1361,
+        "shrink": 0.481,
+        "n_high": 37,
         "components": {
           "late_vs_early": {
-            "delta_rating": 7.59,
-            "value": 0.1709,
-            "n": 17,
+            "delta_rating": 8.56,
+            "value": 0.1926,
+            "n": 11,
             "n_ref": 18
           },
           "vs_top16": {
-            "delta_rating": 3.51,
-            "value": 0.0789,
-            "n": 12,
-            "n_ref": 31
+            "delta_rating": 3.45,
+            "value": 0.0777,
+            "n": 8,
+            "n_ref": 29
           },
           "deciders": {
             "win_pct": 80.0,
-            "expected_pct": 56.1,
-            "value": 0.1193,
+            "expected_pct": 55.4,
+            "value": 0.123,
             "n": 5
           }
         },
@@ -25687,7 +24753,8 @@
       "data_quality": "histórico",
       "stats": {
         "avg": {
-          "weighted": 90.86,
+          "weighted": 88.26,
+          "recent_weight": 0.3,
           "all": 90.9,
           "m3": null,
           "m6": null,
@@ -25854,13 +24921,14 @@
       "data_quality": "histórico",
       "stats": {
         "avg": {
-          "weighted": 96.27,
-          "all": 96.8,
+          "weighted": 93.37,
+          "recent_weight": 2.02,
+          "all": 96.7,
           "m3": null,
           "m6": null,
           "m12": 92.5,
-          "worlds": 96.8,
-          "sets": 96.8
+          "worlds": 96.7,
+          "sets": 96.7
         },
         "first9": null,
         "checkout_pct": null,
@@ -25880,7 +24948,7 @@
         "nine_darters": null,
         "legs_played": null,
         "legs_won": null,
-        "matches": 37,
+        "matches": 36,
         "source": "histórico"
       },
       "form": {
@@ -25915,7 +24983,7 @@
           "month": "2009-01",
           "avg": 101.1,
           "co_pct": null,
-          "n": 3
+          "n": 2
         },
         {
           "month": "2009-12",
@@ -26475,7 +25543,7 @@
         },
         {
           "year": 2009,
-          "reached": "Campeón",
+          "reached": "SF",
           "matches": [
             {
               "round": "R1",
@@ -26506,16 +25574,6 @@
               ],
               "won": true,
               "avg": 95.52
-            },
-            {
-              "round": "F",
-              "opp": "phil-taylor",
-              "score": [
-                114,
-                7
-              ],
-              "won": true,
-              "avg": 101.18
             }
           ]
         },
@@ -26537,27 +25595,27 @@
         }
       ],
       "pressure": {
-        "index": 0.0065,
-        "raw": 0.0136,
-        "shrink": 0.481,
-        "n_high": 37,
+        "index": 0.0057,
+        "raw": 0.0121,
+        "shrink": 0.474,
+        "n_high": 36,
         "components": {
           "late_vs_early": {
-            "delta_rating": 3.58,
-            "value": 0.0804,
-            "n": 15,
+            "delta_rating": 3.42,
+            "value": 0.077,
+            "n": 14,
             "n_ref": 19
           },
           "vs_top16": {
-            "delta_rating": 2.7,
-            "value": 0.0607,
+            "delta_rating": 2.86,
+            "value": 0.0643,
             "n": 6,
-            "n_ref": 31
+            "n_ref": 30
           },
           "deciders": {
             "win_pct": 40.0,
-            "expected_pct": 52.0,
-            "value": -0.0601,
+            "expected_pct": 52.6,
+            "value": -0.0628,
             "n": 5
           }
         },
@@ -26575,7 +25633,8 @@
       "data_quality": "histórico",
       "stats": {
         "avg": {
-          "weighted": 89.85,
+          "weighted": 91.03,
+          "recent_weight": 1.2,
           "all": 90.6,
           "m3": null,
           "m6": null,
@@ -26760,8 +25819,8 @@
         }
       ],
       "pressure": {
-        "index": 0.0117,
-        "raw": 0.0583,
+        "index": 0.0109,
+        "raw": 0.0547,
         "shrink": 0.2,
         "n_high": 10,
         "components": {
@@ -26773,8 +25832,8 @@
           },
           "deciders": {
             "win_pct": 66.7,
-            "expected_pct": 37.0,
-            "value": 0.1483,
+            "expected_pct": 38.1,
+            "value": 0.1429,
             "n": 3
           }
         },
@@ -26792,7 +25851,8 @@
       "data_quality": "histórico",
       "stats": {
         "avg": {
-          "weighted": 91.07,
+          "weighted": 91.44,
+          "recent_weight": 0.47,
           "all": 89.9,
           "m3": null,
           "m6": null,
@@ -26954,7 +26014,8 @@
       "data_quality": "histórico",
       "stats": {
         "avg": {
-          "weighted": 90.49,
+          "weighted": 91.13,
+          "recent_weight": 1.74,
           "all": 92.2,
           "m3": null,
           "m6": null,
@@ -27345,8 +26406,8 @@
         }
       ],
       "pressure": {
-        "index": 0.0484,
-        "raw": 0.1405,
+        "index": 0.0481,
+        "raw": 0.1396,
         "shrink": 0.344,
         "n_high": 21,
         "components": {
@@ -27358,8 +26419,8 @@
           },
           "deciders": {
             "win_pct": 80.0,
-            "expected_pct": 48.5,
-            "value": 0.1574,
+            "expected_pct": 48.8,
+            "value": 0.1561,
             "n": 5
           }
         },
@@ -27377,7 +26438,8 @@
       "data_quality": "histórico",
       "stats": {
         "avg": {
-          "weighted": 87.96,
+          "weighted": 90.89,
+          "recent_weight": 0.62,
           "all": 88.6,
           "m3": null,
           "m6": null,
@@ -27724,8 +26786,8 @@
         }
       ],
       "pressure": {
-        "index": -0.0066,
-        "raw": -0.0943,
+        "index": -0.0065,
+        "raw": -0.0938,
         "shrink": 0.07,
         "n_high": 3,
         "components": {
@@ -27737,8 +26799,8 @@
           },
           "deciders": {
             "win_pct": 0.0,
-            "expected_pct": 34.2,
-            "value": -0.1708,
+            "expected_pct": 34.0,
+            "value": -0.17,
             "n": 1
           }
         },
@@ -27781,13 +26843,14 @@
       "data_quality": "histórico",
       "stats": {
         "avg": {
-          "weighted": 95.15,
-          "all": 94.8,
+          "weighted": 92.47,
+          "recent_weight": 1.11,
+          "all": 94.7,
           "m3": null,
           "m6": null,
           "m12": 96.0,
-          "worlds": 94.8,
-          "sets": 94.8
+          "worlds": 94.7,
+          "sets": 94.7
         },
         "first9": null,
         "checkout_pct": null,
@@ -27807,7 +26870,7 @@
         "nine_darters": null,
         "legs_played": null,
         "legs_won": null,
-        "matches": 14,
+        "matches": 13,
         "source": "histórico"
       },
       "form": {
@@ -27817,8 +26880,8 @@
           "L",
           "W",
           "W",
-          "W",
           "L",
+          "W",
           "W",
           "W",
           "W"
@@ -27840,9 +26903,9 @@
         },
         {
           "month": "2024-01",
-          "avg": 95.9,
+          "avg": 95.6,
           "co_pct": null,
-          "n": 3
+          "n": 2
         },
         {
           "month": "2024-12",
@@ -27922,7 +26985,7 @@
         },
         {
           "year": 2024,
-          "reached": "Campeón",
+          "reached": "SF",
           "matches": [
             {
               "round": "R1",
@@ -27983,16 +27046,6 @@
               ],
               "won": false,
               "avg": 94.93
-            },
-            {
-              "round": "F",
-              "opp": "michael-van-gerwen",
-              "score": [
-                54,
-                3
-              ],
-              "won": true,
-              "avg": 96.32
             }
           ]
         },
@@ -28024,27 +27077,27 @@
         }
       ],
       "pressure": {
-        "index": 0.0012,
-        "raw": 0.0048,
-        "shrink": 0.259,
-        "n_high": 14,
+        "index": -0.0001,
+        "raw": -0.0005,
+        "shrink": 0.245,
+        "n_high": 13,
         "components": {
           "late_vs_early": {
-            "delta_rating": 1.68,
-            "value": 0.0378,
-            "n": 3,
+            "delta_rating": 1.2,
+            "value": 0.027,
+            "n": 2,
             "n_ref": 8
           },
           "vs_top16": {
-            "delta_rating": 0.87,
-            "value": 0.0195,
-            "n": 5,
+            "delta_rating": 0.41,
+            "value": 0.0093,
+            "n": 4,
             "n_ref": 9
           },
           "deciders": {
             "win_pct": 50.0,
-            "expected_pct": 55.5,
-            "value": -0.0273,
+            "expected_pct": 55.2,
+            "value": -0.026,
             "n": 2
           }
         },
@@ -28117,8 +27170,8 @@
         }
       ],
       "pressure": {
-        "index": -0.0075,
-        "raw": -0.1579,
+        "index": -0.0076,
+        "raw": -0.1587,
         "shrink": 0.048,
         "n_high": 2,
         "components": {
@@ -28130,8 +27183,8 @@
           },
           "deciders": {
             "win_pct": 0.0,
-            "expected_pct": 38.9,
-            "value": -0.1947,
+            "expected_pct": 39.2,
+            "value": -0.196,
             "n": 2
           }
         },

@@ -614,19 +614,10 @@
   },
   "brendan-dolan|luke-littler": {
     "w": [
-      1,
+      0,
       1
     ],
     "last": [
-      {
-        "date": "2024-01-03",
-        "event": "Mundial 2024",
-        "score": [
-          13,
-          5
-        ],
-        "winner": "brendan-dolan"
-      },
       {
         "date": "2024-01-01",
         "event": "Mundial 2024",
@@ -674,19 +665,10 @@
   },
   "brendan-dolan|nathan-aspinall": {
     "w": [
-      1,
+      0,
       1
     ],
     "last": [
-      {
-        "date": "2019-01-03",
-        "event": "Mundial 2019",
-        "score": [
-          19011,
-          5
-        ],
-        "winner": "brendan-dolan"
-      },
       {
         "date": "2019-01-01",
         "event": "Mundial 2019",
@@ -828,19 +810,10 @@
   },
   "callan-rydz|michael-van-gerwen": {
     "w": [
-      1,
+      0,
       1
     ],
     "last": [
-      {
-        "date": "2025-01-03",
-        "event": "Mundial 2025",
-        "score": [
-          39011,
-          5
-        ],
-        "winner": "callan-rydz"
-      },
       {
         "date": "2025-01-01",
         "event": "Mundial 2025",
@@ -871,19 +844,10 @@
   },
   "callan-rydz|peter-wright": {
     "w": [
-      1,
+      0,
       1
     ],
     "last": [
-      {
-        "date": "2022-01-03",
-        "event": "Mundial 2022",
-        "score": [
-          44,
-          5
-        ],
-        "winner": "callan-rydz"
-      },
       {
         "date": "2022-01-01",
         "event": "Mundial 2022",
@@ -960,23 +924,6 @@
           0
         ],
         "winner": "cameron-menzies"
-      }
-    ]
-  },
-  "charlie-manby|gian-van-veen": {
-    "w": [
-      0,
-      1
-    ],
-    "last": [
-      {
-        "date": "2026-01-03",
-        "event": "Mundial 2026",
-        "score": [
-          1,
-          47
-        ],
-        "winner": "gian-van-veen"
       }
     ]
   },
@@ -1060,18 +1007,9 @@
   "chris-dobey|gerwyn-price": {
     "w": [
       1,
-      1
+      0
     ],
     "last": [
-      {
-        "date": "2025-01-03",
-        "event": "Mundial 2025",
-        "score": [
-          5,
-          34
-        ],
-        "winner": "gerwyn-price"
-      },
       {
         "date": "2025-01-01",
         "event": "Mundial 2025",
@@ -1153,7 +1091,7 @@
   },
   "chris-dobey|michael-van-gerwen": {
     "w": [
-      1,
+      0,
       2
     ],
     "last": [
@@ -1165,15 +1103,6 @@
           6
         ],
         "winner": "michael-van-gerwen"
-      },
-      {
-        "date": "2023-01-03",
-        "event": "Mundial 2023",
-        "score": [
-          1002023205511202315202219202025202220221125161349202320551110202219202217202320230117000407100198610320232120223202320230103200634198610,
-          5
-        ],
-        "winner": "chris-dobey"
       },
       {
         "date": "2023-01-01",
@@ -1189,18 +1118,9 @@
   "chris-dobey|rob-cross": {
     "w": [
       1,
-      2
+      1
     ],
     "last": [
-      {
-        "date": "2024-01-03",
-        "event": "Mundial 2024",
-        "score": [
-          4,
-          52
-        ],
-        "winner": "rob-cross"
-      },
       {
         "date": "2024-01-01",
         "event": "Mundial 2024",
@@ -1742,19 +1662,10 @@
   },
   "darius-labanauskas|michael-van-gerwen": {
     "w": [
-      1,
+      0,
       1
     ],
     "last": [
-      {
-        "date": "2020-01-03",
-        "event": "Mundial 2020",
-        "score": [
-          22,
-          5
-        ],
-        "winner": "darius-labanauskas"
-      },
       {
         "date": "2020-01-01",
         "event": "Mundial 2020",
@@ -1853,19 +1764,10 @@
   },
   "daryl-gurney|gerwyn-price": {
     "w": [
-      1,
+      0,
       1
     ],
     "last": [
-      {
-        "date": "2021-01-03",
-        "event": "Mundial 2021",
-        "score": [
-          480152020100140180,
-          5
-        ],
-        "winner": "daryl-gurney"
-      },
       {
         "date": "2021-01-01",
         "event": "Mundial 2021",
@@ -2042,7 +1944,7 @@
   "dave-chisnall|gary-anderson": {
     "w": [
       0,
-      4
+      3
     ],
     "last": [
       {
@@ -2051,15 +1953,6 @@
         "score": [
           3,
           6
-        ],
-        "winner": "gary-anderson"
-      },
-      {
-        "date": "2019-01-03",
-        "event": "Mundial 2019",
-        "score": [
-          2,
-          53
         ],
         "winner": "gary-anderson"
       },
@@ -2119,19 +2012,10 @@
   },
   "dave-chisnall|luke-humphries": {
     "w": [
-      1,
+      0,
       1
     ],
     "last": [
-      {
-        "date": "2024-01-03",
-        "event": "Mundial 2024",
-        "score": [
-          19011,
-          5
-        ],
-        "winner": "dave-chisnall"
-      },
       {
         "date": "2024-01-01",
         "event": "Mundial 2024",
@@ -2145,19 +2029,10 @@
   },
   "dave-chisnall|michael-van-gerwen": {
     "w": [
-      2,
+      1,
       0
     ],
     "last": [
-      {
-        "date": "2021-01-03",
-        "event": "Mundial 2021",
-        "score": [
-          52,
-          0
-        ],
-        "winner": "dave-chisnall"
-      },
       {
         "date": "2021-01-01",
         "event": "Mundial 2021",
@@ -2307,19 +2182,10 @@
   },
   "dirk-van-duijvenbode|gary-anderson": {
     "w": [
-      1,
+      0,
       1
     ],
     "last": [
-      {
-        "date": "2021-01-03",
-        "event": "Mundial 2021",
-        "score": [
-          13,
-          5
-        ],
-        "winner": "dirk-van-duijvenbode"
-      },
       {
         "date": "2021-01-01",
         "event": "Mundial 2021",
@@ -2529,19 +2395,10 @@
   },
   "gabriel-clemens|gerwyn-price": {
     "w": [
-      2,
+      1,
       0
     ],
     "last": [
-      {
-        "date": "2023-01-03",
-        "event": "Mundial 2023",
-        "score": [
-          52,
-          1
-        ],
-        "winner": "gabriel-clemens"
-      },
       {
         "date": "2023-01-01",
         "event": "Mundial 2023",
@@ -2686,23 +2543,6 @@
           0
         ],
         "winner": "gabriel-clemens"
-      }
-    ]
-  },
-  "gary-anderson|gerwyn-price": {
-    "w": [
-      0,
-      1
-    ],
-    "last": [
-      {
-        "date": "2021-01-03",
-        "event": "Mundial 2021",
-        "score": [
-          3,
-          71
-        ],
-        "winner": "gerwyn-price"
       }
     ]
   },
@@ -2879,19 +2719,10 @@
   },
   "gary-anderson|michael-van-gerwen": {
     "w": [
-      3,
+      1,
       1
     ],
     "last": [
-      {
-        "date": "2026-01-03",
-        "event": "Mundial 2026",
-        "score": [
-          48,
-          1
-        ],
-        "winner": "gary-anderson"
-      },
       {
         "date": "2019-01-02",
         "event": "Mundial 2019",
@@ -2900,15 +2731,6 @@
           6
         ],
         "winner": "michael-van-gerwen"
-      },
-      {
-        "date": "2017-01-03",
-        "event": "Mundial 2017",
-        "score": [
-          314,
-          7
-        ],
-        "winner": "gary-anderson"
       },
       {
         "date": "2015-01-02",
@@ -3138,18 +2960,9 @@
   "gerwyn-price|michael-smith": {
     "w": [
       0,
-      2
+      1
     ],
     "last": [
-      {
-        "date": "2022-01-03",
-        "event": "Mundial 2022",
-        "score": [
-          4,
-          52
-        ],
-        "winner": "michael-smith"
-      },
       {
         "date": "2022-01-01",
         "event": "Mundial 2022",
@@ -3291,19 +3104,10 @@
   },
   "gian-van-veen|luke-littler": {
     "w": [
-      1,
+      0,
       1
     ],
     "last": [
-      {
-        "date": "2026-01-03",
-        "event": "Mundial 2026",
-        "score": [
-          11,
-          7
-        ],
-        "winner": "gian-van-veen"
-      },
       {
         "date": "2026-01-03",
         "event": "Mundial 2026",
@@ -3499,23 +3303,6 @@
           3
         ],
         "winner": "michael-van-gerwen"
-      }
-    ]
-  },
-  "james-hurrell|ryan-searle": {
-    "w": [
-      0,
-      1
-    ],
-    "last": [
-      {
-        "date": "2026-01-03",
-        "event": "Mundial 2026",
-        "score": [
-          0,
-          44
-        ],
-        "winner": "ryan-searle"
       }
     ]
   },
@@ -4293,23 +4080,6 @@
       }
     ]
   },
-  "josh-rock|justin-hood": {
-    "w": [
-      1,
-      0
-    ],
-    "last": [
-      {
-        "date": "2026-01-03",
-        "event": "Mundial 2026",
-        "score": [
-          9011,
-          4
-        ],
-        "winner": "josh-rock"
-      }
-    ]
-  },
   "josh-rock|nathan-aspinall": {
     "w": [
       1,
@@ -4441,23 +4211,6 @@
         "score": [
           4,
           3
-        ],
-        "winner": "kevin-doets"
-      }
-    ]
-  },
-  "kevin-doets|luke-humphries": {
-    "w": [
-      1,
-      0
-    ],
-    "last": [
-      {
-        "date": "2026-01-03",
-        "event": "Mundial 2026",
-        "score": [
-          16,
-          4
         ],
         "winner": "kevin-doets"
       }
@@ -4625,23 +4378,6 @@
       }
     ]
   },
-  "krzysztof-ratajski|luke-woodhouse": {
-    "w": [
-      1,
-      0
-    ],
-    "last": [
-      {
-        "date": "2026-01-03",
-        "event": "Mundial 2026",
-        "score": [
-          43,
-          2
-        ],
-        "winner": "krzysztof-ratajski"
-      }
-    ]
-  },
   "krzysztof-ratajski|nathan-aspinall": {
     "w": [
       0,
@@ -4688,18 +4424,9 @@
   "krzysztof-ratajski|stephen-bunting": {
     "w": [
       0,
-      2
+      1
     ],
     "last": [
-      {
-        "date": "2021-01-03",
-        "event": "Mundial 2021",
-        "score": [
-          3,
-          54
-        ],
-        "winner": "stephen-bunting"
-      },
       {
         "date": "2021-01-01",
         "event": "Mundial 2021",
@@ -4730,19 +4457,10 @@
   },
   "luke-humphries|luke-littler": {
     "w": [
-      2,
+      1,
       0
     ],
     "last": [
-      {
-        "date": "2024-01-03",
-        "event": "Mundial 2024",
-        "score": [
-          71,
-          4
-        ],
-        "winner": "luke-humphries"
-      },
       {
         "date": "2024-01-03",
         "event": "Mundial 2024",
@@ -4757,18 +4475,9 @@
   "luke-humphries|michael-smith": {
     "w": [
       0,
-      2
+      1
     ],
     "last": [
-      {
-        "date": "2019-01-03",
-        "event": "Mundial 2019",
-        "score": [
-          1,
-          54
-        ],
-        "winner": "michael-smith"
-      },
       {
         "date": "2019-01-01",
         "event": "Mundial 2019",
@@ -4783,7 +4492,7 @@
   "luke-humphries|peter-wright": {
     "w": [
       0,
-      3
+      2
     ],
     "last": [
       {
@@ -4792,15 +4501,6 @@
         "score": [
           1,
           4
-        ],
-        "winner": "peter-wright"
-      },
-      {
-        "date": "2020-01-03",
-        "event": "Mundial 2020",
-        "score": [
-          3,
-          54
         ],
         "winner": "peter-wright"
       },
@@ -4912,18 +4612,9 @@
   "luke-littler|michael-van-gerwen": {
     "w": [
       1,
-      1
+      0
     ],
     "last": [
-      {
-        "date": "2025-01-03",
-        "event": "Mundial 2025",
-        "score": [
-          7,
-          31
-        ],
-        "winner": "michael-van-gerwen"
-      },
       {
         "date": "2025-01-03",
         "event": "Mundial 2025",
@@ -4938,18 +4629,9 @@
   "luke-littler|nathan-aspinall": {
     "w": [
       1,
-      1
+      0
     ],
     "last": [
-      {
-        "date": "2025-01-03",
-        "event": "Mundial 2025",
-        "score": [
-          5,
-          23
-        ],
-        "winner": "nathan-aspinall"
-      },
       {
         "date": "2025-01-01",
         "event": "Mundial 2025",
@@ -4981,18 +4663,9 @@
   "luke-littler|rob-cross": {
     "w": [
       1,
-      1
+      0
     ],
     "last": [
-      {
-        "date": "2026-01-03",
-        "event": "Mundial 2026",
-        "score": [
-          4,
-          22
-        ],
-        "winner": "rob-cross"
-      },
       {
         "date": "2024-01-02",
         "event": "Mundial 2024",
@@ -5336,32 +5009,6 @@
       }
     ]
   },
-  "michael-smith|michael-van-gerwen": {
-    "w": [
-      1,
-      1
-    ],
-    "last": [
-      {
-        "date": "2023-01-03",
-        "event": "Mundial 2023",
-        "score": [
-          7,
-          41
-        ],
-        "winner": "michael-van-gerwen"
-      },
-      {
-        "date": "2019-01-03",
-        "event": "Mundial 2019",
-        "score": [
-          31,
-          7
-        ],
-        "winner": "michael-smith"
-      }
-    ]
-  },
   "michael-smith|nathan-aspinall": {
     "w": [
       1,
@@ -5393,23 +5040,6 @@
           3
         ],
         "winner": "niels-zonneveld"
-      }
-    ]
-  },
-  "michael-smith|peter-wright": {
-    "w": [
-      0,
-      1
-    ],
-    "last": [
-      {
-        "date": "2022-01-03",
-        "event": "Mundial 2022",
-        "score": [
-          5,
-          71
-        ],
-        "winner": "peter-wright"
       }
     ]
   },
@@ -5476,18 +5106,9 @@
   "michael-smith|stephen-bunting": {
     "w": [
       1,
-      1
+      0
     ],
     "last": [
-      {
-        "date": "2023-01-03",
-        "event": "Mundial 2023",
-        "score": [
-          5,
-          33
-        ],
-        "winner": "stephen-bunting"
-      },
       {
         "date": "2023-01-01",
         "event": "Mundial 2023",
@@ -5535,28 +5156,10 @@
   },
   "michael-van-gerwen|peter-wright": {
     "w": [
-      2,
-      1
+      1,
+      0
     ],
     "last": [
-      {
-        "date": "2020-01-03",
-        "event": "Mundial 2020",
-        "score": [
-          3,
-          71
-        ],
-        "winner": "peter-wright"
-      },
-      {
-        "date": "2014-01-03",
-        "event": "Mundial 2014",
-        "score": [
-          714,
-          4
-        ],
-        "winner": "michael-van-gerwen"
-      },
       {
         "date": "2009-12-16",
         "event": "Mundial 2010",
@@ -5657,18 +5260,9 @@
   "michael-van-gerwen|ryan-joyce": {
     "w": [
       1,
-      1
+      0
     ],
     "last": [
-      {
-        "date": "2019-01-03",
-        "event": "Mundial 2019",
-        "score": [
-          5,
-          12
-        ],
-        "winner": "ryan-joyce"
-      },
       {
         "date": "2019-01-01",
         "event": "Mundial 2019",
@@ -5683,18 +5277,9 @@
   "michael-van-gerwen|scott-williams": {
     "w": [
       0,
-      2
+      1
     ],
     "last": [
-      {
-        "date": "2024-01-03",
-        "event": "Mundial 2024",
-        "score": [
-          3,
-          54
-        ],
-        "winner": "scott-williams"
-      },
       {
         "date": "2024-01-01",
         "event": "Mundial 2024",
@@ -5990,18 +5575,9 @@
   "peter-wright|stephen-bunting": {
     "w": [
       0,
-      2
+      1
     ],
     "last": [
-      {
-        "date": "2025-01-03",
-        "event": "Mundial 2025",
-        "score": [
-          2,
-          52
-        ],
-        "winner": "stephen-bunting"
-      },
       {
         "date": "2025-01-01",
         "event": "Mundial 2025",
