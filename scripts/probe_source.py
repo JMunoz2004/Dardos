@@ -23,7 +23,11 @@ for url in sys.argv[1:]:
         print("RAW len", len(html))
         print(html[:1500])
         print("-- BRACKETS", re.findall(r"\{\{\s*([^|}]*Bracket[^|}]*)", html)[:10])
-        print("-- LINKS", sorted(set(re.findall(r"\[\[(20\d\d [^\]|#]+)", html)))[:150])
+        for l in sorted(set(re.findall(r"\[\[(20\d\d [^\]|#]+)", html))):
+            print("   LINK", l)
+        i = html.find("RD1-team01")
+        if i > 0:
+            print("-- SAMPLE", html[i - 200:i + 600])
         print("-- DATES", re.findall(r"\|\s*dates?\s*=\s*([^\n]*)", html)[:3])
         continue
     soup = BeautifulSoup(html, "lxml")
