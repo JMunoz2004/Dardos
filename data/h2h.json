@@ -1,4 +1,200 @@
 {
+  "andrew-gilding|gerwyn-price": {
+    "w": [
+      1,
+      0
+    ],
+    "last": [
+      {
+        "date": "2015-12-16",
+        "event": "Mundial 2016",
+        "score": [
+          3,
+          0
+        ],
+        "winner": "andrew-gilding"
+      }
+    ]
+  },
+  "brendan-dolan|christian-kist": {
+    "w": [
+      1,
+      0
+    ],
+    "last": [
+      {
+        "date": "2016-12-16",
+        "event": "Mundial 2017",
+        "score": [
+          3,
+          1
+        ],
+        "winner": "brendan-dolan"
+      }
+    ]
+  },
+  "brendan-dolan|gary-anderson": {
+    "w": [
+      0,
+      1
+    ],
+    "last": [
+      {
+        "date": "2019-12-16",
+        "event": "Mundial 2020",
+        "score": [
+          0,
+          3
+        ],
+        "winner": "gary-anderson"
+      }
+    ]
+  },
+  "brendan-dolan|james-wade": {
+    "w": [
+      0,
+      1
+    ],
+    "last": [
+      {
+        "date": "2008-12-16",
+        "event": "Mundial 2009",
+        "score": [
+          0,
+          3
+        ],
+        "winner": "james-wade"
+      }
+    ]
+  },
+  "brendan-dolan|joe-cullen": {
+    "w": [
+      1,
+      0
+    ],
+    "last": [
+      {
+        "date": "2018-12-16",
+        "event": "Mundial 2019",
+        "score": [
+          3,
+          0
+        ],
+        "winner": "brendan-dolan"
+      }
+    ]
+  },
+  "brendan-dolan|kim-huybrechts": {
+    "w": [
+      0,
+      1
+    ],
+    "last": [
+      {
+        "date": "2011-12-16",
+        "event": "Mundial 2012",
+        "score": [
+          0,
+          3
+        ],
+        "winner": "kim-huybrechts"
+      }
+    ]
+  },
+  "brendan-dolan|nathan-aspinall": {
+    "w": [
+      1,
+      1
+    ],
+    "last": [
+      {
+        "date": "2019-01-03",
+        "event": "Mundial 2019",
+        "score": [
+          19011,
+          5
+        ],
+        "winner": "brendan-dolan"
+      },
+      {
+        "date": "2019-01-01",
+        "event": "Mundial 2019",
+        "score": [
+          1,
+          5
+        ],
+        "winner": "nathan-aspinall"
+      }
+    ]
+  },
+  "brendan-dolan|nitin-kumar": {
+    "w": [
+      1,
+      0
+    ],
+    "last": [
+      {
+        "date": "2019-12-16",
+        "event": "Mundial 2020",
+        "score": [
+          3,
+          0
+        ],
+        "winner": "brendan-dolan"
+      }
+    ]
+  },
+  "callan-rydz|danny-noppert": {
+    "w": [
+      0,
+      1
+    ],
+    "last": [
+      {
+        "date": "2019-12-16",
+        "event": "Mundial 2020",
+        "score": [
+          2,
+          3
+        ],
+        "winner": "danny-noppert"
+      }
+    ]
+  },
+  "chris-dobey|fallon-sherrock": {
+    "w": [
+      1,
+      0
+    ],
+    "last": [
+      {
+        "date": "2019-12-28",
+        "event": "Mundial 2020",
+        "score": [
+          4,
+          2
+        ],
+        "winner": "chris-dobey"
+      }
+    ]
+  },
+  "chris-dobey|gary-anderson": {
+    "w": [
+      0,
+      1
+    ],
+    "last": [
+      {
+        "date": "2018-12-20",
+        "event": "Mundial 2019",
+        "score": [
+          3,
+          4
+        ],
+        "winner": "gary-anderson"
+      }
+    ]
+  },
   "christian-kist|luke-littler": {
     "w": [
       0,
@@ -13,6 +209,545 @@
           3
         ],
         "winner": "luke-littler"
+      }
+    ]
+  },
+  "christian-kist|michael-van-gerwen": {
+    "w": [
+      0,
+      1
+    ],
+    "last": [
+      {
+        "date": "2017-12-16",
+        "event": "Mundial 2018",
+        "score": [
+          1,
+          3
+        ],
+        "winner": "michael-van-gerwen"
+      }
+    ]
+  },
+  "cristo-reyes|rob-cross": {
+    "w": [
+      0,
+      1
+    ],
+    "last": [
+      {
+        "date": "2018-12-20",
+        "event": "Mundial 2019",
+        "score": [
+          0,
+          4
+        ],
+        "winner": "rob-cross"
+      }
+    ]
+  },
+  "daniel-larsson|kim-huybrechts": {
+    "w": [
+      0,
+      1
+    ],
+    "last": [
+      {
+        "date": "2018-12-16",
+        "event": "Mundial 2019",
+        "score": [
+          0,
+          3
+        ],
+        "winner": "kim-huybrechts"
+      }
+    ]
+  },
+  "danny-noppert|kim-huybrechts": {
+    "w": [
+      0,
+      1
+    ],
+    "last": [
+      {
+        "date": "2019-12-28",
+        "event": "Mundial 2020",
+        "score": [
+          2,
+          4
+        ],
+        "winner": "kim-huybrechts"
+      }
+    ]
+  },
+  "danny-noppert|max-hopp": {
+    "w": [
+      0,
+      1
+    ],
+    "last": [
+      {
+        "date": "2018-12-16",
+        "event": "Mundial 2019",
+        "score": [
+          0,
+          3
+        ],
+        "winner": "max-hopp"
+      }
+    ]
+  },
+  "darius-labanauskas|ian-white": {
+    "w": [
+      1,
+      0
+    ],
+    "last": [
+      {
+        "date": "2019-12-16",
+        "event": "Mundial 2020",
+        "score": [
+          3,
+          1
+        ],
+        "winner": "darius-labanauskas"
+      }
+    ]
+  },
+  "darius-labanauskas|max-hopp": {
+    "w": [
+      1,
+      0
+    ],
+    "last": [
+      {
+        "date": "2019-12-28",
+        "event": "Mundial 2020",
+        "score": [
+          4,
+          2
+        ],
+        "winner": "darius-labanauskas"
+      }
+    ]
+  },
+  "darius-labanauskas|michael-van-gerwen": {
+    "w": [
+      1,
+      1
+    ],
+    "last": [
+      {
+        "date": "2020-01-03",
+        "event": "Mundial 2020",
+        "score": [
+          22,
+          5
+        ],
+        "winner": "darius-labanauskas"
+      },
+      {
+        "date": "2020-01-01",
+        "event": "Mundial 2020",
+        "score": [
+          2,
+          5
+        ],
+        "winner": "michael-van-gerwen"
+      }
+    ]
+  },
+  "darius-labanauskas|raymond-van-barneveld": {
+    "w": [
+      1,
+      0
+    ],
+    "last": [
+      {
+        "date": "2018-12-16",
+        "event": "Mundial 2019",
+        "score": [
+          3,
+          2
+        ],
+        "winner": "darius-labanauskas"
+      }
+    ]
+  },
+  "daryl-gurney|jermaine-wattimena": {
+    "w": [
+      1,
+      0
+    ],
+    "last": [
+      {
+        "date": "2016-12-16",
+        "event": "Mundial 2017",
+        "score": [
+          3,
+          1
+        ],
+        "winner": "daryl-gurney"
+      }
+    ]
+  },
+  "daryl-gurney|michael-van-gerwen": {
+    "w": [
+      0,
+      1
+    ],
+    "last": [
+      {
+        "date": "2017-01-01",
+        "event": "Mundial 2017",
+        "score": [
+          1,
+          5
+        ],
+        "winner": "michael-van-gerwen"
+      }
+    ]
+  },
+  "daryl-gurney|ross-smith": {
+    "w": [
+      1,
+      0
+    ],
+    "last": [
+      {
+        "date": "2018-12-16",
+        "event": "Mundial 2019",
+        "score": [
+          3,
+          0
+        ],
+        "winner": "daryl-gurney"
+      }
+    ]
+  },
+  "dave-chisnall|gary-anderson": {
+    "w": [
+      0,
+      3
+    ],
+    "last": [
+      {
+        "date": "2019-01-03",
+        "event": "Mundial 2019",
+        "score": [
+          2,
+          53
+        ],
+        "winner": "gary-anderson"
+      },
+      {
+        "date": "2019-01-01",
+        "event": "Mundial 2019",
+        "score": [
+          2,
+          5
+        ],
+        "winner": "gary-anderson"
+      },
+      {
+        "date": "2017-01-01",
+        "event": "Mundial 2017",
+        "score": [
+          3,
+          5
+        ],
+        "winner": "gary-anderson"
+      }
+    ]
+  },
+  "dave-chisnall|jeffrey-de-zwaan": {
+    "w": [
+      0,
+      1
+    ],
+    "last": [
+      {
+        "date": "2019-12-28",
+        "event": "Mundial 2020",
+        "score": [
+          3,
+          4
+        ],
+        "winner": "jeffrey-de-zwaan"
+      }
+    ]
+  },
+  "dave-chisnall|kim-huybrechts": {
+    "w": [
+      1,
+      0
+    ],
+    "last": [
+      {
+        "date": "2018-12-20",
+        "event": "Mundial 2019",
+        "score": [
+          4,
+          0
+        ],
+        "winner": "dave-chisnall"
+      }
+    ]
+  },
+  "dirk-van-duijvenbode|raymond-van-barneveld": {
+    "w": [
+      0,
+      1
+    ],
+    "last": [
+      {
+        "date": "2015-12-16",
+        "event": "Mundial 2016",
+        "score": [
+          0,
+          3
+        ],
+        "winner": "raymond-van-barneveld"
+      }
+    ]
+  },
+  "fallon-sherrock|mensur-suljovic": {
+    "w": [
+      1,
+      0
+    ],
+    "last": [
+      {
+        "date": "2019-12-16",
+        "event": "Mundial 2020",
+        "score": [
+          3,
+          1
+        ],
+        "winner": "fallon-sherrock"
+      }
+    ]
+  },
+  "gary-anderson|james-wade": {
+    "w": [
+      1,
+      0
+    ],
+    "last": [
+      {
+        "date": "2016-01-01",
+        "event": "Mundial 2016",
+        "score": [
+          5,
+          1
+        ],
+        "winner": "gary-anderson"
+      }
+    ]
+  },
+  "gary-anderson|jermaine-wattimena": {
+    "w": [
+      1,
+      0
+    ],
+    "last": [
+      {
+        "date": "2018-12-20",
+        "event": "Mundial 2019",
+        "score": [
+          4,
+          3
+        ],
+        "winner": "gary-anderson"
+      }
+    ]
+  },
+  "gary-anderson|michael-van-gerwen": {
+    "w": [
+      2,
+      1
+    ],
+    "last": [
+      {
+        "date": "2019-01-02",
+        "event": "Mundial 2019",
+        "score": [
+          1,
+          6
+        ],
+        "winner": "michael-van-gerwen"
+      },
+      {
+        "date": "2017-01-03",
+        "event": "Mundial 2017",
+        "score": [
+          314,
+          7
+        ],
+        "winner": "gary-anderson"
+      },
+      {
+        "date": "2015-01-02",
+        "event": "Mundial 2015",
+        "score": [
+          6,
+          3
+        ],
+        "winner": "gary-anderson"
+      }
+    ]
+  },
+  "gary-anderson|nathan-aspinall": {
+    "w": [
+      0,
+      1
+    ],
+    "last": [
+      {
+        "date": "2019-12-28",
+        "event": "Mundial 2020",
+        "score": [
+          2,
+          4
+        ],
+        "winner": "nathan-aspinall"
+      }
+    ]
+  },
+  "gary-anderson|peter-wright": {
+    "w": [
+      2,
+      0
+    ],
+    "last": [
+      {
+        "date": "2017-01-02",
+        "event": "Mundial 2017",
+        "score": [
+          6,
+          3
+        ],
+        "winner": "gary-anderson"
+      },
+      {
+        "date": "2015-01-01",
+        "event": "Mundial 2015",
+        "score": [
+          5,
+          1
+        ],
+        "winner": "gary-anderson"
+      }
+    ]
+  },
+  "gary-anderson|raymond-van-barneveld": {
+    "w": [
+      1,
+      0
+    ],
+    "last": [
+      {
+        "date": "2011-01-01",
+        "event": "Mundial 2011",
+        "score": [
+          5,
+          1
+        ],
+        "winner": "gary-anderson"
+      }
+    ]
+  },
+  "gary-anderson|ryan-searle": {
+    "w": [
+      1,
+      0
+    ],
+    "last": [
+      {
+        "date": "2019-12-28",
+        "event": "Mundial 2020",
+        "score": [
+          4,
+          3
+        ],
+        "winner": "gary-anderson"
+      }
+    ]
+  },
+  "gerwyn-price|jonny-clayton": {
+    "w": [
+      0,
+      1
+    ],
+    "last": [
+      {
+        "date": "2016-12-16",
+        "event": "Mundial 2017",
+        "score": [
+          1,
+          3
+        ],
+        "winner": "jonny-clayton"
+      }
+    ]
+  },
+  "gerwyn-price|nathan-aspinall": {
+    "w": [
+      0,
+      1
+    ],
+    "last": [
+      {
+        "date": "2018-12-16",
+        "event": "Mundial 2019",
+        "score": [
+          2,
+          3
+        ],
+        "winner": "nathan-aspinall"
+      }
+    ]
+  },
+  "gerwyn-price|peter-wright": {
+    "w": [
+      0,
+      2
+    ],
+    "last": [
+      {
+        "date": "2020-01-02",
+        "event": "Mundial 2020",
+        "score": [
+          3,
+          6
+        ],
+        "winner": "peter-wright"
+      },
+      {
+        "date": "2014-12-16",
+        "event": "Mundial 2015",
+        "score": [
+          0,
+          3
+        ],
+        "winner": "peter-wright"
+      }
+    ]
+  },
+  "gerwyn-price|william-o-connor": {
+    "w": [
+      1,
+      0
+    ],
+    "last": [
+      {
+        "date": "2019-12-16",
+        "event": "Mundial 2020",
+        "score": [
+          3,
+          2
+        ],
+        "winner": "gerwyn-price"
       }
     ]
   },
@@ -33,6 +768,346 @@
       }
     ]
   },
+  "james-wade|michael-van-gerwen": {
+    "w": [
+      0,
+      1
+    ],
+    "last": [
+      {
+        "date": "2013-01-02",
+        "event": "Mundial 2013",
+        "score": [
+          4,
+          6
+        ],
+        "winner": "michael-van-gerwen"
+      }
+    ]
+  },
+  "james-wade|peter-wright": {
+    "w": [
+      0,
+      1
+    ],
+    "last": [
+      {
+        "date": "2017-01-01",
+        "event": "Mundial 2017",
+        "score": [
+          3,
+          5
+        ],
+        "winner": "peter-wright"
+      }
+    ]
+  },
+  "james-wade|raymond-van-barneveld": {
+    "w": [
+      0,
+      1
+    ],
+    "last": [
+      {
+        "date": "2009-01-02",
+        "event": "Mundial 2009",
+        "score": [
+          4,
+          6
+        ],
+        "winner": "raymond-van-barneveld"
+      }
+    ]
+  },
+  "james-wade|ritchie-edhouse": {
+    "w": [
+      1,
+      0
+    ],
+    "last": [
+      {
+        "date": "2019-12-16",
+        "event": "Mundial 2020",
+        "score": [
+          3,
+          0
+        ],
+        "winner": "james-wade"
+      }
+    ]
+  },
+  "james-wade|ryan-joyce": {
+    "w": [
+      0,
+      1
+    ],
+    "last": [
+      {
+        "date": "2018-12-20",
+        "event": "Mundial 2019",
+        "score": [
+          3,
+          4
+        ],
+        "winner": "ryan-joyce"
+      }
+    ]
+  },
+  "jeffrey-de-zwaan|michael-smith": {
+    "w": [
+      0,
+      1
+    ],
+    "last": [
+      {
+        "date": "2015-12-16",
+        "event": "Mundial 2016",
+        "score": [
+          2,
+          3
+        ],
+        "winner": "michael-smith"
+      }
+    ]
+  },
+  "jeffrey-de-zwaan|nitin-kumar": {
+    "w": [
+      1,
+      0
+    ],
+    "last": [
+      {
+        "date": "2018-12-16",
+        "event": "Mundial 2019",
+        "score": [
+          3,
+          0
+        ],
+        "winner": "jeffrey-de-zwaan"
+      }
+    ]
+  },
+  "jeffrey-de-zwaan|peter-wright": {
+    "w": [
+      0,
+      1
+    ],
+    "last": [
+      {
+        "date": "2019-12-28",
+        "event": "Mundial 2020",
+        "score": [
+          3,
+          4
+        ],
+        "winner": "peter-wright"
+      }
+    ]
+  },
+  "jeffrey-de-zwaan|rob-cross": {
+    "w": [
+      0,
+      1
+    ],
+    "last": [
+      {
+        "date": "2018-12-16",
+        "event": "Mundial 2019",
+        "score": [
+          1,
+          3
+        ],
+        "winner": "rob-cross"
+      }
+    ]
+  },
+  "jermaine-wattimena|joe-cullen": {
+    "w": [
+      1,
+      0
+    ],
+    "last": [
+      {
+        "date": "2017-12-16",
+        "event": "Mundial 2018",
+        "score": [
+          3,
+          2
+        ],
+        "winner": "jermaine-wattimena"
+      }
+    ]
+  },
+  "jermaine-wattimena|luke-humphries": {
+    "w": [
+      0,
+      1
+    ],
+    "last": [
+      {
+        "date": "2019-12-16",
+        "event": "Mundial 2020",
+        "score": [
+          2,
+          3
+        ],
+        "winner": "luke-humphries"
+      }
+    ]
+  },
+  "jermaine-wattimena|mensur-suljovic": {
+    "w": [
+      0,
+      1
+    ],
+    "last": [
+      {
+        "date": "2015-12-16",
+        "event": "Mundial 2016",
+        "score": [
+          1,
+          3
+        ],
+        "winner": "mensur-suljovic"
+      }
+    ]
+  },
+  "jim-long|mickey-mansell": {
+    "w": [
+      1,
+      0
+    ],
+    "last": [
+      {
+        "date": "2018-12-16",
+        "event": "Mundial 2019",
+        "score": [
+          3,
+          1
+        ],
+        "winner": "jim-long"
+      }
+    ]
+  },
+  "joe-cullen|michael-van-gerwen": {
+    "w": [
+      0,
+      1
+    ],
+    "last": [
+      {
+        "date": "2014-12-16",
+        "event": "Mundial 2015",
+        "score": [
+          1,
+          3
+        ],
+        "winner": "michael-van-gerwen"
+      }
+    ]
+  },
+  "joe-cullen|peter-wright": {
+    "w": [
+      0,
+      1
+    ],
+    "last": [
+      {
+        "date": "2013-12-16",
+        "event": "Mundial 2014",
+        "score": [
+          0,
+          3
+        ],
+        "winner": "peter-wright"
+      }
+    ]
+  },
+  "jonny-clayton|stephen-bunting": {
+    "w": [
+      0,
+      1
+    ],
+    "last": [
+      {
+        "date": "2019-12-28",
+        "event": "Mundial 2020",
+        "score": [
+          0,
+          4
+        ],
+        "winner": "stephen-bunting"
+      }
+    ]
+  },
+  "kim-huybrechts|luke-humphries": {
+    "w": [
+      0,
+      1
+    ],
+    "last": [
+      {
+        "date": "2019-12-28",
+        "event": "Mundial 2020",
+        "score": [
+          1,
+          4
+        ],
+        "winner": "luke-humphries"
+      }
+    ]
+  },
+  "kim-huybrechts|mickey-mansell": {
+    "w": [
+      1,
+      0
+    ],
+    "last": [
+      {
+        "date": "2014-12-16",
+        "event": "Mundial 2015",
+        "score": [
+          3,
+          0
+        ],
+        "winner": "kim-huybrechts"
+      }
+    ]
+  },
+  "kim-huybrechts|rob-cross": {
+    "w": [
+      1,
+      0
+    ],
+    "last": [
+      {
+        "date": "2019-12-16",
+        "event": "Mundial 2020",
+        "score": [
+          3,
+          0
+        ],
+        "winner": "kim-huybrechts"
+      }
+    ]
+  },
+  "krzysztof-ratajski|nathan-aspinall": {
+    "w": [
+      0,
+      1
+    ],
+    "last": [
+      {
+        "date": "2019-12-28",
+        "event": "Mundial 2020",
+        "score": [
+          3,
+          4
+        ],
+        "winner": "nathan-aspinall"
+      }
+    ]
+  },
   "luke-humphries|luke-littler": {
     "w": [
       1,
@@ -45,6 +1120,92 @@
         "score": [
           7,
           4
+        ],
+        "winner": "luke-humphries"
+      }
+    ]
+  },
+  "luke-humphries|michael-smith": {
+    "w": [
+      0,
+      2
+    ],
+    "last": [
+      {
+        "date": "2019-01-03",
+        "event": "Mundial 2019",
+        "score": [
+          1,
+          54
+        ],
+        "winner": "michael-smith"
+      },
+      {
+        "date": "2019-01-01",
+        "event": "Mundial 2019",
+        "score": [
+          1,
+          5
+        ],
+        "winner": "michael-smith"
+      }
+    ]
+  },
+  "luke-humphries|peter-wright": {
+    "w": [
+      0,
+      2
+    ],
+    "last": [
+      {
+        "date": "2020-01-03",
+        "event": "Mundial 2020",
+        "score": [
+          3,
+          54
+        ],
+        "winner": "peter-wright"
+      },
+      {
+        "date": "2020-01-01",
+        "event": "Mundial 2020",
+        "score": [
+          3,
+          5
+        ],
+        "winner": "peter-wright"
+      }
+    ]
+  },
+  "luke-humphries|rob-cross": {
+    "w": [
+      1,
+      0
+    ],
+    "last": [
+      {
+        "date": "2018-12-20",
+        "event": "Mundial 2019",
+        "score": [
+          4,
+          2
+        ],
+        "winner": "luke-humphries"
+      }
+    ]
+  },
+  "luke-humphries|stephen-bunting": {
+    "w": [
+      1,
+      0
+    ],
+    "last": [
+      {
+        "date": "2018-12-16",
+        "event": "Mundial 2019",
+        "score": [
+          3,
+          1
         ],
         "winner": "luke-humphries"
       }
@@ -64,6 +1225,374 @@
           3
         ],
         "winner": "luke-littler"
+      }
+    ]
+  },
+  "luke-woodhouse|michael-smith": {
+    "w": [
+      1,
+      0
+    ],
+    "last": [
+      {
+        "date": "2019-12-16",
+        "event": "Mundial 2020",
+        "score": [
+          3,
+          1
+        ],
+        "winner": "luke-woodhouse"
+      }
+    ]
+  },
+  "max-hopp|michael-van-gerwen": {
+    "w": [
+      0,
+      1
+    ],
+    "last": [
+      {
+        "date": "2018-12-20",
+        "event": "Mundial 2019",
+        "score": [
+          1,
+          4
+        ],
+        "winner": "michael-van-gerwen"
+      }
+    ]
+  },
+  "mensur-suljovic|michael-smith": {
+    "w": [
+      0,
+      1
+    ],
+    "last": [
+      {
+        "date": "2014-12-16",
+        "event": "Mundial 2015",
+        "score": [
+          1,
+          3
+        ],
+        "winner": "michael-smith"
+      }
+    ]
+  },
+  "mensur-suljovic|michael-van-gerwen": {
+    "w": [
+      1,
+      0
+    ],
+    "last": [
+      {
+        "date": "2010-12-16",
+        "event": "Mundial 2011",
+        "score": [
+          3,
+          1
+        ],
+        "winner": "mensur-suljovic"
+      }
+    ]
+  },
+  "mensur-suljovic|ryan-searle": {
+    "w": [
+      0,
+      1
+    ],
+    "last": [
+      {
+        "date": "2018-12-16",
+        "event": "Mundial 2019",
+        "score": [
+          1,
+          3
+        ],
+        "winner": "ryan-searle"
+      }
+    ]
+  },
+  "michael-smith|michael-van-gerwen": {
+    "w": [
+      1,
+      0
+    ],
+    "last": [
+      {
+        "date": "2019-01-03",
+        "event": "Mundial 2019",
+        "score": [
+          31,
+          7
+        ],
+        "winner": "michael-smith"
+      }
+    ]
+  },
+  "michael-smith|nathan-aspinall": {
+    "w": [
+      1,
+      0
+    ],
+    "last": [
+      {
+        "date": "2019-01-02",
+        "event": "Mundial 2019",
+        "score": [
+          6,
+          3
+        ],
+        "winner": "michael-smith"
+      }
+    ]
+  },
+  "michael-smith|raymond-van-barneveld": {
+    "w": [
+      0,
+      2
+    ],
+    "last": [
+      {
+        "date": "2016-01-01",
+        "event": "Mundial 2016",
+        "score": [
+          4,
+          5
+        ],
+        "winner": "raymond-van-barneveld"
+      },
+      {
+        "date": "2012-12-16",
+        "event": "Mundial 2013",
+        "score": [
+          0,
+          3
+        ],
+        "winner": "raymond-van-barneveld"
+      }
+    ]
+  },
+  "michael-smith|ricky-evans": {
+    "w": [
+      1,
+      0
+    ],
+    "last": [
+      {
+        "date": "2016-12-16",
+        "event": "Mundial 2017",
+        "score": [
+          3,
+          2
+        ],
+        "winner": "michael-smith"
+      }
+    ]
+  },
+  "michael-smith|ryan-searle": {
+    "w": [
+      1,
+      0
+    ],
+    "last": [
+      {
+        "date": "2018-12-20",
+        "event": "Mundial 2019",
+        "score": [
+          4,
+          1
+        ],
+        "winner": "michael-smith"
+      }
+    ]
+  },
+  "michael-van-gerwen|nathan-aspinall": {
+    "w": [
+      1,
+      0
+    ],
+    "last": [
+      {
+        "date": "2020-01-02",
+        "event": "Mundial 2020",
+        "score": [
+          6,
+          3
+        ],
+        "winner": "michael-van-gerwen"
+      }
+    ]
+  },
+  "michael-van-gerwen|peter-wright": {
+    "w": [
+      2,
+      1
+    ],
+    "last": [
+      {
+        "date": "2020-01-03",
+        "event": "Mundial 2020",
+        "score": [
+          3,
+          71
+        ],
+        "winner": "peter-wright"
+      },
+      {
+        "date": "2014-01-03",
+        "event": "Mundial 2014",
+        "score": [
+          714,
+          4
+        ],
+        "winner": "michael-van-gerwen"
+      },
+      {
+        "date": "2009-12-16",
+        "event": "Mundial 2010",
+        "score": [
+          3,
+          1
+        ],
+        "winner": "michael-van-gerwen"
+      }
+    ]
+  },
+  "michael-van-gerwen|raymond-van-barneveld": {
+    "w": [
+      2,
+      0
+    ],
+    "last": [
+      {
+        "date": "2018-01-01",
+        "event": "Mundial 2018",
+        "score": [
+          5,
+          4
+        ],
+        "winner": "michael-van-gerwen"
+      },
+      {
+        "date": "2017-01-02",
+        "event": "Mundial 2017",
+        "score": [
+          6,
+          2
+        ],
+        "winner": "michael-van-gerwen"
+      }
+    ]
+  },
+  "michael-van-gerwen|ricky-evans": {
+    "w": [
+      1,
+      0
+    ],
+    "last": [
+      {
+        "date": "2019-12-28",
+        "event": "Mundial 2020",
+        "score": [
+          4,
+          0
+        ],
+        "winner": "michael-van-gerwen"
+      }
+    ]
+  },
+  "michael-van-gerwen|rob-cross": {
+    "w": [
+      0,
+      1
+    ],
+    "last": [
+      {
+        "date": "2018-01-02",
+        "event": "Mundial 2018",
+        "score": [
+          5,
+          6
+        ],
+        "winner": "rob-cross"
+      }
+    ]
+  },
+  "michael-van-gerwen|ryan-joyce": {
+    "w": [
+      1,
+      1
+    ],
+    "last": [
+      {
+        "date": "2019-01-03",
+        "event": "Mundial 2019",
+        "score": [
+          5,
+          12
+        ],
+        "winner": "ryan-joyce"
+      },
+      {
+        "date": "2019-01-01",
+        "event": "Mundial 2019",
+        "score": [
+          5,
+          1
+        ],
+        "winner": "michael-van-gerwen"
+      }
+    ]
+  },
+  "michael-van-gerwen|stephen-bunting": {
+    "w": [
+      1,
+      0
+    ],
+    "last": [
+      {
+        "date": "2019-12-28",
+        "event": "Mundial 2020",
+        "score": [
+          4,
+          0
+        ],
+        "winner": "michael-van-gerwen"
+      }
+    ]
+  },
+  "raymond-van-barneveld|stephen-bunting": {
+    "w": [
+      1,
+      0
+    ],
+    "last": [
+      {
+        "date": "2015-01-01",
+        "event": "Mundial 2015",
+        "score": [
+          5,
+          4
+        ],
+        "winner": "raymond-van-barneveld"
+      }
+    ]
+  },
+  "ryan-searle|william-o-connor": {
+    "w": [
+      1,
+      0
+    ],
+    "last": [
+      {
+        "date": "2018-12-20",
+        "event": "Mundial 2019",
+        "score": [
+          4,
+          1
+        ],
+        "winner": "ryan-searle"
       }
     ]
   }
