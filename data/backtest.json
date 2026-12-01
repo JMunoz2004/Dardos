@@ -1,290 +1,290 @@
 {
-  "generated_utc": "2026-12-01T00:40:28Z",
+  "generated_utc": "2026-12-01T01:26:23Z",
   "status": "ok",
   "note": "Menor Brier y log-loss = mejor. Acierto = % de partidos en que el favorito del modelo ganó.",
   "overall": {
     "with": {
-      "n": 1455,
-      "brier": 0.2256,
-      "logloss": 0.6483,
-      "accuracy": 0.6447
+      "n": 1486,
+      "brier": 0.2145,
+      "logloss": 0.6209,
+      "accuracy": 0.6595
     },
     "without": {
-      "n": 1455,
-      "brier": 0.2251,
-      "logloss": 0.6441,
-      "accuracy": 0.6742
+      "n": 1486,
+      "brier": 0.2136,
+      "logloss": 0.6168,
+      "accuracy": 0.6803
     }
   },
   "years": [
     {
       "year": 2009,
       "with": {
-        "n": 68,
-        "brier": 0.2499,
-        "logloss": 0.693,
-        "accuracy": 0.5882
+        "n": 70,
+        "brier": 0.2501,
+        "logloss": 0.6934,
+        "accuracy": 0.5714
       },
       "without": {
-        "n": 68,
+        "n": 70,
         "brier": 0.25,
         "logloss": 0.6931,
-        "accuracy": 0.6029
+        "accuracy": 0.5857
       }
     },
     {
       "year": 2010,
       "with": {
         "n": 70,
-        "brier": 0.2251,
-        "logloss": 0.6377,
+        "brier": 0.2259,
+        "logloss": 0.6433,
         "accuracy": 0.6
       },
       "without": {
         "n": 70,
-        "brier": 0.2245,
-        "logloss": 0.6334,
-        "accuracy": 0.7143
+        "brier": 0.2251,
+        "logloss": 0.6369,
+        "accuracy": 0.7
       }
     },
     {
       "year": 2011,
       "with": {
-        "n": 68,
-        "brier": 0.2701,
-        "logloss": 0.758,
-        "accuracy": 0.5588
+        "n": 70,
+        "brier": 0.2634,
+        "logloss": 0.7434,
+        "accuracy": 0.5714
       },
       "without": {
-        "n": 68,
-        "brier": 0.2693,
-        "logloss": 0.7569,
-        "accuracy": 0.6471
+        "n": 70,
+        "brier": 0.2624,
+        "logloss": 0.7415,
+        "accuracy": 0.6571
       }
     },
     {
       "year": 2012,
       "with": {
-        "n": 67,
-        "brier": 0.2305,
-        "logloss": 0.6601,
-        "accuracy": 0.6567
+        "n": 70,
+        "brier": 0.2261,
+        "logloss": 0.6483,
+        "accuracy": 0.6571
       },
       "without": {
-        "n": 67,
-        "brier": 0.2251,
-        "logloss": 0.6455,
-        "accuracy": 0.6716
+        "n": 70,
+        "brier": 0.222,
+        "logloss": 0.6372,
+        "accuracy": 0.6714
       }
     },
     {
       "year": 2013,
       "with": {
-        "n": 68,
-        "brier": 0.2019,
-        "logloss": 0.5903,
-        "accuracy": 0.6765
+        "n": 70,
+        "brier": 0.1952,
+        "logloss": 0.5746,
+        "accuracy": 0.6857
       },
       "without": {
-        "n": 68,
-        "brier": 0.1953,
-        "logloss": 0.5734,
-        "accuracy": 0.7647
+        "n": 70,
+        "brier": 0.1888,
+        "logloss": 0.5585,
+        "accuracy": 0.7714
       }
     },
     {
       "year": 2014,
       "with": {
-        "n": 68,
-        "brier": 0.253,
-        "logloss": 0.7172,
-        "accuracy": 0.5588
+        "n": 70,
+        "brier": 0.2449,
+        "logloss": 0.6974,
+        "accuracy": 0.5714
       },
       "without": {
-        "n": 68,
-        "brier": 0.2528,
-        "logloss": 0.7116,
-        "accuracy": 0.6324
+        "n": 70,
+        "brier": 0.2449,
+        "logloss": 0.6932,
+        "accuracy": 0.6429
       }
     },
     {
       "year": 2015,
       "with": {
-        "n": 68,
-        "brier": 0.2123,
-        "logloss": 0.6281,
-        "accuracy": 0.6324
+        "n": 70,
+        "brier": 0.2206,
+        "logloss": 0.656,
+        "accuracy": 0.6143
       },
       "without": {
-        "n": 68,
-        "brier": 0.2096,
-        "logloss": 0.6119,
-        "accuracy": 0.6912
+        "n": 70,
+        "brier": 0.219,
+        "logloss": 0.6403,
+        "accuracy": 0.6714
       }
     },
     {
       "year": 2016,
       "with": {
-        "n": 68,
-        "brier": 0.1979,
-        "logloss": 0.5773,
-        "accuracy": 0.7059
+        "n": 70,
+        "brier": 0.1965,
+        "logloss": 0.5754,
+        "accuracy": 0.7
       },
       "without": {
-        "n": 68,
-        "brier": 0.1948,
-        "logloss": 0.5705,
-        "accuracy": 0.7059
+        "n": 70,
+        "brier": 0.1981,
+        "logloss": 0.5793,
+        "accuracy": 0.7143
       }
     },
     {
       "year": 2017,
       "with": {
-        "n": 68,
-        "brier": 0.1657,
-        "logloss": 0.5057,
-        "accuracy": 0.7647
+        "n": 70,
+        "brier": 0.1511,
+        "logloss": 0.467,
+        "accuracy": 0.8286
       },
       "without": {
-        "n": 68,
-        "brier": 0.1732,
-        "logloss": 0.5211,
-        "accuracy": 0.7647
+        "n": 70,
+        "brier": 0.153,
+        "logloss": 0.4707,
+        "accuracy": 0.8286
       }
     },
     {
       "year": 2018,
       "with": {
-        "n": 68,
-        "brier": 0.2696,
-        "logloss": 0.7767,
-        "accuracy": 0.5588
+        "n": 70,
+        "brier": 0.2396,
+        "logloss": 0.7079,
+        "accuracy": 0.6143
       },
       "without": {
-        "n": 68,
-        "brier": 0.2654,
-        "logloss": 0.7522,
-        "accuracy": 0.5441
+        "n": 70,
+        "brier": 0.2361,
+        "logloss": 0.684,
+        "accuracy": 0.5714
       }
     },
     {
       "year": 2019,
       "with": {
-        "n": 94,
-        "brier": 0.2358,
-        "logloss": 0.6645,
-        "accuracy": 0.6277
+        "n": 95,
+        "brier": 0.1937,
+        "logloss": 0.5674,
+        "accuracy": 0.6632
       },
       "without": {
-        "n": 94,
-        "brier": 0.2393,
-        "logloss": 0.6727,
-        "accuracy": 0.6702
+        "n": 95,
+        "brier": 0.1918,
+        "logloss": 0.5641,
+        "accuracy": 0.6947
       }
     },
     {
       "year": 2020,
       "with": {
-        "n": 94,
-        "brier": 0.2172,
-        "logloss": 0.6236,
-        "accuracy": 0.7021
+        "n": 95,
+        "brier": 0.2149,
+        "logloss": 0.618,
+        "accuracy": 0.6842
       },
       "without": {
-        "n": 94,
-        "brier": 0.2199,
-        "logloss": 0.6291,
-        "accuracy": 0.6596
+        "n": 95,
+        "brier": 0.2157,
+        "logloss": 0.62,
+        "accuracy": 0.6842
       }
     },
     {
       "year": 2021,
       "with": {
-        "n": 93,
-        "brier": 0.2147,
-        "logloss": 0.6253,
-        "accuracy": 0.6667
+        "n": 94,
+        "brier": 0.2061,
+        "logloss": 0.5976,
+        "accuracy": 0.7021
       },
       "without": {
-        "n": 93,
-        "brier": 0.213,
-        "logloss": 0.618,
-        "accuracy": 0.7527
+        "n": 94,
+        "brier": 0.2007,
+        "logloss": 0.5842,
+        "accuracy": 0.7021
       }
     },
     {
       "year": 2022,
       "with": {
         "n": 92,
-        "brier": 0.2134,
-        "logloss": 0.6137,
-        "accuracy": 0.6957
+        "brier": 0.2131,
+        "logloss": 0.6115,
+        "accuracy": 0.6522
       },
       "without": {
         "n": 92,
-        "brier": 0.2199,
-        "logloss": 0.6289,
-        "accuracy": 0.6957
+        "brier": 0.2114,
+        "logloss": 0.6078,
+        "accuracy": 0.6413
       }
     },
     {
       "year": 2023,
       "with": {
-        "n": 94,
-        "brier": 0.2135,
-        "logloss": 0.6123,
-        "accuracy": 0.6383
+        "n": 95,
+        "brier": 0.2099,
+        "logloss": 0.6142,
+        "accuracy": 0.7158
       },
       "without": {
-        "n": 94,
-        "brier": 0.2119,
-        "logloss": 0.6097,
-        "accuracy": 0.6489
+        "n": 95,
+        "brier": 0.2076,
+        "logloss": 0.6103,
+        "accuracy": 0.7368
       }
     },
     {
       "year": 2024,
       "with": {
         "n": 95,
-        "brier": 0.2438,
-        "logloss": 0.6978,
-        "accuracy": 0.6421
+        "brier": 0.2217,
+        "logloss": 0.6505,
+        "accuracy": 0.6526
       },
       "without": {
         "n": 95,
-        "brier": 0.2431,
-        "logloss": 0.6916,
-        "accuracy": 0.6526
+        "brier": 0.2245,
+        "logloss": 0.6538,
+        "accuracy": 0.6421
       }
     },
     {
       "year": 2025,
       "with": {
         "n": 94,
-        "brier": 0.2198,
-        "logloss": 0.632,
-        "accuracy": 0.6702
+        "brier": 0.2228,
+        "logloss": 0.6261,
+        "accuracy": 0.6064
       },
       "without": {
         "n": 94,
-        "brier": 0.2183,
-        "logloss": 0.6282,
-        "accuracy": 0.6596
+        "brier": 0.2255,
+        "logloss": 0.6325,
+        "accuracy": 0.5957
       }
     },
     {
       "year": 2026,
       "with": {
-        "n": 118,
-        "brier": 0.2302,
-        "logloss": 0.6674,
-        "accuracy": 0.6271
+        "n": 126,
+        "brier": 0.1917,
+        "logloss": 0.5565,
+        "accuracy": 0.7143
       },
       "without": {
-        "n": 118,
-        "brier": 0.2279,
-        "logloss": 0.6513,
-        "accuracy": 0.661
+        "n": 126,
+        "brier": 0.192,
+        "logloss": 0.558,
+        "accuracy": 0.7222
       }
     }
   ]

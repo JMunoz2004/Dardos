@@ -1,12 +1,36 @@
 {
   "created_utc": "2026-12-01T00:00:00Z",
   "results_status": "ok: 0 partidos leídos en Wikipedia, 0 nuevos/actualizados",
-  "history_update_utc": "2026-12-01T01:00:57Z",
+  "history_update_utc": "2026-12-01T01:25:42Z",
   "history_sources": {
-    "csv": 0
+    "csv": 0,
+    "wikipedia": 1584,
+    "wikipedia_events": 8552,
+    "wikipedia_events_torneos": 237
   },
-  "history_errors": [],
-  "history_matches": 1523,
+  "history_errors": [
+    "HTTP 404 en https://en.wikipedia.org/wiki/2019_PDC_European_Tour?action=raw",
+    "HTTP 404 en https://en.wikipedia.org/wiki/2019_PDC_World_Masters?action=raw",
+    "HTTP 404 en https://en.wikipedia.org/wiki/2020_in_PDC?action=raw",
+    "HTTP 404 en https://en.wikipedia.org/wiki/2020_PDC_European_Tour?action=raw",
+    "HTTP 404 en https://en.wikipedia.org/wiki/2020_PDC_World_Masters?action=raw",
+    "HTTP 404 en https://en.wikipedia.org/wiki/2021_in_PDC?action=raw",
+    "HTTP 404 en https://en.wikipedia.org/wiki/2021_PDC_European_Tour?action=raw",
+    "HTTP 404 en https://en.wikipedia.org/wiki/2021_PDC_World_Masters?action=raw",
+    "HTTP 404 en https://en.wikipedia.org/wiki/2022_PDC_European_Tour?action=raw",
+    "HTTP 404 en https://en.wikipedia.org/wiki/2022_PDC_World_Masters?action=raw",
+    "HTTP 404 en https://en.wikipedia.org/wiki/2023_in_PDC?action=raw",
+    "HTTP 404 en https://en.wikipedia.org/wiki/2023_PDC_European_Tour?action=raw",
+    "HTTP 404 en https://en.wikipedia.org/wiki/2023_PDC_World_Masters?action=raw",
+    "HTTP 404 en https://en.wikipedia.org/wiki/2024_in_PDC?action=raw",
+    "HTTP 404 en https://en.wikipedia.org/wiki/2024_PDC_European_Tour?action=raw",
+    "HTTP 404 en https://en.wikipedia.org/wiki/2024_PDC_World_Masters?action=raw",
+    "HTTP 404 en https://en.wikipedia.org/wiki/2025_PDC_European_Tour?action=raw",
+    "HTTP 404 en https://en.wikipedia.org/wiki/2025_Masters_%28darts%29?action=raw",
+    "HTTP 404 en https://en.wikipedia.org/wiki/2026_PDC_European_Tour?action=raw",
+    "HTTP 404 en https://en.wikipedia.org/wiki/2026_Masters_%28darts%29?action=raw"
+  ],
+  "history_matches": 9935,
   "results_check_utc": "2026-12-01T00:38:16Z",
   "results_errors": []
 }
