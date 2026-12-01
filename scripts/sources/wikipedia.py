@@ -12,13 +12,15 @@ devuelve una lista vacía y el pipeline conserva los datos que ya había.
 """
 from __future__ import annotations
 
-import json
 import re
+from urllib.parse import quote
 
 from lib.common import log, slugify
 from lib.http import Fetcher
 
-API = "https://en.wikipedia.org/w/api.php"
+# /w/api.php está bloqueado en robots.txt; /wiki/<título>?action=raw está permitido y
+# devuelve el wikitext tal cual.
+RAW = "https://en.wikipedia.org/wiki/{title}"
 PARAM_RE = re.compile(r"\|\s*RD(\d+)-(team|score|seed)(\d+)\s*=")
 LINK_RE = re.compile(r"\[\[(?:[^\]|]*\|)?([^\]]+)\]\]")
 AVG_RE = re.compile(r"(?<![\d.])(\d{2,3}\.\d{1,2})(?![\d.])")
@@ -30,15 +32,13 @@ def page_title(edition_year: int) -> str:
 
 
 def fetch_wikitext(f: Fetcher, title: str, max_age_hours: float) -> str | None:
-    txt = f.get(API, max_age_hours=max_age_hours, params={
-        "action": "parse", "page": title, "prop": "wikitext", "format": "json", "formatversion": "2"})
-    if not txt:
+    url = RAW.format(title=quote(title.replace(" ", "_")))
+    txt = f.get(url + "?action=raw", max_age_hours=max_age_hours)
+    if not txt or "{{" not in txt:
+        if txt is not None:
+            log("wikipedia: respuesta inesperada para", title)
         return None
-    try:
-        return json.loads(txt)["parse"]["wikitext"]
-    except (ValueError, KeyError):
-        log("wikipedia: respuesta inesperada para", title)
-        return None
+    return txt
 
 
 def clean_name(raw: str) -> str | None:

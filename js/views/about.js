@@ -61,7 +61,7 @@ export default function about(el, ctx) {
     <p>Estado de los datos de jugadores: ${Object.entries(counts).map(([k, v]) => `${v} con «${esc(k)}»`).join(', ')}. Partidos en el histórico: ${ctx.playersJson.n_matches_history ?? '—'}.</p>
     <ul>
       <li>Cuadro: sorteo oficial de la PDC del 30 de noviembre de 2026 (<code>manual/draw_2026-27.csv</code>).</li>
-      <li>Resultados del Mundial en curso: Wikipedia (API de MediaWiki), varias veces al día con GitHub Actions. Si falla, se corrigen a mano en <code>data/results.json</code>.</li>
+      <li>Resultados del Mundial en curso: Wikipedia (wikitext de la página de la edición), varias veces al día con GitHub Actions. Si falla, se corrigen a mano en <code>data/results.json</code>.</li>
       <li>Histórico: CSV propios en <code>manual/matches/</code>, Mundiales anteriores desde Wikipedia y, si lo activas y sus términos lo permiten, tablas de resultados por jugador (por ejemplo dartsdatabase.co.uk). Siempre se respeta robots.txt, con pausas entre peticiones y caché.</li>
     </ul>
     ${meta.results_status ? `<p class="muted">Última comprobación de resultados: ${esc(meta.results_check_utc)}. ${esc(meta.results_status)}</p>` : ''}

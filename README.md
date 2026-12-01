@@ -103,7 +103,7 @@ Abrir `index.html` con doble clic no funciona: el navegador bloquea la lectura d
 | Fuente | Para qué | Estado |
 |---|---|---|
 | `manual/matches/*.csv` | Histórico con todas las estadísticas | Siempre activa; la más fiable |
-| Wikipedia (API de MediaWiki) | Mundiales anteriores y resultados en directo | Activa. Lee las plantillas de cuadro (`RDn-teamNN` / `RDn-scoreNN`) |
+| Wikipedia (wikitext de cada página, `?action=raw`) | Mundiales anteriores y resultados en directo | Activa. Lee las plantillas de cuadro (`RDn-teamNN` / `RDn-scoreNN`) |
 | Tablas de resultados por jugador (p. ej. dartsdatabase.co.uk) | Partidos de todo el circuito con medias | **Desactivada** hasta que revises sus términos y rellenes los identificadores |
 
 Las descargas respetan `robots.txt`, esperan 4 s entre peticiones al mismo dominio y guardan caché en `.cache/`.
