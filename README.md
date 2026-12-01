@@ -103,9 +103,16 @@ Abrir `index.html` con doble clic no funciona: el navegador bloquea la lectura d
 | Fuente | Para qué | Estado |
 |---|---|---|
 | Wikipedia, páginas de cada torneo (`/wiki/<título>?action=raw`, licencia CC BY-SA) | Mundiales desde 2008; majors televisados, European Tour y World Series desde 2015: marcador y media de cada jugador | Activa. Unos 10.000 partidos de 237 torneos |
-| Wikipedia, página del Mundial en curso | Resultados en directo | Activa |
+| **Flashscore** con Playwright (Chromium headless) | Resultados en directo + media y 180s de cada partido | **Fuente principal** de resultados. Probada con la edición 2025/26 (126 partidos leídos) |
+| Wikipedia, página del Mundial en curso | Resultados en directo (y medias) | Respaldo si Flashscore falla |
+| `manual/resultados_mundial.csv` | Resultados a mano (`p1,p2,score1,score2,avg1,avg2`) | Último respaldo |
 | `manual/matches/*.csv` | Cualquier partido con todas sus estadísticas (checkout %, 180s, dardos de partido…) | Siempre activa; la más completa si la rellenas |
 | dartsdatabase.co.uk | — | **Desactivada**: responde 403 a las descargas automáticas (comprobado el 01/12/2026). No se intenta saltar el bloqueo |
+
+### Resultados diarios: orden de fuentes
+Se configura en `data/config.json → results_sources` y se prueban en orden: **Flashscore → Wikipedia → CSV manual**. La primera que responda manda. Si la principal falla, el workflow deja una nota; si **todas** fallan, `results.json` no se toca y el workflow muestra un aviso (triángulo amarillo en la pestaña Actions). Todo es gratuito: Playwright y Chromium se instalan en cada ejecución de GitHub Actions.
+
+> **Aviso sobre Flashscore:** sus términos de uso (Livesport s.r.o.) prohíben el scraping y la extracción de su base de datos sin consentimiento. Se usa porque lo ha decidido el dueño del repo, que asume ese riesgo. Para limitar la carga: una visita a la página de resultados por ejecución (tres al día durante el torneo), fichas de estadísticas solo de partidos nuevos (máx. 24 por ejecución, con 3 s de pausa), se respeta `robots.txt` y no se camufla el navegador. Si quieres desactivarla, quita el bloque `flashscore` de `results_sources`. Sofascore no se usa porque no ofrece API pública, y DartsDatabase porque bloquea las descargas automáticas (no se intenta saltar ese bloqueo).
 
 Los Players Championships (torneos de suelo) no tienen cuadros públicos reutilizables, así que en el índice de presión el European Tour hace de referencia de «presión baja». Wikipedia solo da marcador y media: el checkout %, los 180s y los dardos de partido usan valores medios del circuito salvo que los añadas por CSV.
 

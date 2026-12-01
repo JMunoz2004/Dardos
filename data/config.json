@@ -103,8 +103,19 @@
     "final": "20:00"
   },
   "results_sources": [
-    "wikipedia",
-    "csv"
+    {
+      "name": "flashscore",
+      "url": "https://www.flashscore.es/dardos/mundial/mundial-pdc/resultados/",
+      "stats": true,
+      "max_stats": 24,
+      "note": "Los términos de uso de Flashscore prohíben el scraping; se usa por decisión del dueño del repo. Quítala de esta lista para desactivarla."
+    },
+    {
+      "name": "wikipedia"
+    },
+    {
+      "name": "csv"
+    }
   ],
   "sources_checked": [
     "https://www.pdc.tv/news/2026/november/30/littler-to-play-kist-at-paddy-power-world-darts-championship",

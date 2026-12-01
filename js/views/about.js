@@ -69,7 +69,7 @@ export default function about(el, ctx) {
     <p>Estado de los datos de jugadores: ${Object.entries(counts).map(([k, v]) => `${v} con «${esc(k)}»`).join(', ')}. Partidos en el histórico: ${ctx.playersJson.n_matches_history ?? '—'}.</p>
     <ul>
       <li>Cuadro: sorteo oficial de la PDC del 30 de noviembre de 2026 (<code>manual/draw_2026-27.csv</code>).</li>
-      <li>Resultados del Mundial en curso: Wikipedia (wikitext de la página de la edición), varias veces al día con GitHub Actions. Si falla, se corrigen a mano en <code>data/results.json</code>.</li>
+      <li>Resultados del Mundial en curso, varias veces al día con GitHub Actions, por orden: Flashscore (resultado, media y 180s de cada partido), Wikipedia y un CSV manual. Si todas fallan no se toca nada; también se pueden corregir a mano en <code>data/results.json</code>.</li>
       <li>Histórico: cuadros con marcador y media de cada jugador de Wikipedia (licencia CC BY-SA): todos los Mundiales desde 2008 y, desde 2015, los majors televisados, el European Tour y las World Series. Más los CSV propios de <code>manual/matches/</code>. Los Players Championships de suelo no tienen cuadros públicos reutilizables. Siempre se respeta robots.txt, con pausas entre peticiones y caché.</li>
     </ul>
     ${meta.results_status ? `<p class="muted">Última comprobación de resultados: ${esc(meta.results_check_utc)}. ${esc(meta.results_status)}</p>` : ''}

@@ -114,7 +114,7 @@ def parse_stats(rows: list[list[str]]) -> dict:
 
 
 def fetch(url: str, want_stats: set[str] | None = None, max_stats: int = 20, timeout_ms: int = 45000,
-          log=print) -> list[dict] | None:
+          log=print, need_stats=None) -> list[dict] | None:
     """Devuelve [{id, round, home, away, score:[x,y], key_pair, stats?}] de partidos terminados, o None."""
     try:
         from playwright.sync_api import TimeoutError as PWTimeout, sync_playwright
@@ -165,7 +165,8 @@ def fetch(url: str, want_stats: set[str] | None = None, max_stats: int = 20, tim
 
         done = 0
         for row in rows:
-            if want_stats is None or row["id"] not in want_stats or done >= max_stats:
+            wanted = (need_stats(row) if need_stats else (want_stats is not None and row["id"] in want_stats))
+            if not wanted or done >= max_stats:
                 continue
             try:
                 time.sleep(3)

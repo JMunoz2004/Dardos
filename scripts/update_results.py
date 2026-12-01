@@ -21,6 +21,7 @@ from pathlib import Path
 from lib.common import DATA, MANUAL, log, now_utc, read_json, touch_meta, write_json
 from lib.http import Fetcher
 from sources import wikipedia
+from sources.flashscore import name_key
 
 HERE = Path(__file__).resolve().parent
 _spec = importlib.util.spec_from_file_location("bp", HERE / "build_players.py")
@@ -28,14 +29,44 @@ bp = importlib.util.module_from_spec(_spec)
 _spec.loader.exec_module(bp)
 
 
-def fetch_source(src: str, f: Fetcher, cfg: dict, args) -> list[dict] | None:
+def row_keys(m: dict, aliases: dict) -> tuple[str, str]:
+    if m.get("key_pair"):
+        return tuple(m["key_pair"])
+    nm = m.get("names") or {}
+    p1, p2 = aliases.get(m["p1"], m["p1"]), aliases.get(m["p2"], m["p2"])
+    return name_key(nm.get(m["p1"], p1.replace("-", " "))), name_key(nm.get(m["p2"], p2.replace("-", " ")))
+
+
+def stats_predicate(pairs: dict, results: dict, names: dict):
+    """Para Flashscore: pedir la ficha de estadísticas solo de partidos del cuadro sin media aún."""
+    wanted = set()
+    for mid, (a, b) in pairs.items():
+        if not a or not b:
+            continue
+        st = (results["results"].get(mid) or {}).get("stats") or {}
+        if (st.get("a") or {}).get("avg") is None:
+            wanted.add(frozenset((name_key(names.get(a, a)), name_key(names.get(b, b)))))
+    return lambda row: frozenset(row["key_pair"]) in wanted
+
+
+def fetch_source(src: dict, f: Fetcher, cfg: dict, args, need_stats=None) -> list[dict] | None:
     """Devuelve partidos [{p1, p2, score, avg}] o None si la fuente no responde.
     Para añadir una fuente nueva, añade su rama aquí y su nombre en config.json → results_sources."""
-    if src == "wikipedia":
+    name = src["name"]
+    if name == "flashscore":
+        url = src["url"]
+        if not f.allowed(url):
+            log("flashscore: robots.txt no permite", url)
+            return None
+        from sources import flashscore
+        rows = flashscore.fetch(url, need_stats=need_stats if src.get("stats", True) else None,
+                                max_stats=src.get("max_stats", 24), log=log)
+        return rows or None  # página sin partidos terminados → siguiente fuente
+    if name == "wikipedia":
         title = args.page or wikipedia.page_title(int(cfg["final_date"][:4]))
         wt = wikipedia.fetch_wikitext(f, title, max_age_hours=0.2)
         return None if not wt else wikipedia.parse_brackets(wt)
-    if src == "csv":
+    if name == "csv":
         # plan B manual: manual/resultados_mundial.csv con columnas p1,p2,score1,score2[,avg1,avg2]
         from lib.common import read_csv, slugify, to_float, to_int
         rows = read_csv(MANUAL / "resultados_mundial.csv")
@@ -43,7 +74,7 @@ def fetch_source(src: str, f: Fetcher, cfg: dict, args) -> list[dict] | None:
             return None
         return [{"p1": slugify(r["p1"]), "p2": slugify(r["p2"]), "score": [to_int(r["score1"]), to_int(r["score2"])],
                  "avg": [to_float(r.get("avg1")), to_float(r.get("avg2"))]} for r in rows if r.get("p1")]
-    log(f"fuente desconocida en results_sources: {src}")
+    log(f"fuente desconocida en results_sources: {name}")
     return None
 
 
@@ -64,14 +95,18 @@ def main():
     aliases = {k: v for k, v in (read_json(MANUAL / "sources.json", {}).get("aliases") or {}).items() if k != "comment"}
     bo = {r["id"]: r["best_of_sets"] for r in cfg["rounds"]}
 
-    sources = cfg.get("results_sources") or ["wikipedia"]
+    sources = [x if isinstance(x, dict) else {"name": x} for x in (cfg.get("results_sources") or ["wikipedia"])]
     f = Fetcher()
+    pairs_now = bp.resolve_bracket(draw, results)
+    names = {pid: p["name"] for pid, p in draw["players"].items()}
     found, used, tried = None, None, []
-    for src in sources:  # por orden de prioridad; la primera que responda manda
-        rows = fetch_source(src, f, cfg, args)
-        tried.append(f"{src}: {'sin respuesta' if rows is None else f'{len(rows)} partidos'}")
+    for k, src in enumerate(sources):  # por orden de prioridad; la primera que responda manda
+        rows = fetch_source(src, f, cfg, args, need_stats=stats_predicate(pairs_now, results, names))
+        tried.append(f"{src['name']}: {'sin respuesta' if rows is None else f'{len(rows)} partidos'}")
         if rows is not None:
-            found, used = rows, src
+            found, used = rows, src["name"]
+            if k > 0:
+                print(f"::notice title=Resultados del Mundial::Fuente principal sin respuesta; se usa {used}. " + "; ".join(tried))
             break
     if found is None:
         msg = "Ninguna fuente de resultados ha respondido (" + "; ".join(tried) + "). results.json no se modifica."
@@ -79,10 +114,11 @@ def main():
         touch_meta(results_check_utc=now_utc(), results_status=msg, results_errors=f.errors[-10:])
         log(msg)
         return
+    # Índice por apellido+inicial: casa "Van Gerwen M." (Flashscore) y "Michael van Gerwen" (Wikipedia)
     by_pair = {}
     for m in found:
-        p1, p2 = aliases.get(m["p1"], m["p1"]), aliases.get(m["p2"], m["p2"])
-        by_pair[frozenset((p1, p2))] = {**m, "p1": p1, "p2": p2}
+        k1, k2 = row_keys(m, aliases)
+        by_pair[frozenset((k1, k2))] = {**m, "k1": k1, "k2": k2}
 
     added = 0
     for _ in range(7):  # una pasada por ronda
@@ -94,11 +130,16 @@ def main():
             cur = results["results"].get(mid)
             if cur and (cur.get("locked") or cur.get("source") == "manual"):
                 continue
-            m = by_pair.get(frozenset((a, b)))
-            if not m:
+            ka, kb = name_key(names.get(a, a)), name_key(names.get(b, b))
+            m = by_pair.get(frozenset((ka, kb)))
+            if not m or ka == kb:
                 continue
-            score = m["score"] if m["p1"] == a else m["score"][::-1]
-            avg = m["avg"] if m["p1"] == a else m["avg"][::-1]
+            same = m["k1"] == ka
+            score = m["score"] if same else m["score"][::-1]
+            avg = m["avg"] if same else m["avg"][::-1]
+            extra = m.get("stats")
+            if extra:
+                extra = extra if same else {"a": extra["b"], "b": extra["a"]}
             rnd = mid.split("-")[0]
             if not valid_score(score, bo[rnd]):
                 log(f"{mid}: marcador {score} no válido para mejor de {bo[rnd]}; se ignora")
@@ -110,6 +151,10 @@ def main():
                 stats.setdefault("a", {})["avg"] = avg[0]
             if avg[1]:
                 stats.setdefault("b", {})["avg"] = avg[1]
+            for side in ("a", "b"):
+                for kk, vv in ((extra or {}).get(side) or {}).items():
+                    if vv is not None:
+                        stats.setdefault(side, {})[kk] = vv
             entry["stats"] = stats
             if entry != cur:
                 results["results"][mid] = entry
