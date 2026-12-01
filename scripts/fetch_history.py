@@ -116,10 +116,16 @@ def main():
                 n += len(rows)
         status["player_tables"] = n
 
+    # Una fuente que se ha vuelto a descargar sustituye a sus datos anteriores
+    refreshed = {k for k, v in status.items() if v and k in ("wikipedia", "player_tables")}
+    tags = {"wikipedia": ("wikipedia",), "player_tables": ("dartsdatabase", "www.")}
+    existing = [m for m in existing
+                if not any((m.get("source") or "").startswith(t) for r in refreshed for t in tags[r])]
+
     min_date = date(cfg["history"]["from_year"], 1, 1).isoformat()
     incoming = [m for m in incoming if m["date"] >= min_date or m.get("tier") == "worlds"]
     merged = merge_all(existing, incoming)
-    if len(merged) < len(existing):
+    if len(merged) < len(existing) or (existing and not merged):
         raise SystemExit("matches.json se reduciría: se aborta para no perder datos")
     changed = write_json(DATA / "matches.json", {
         "generated_utc": now_utc(),

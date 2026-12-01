@@ -41,8 +41,29 @@ def fetch_wikitext(f: Fetcher, title: str, max_age_hours: float) -> str | None:
     return txt
 
 
+TPL_RE = re.compile(r"\{\{([^{}]*)\}\}")
+SKIP_PARTS = {"pdcflag", "flagathlete", "flagicon", "dartsrankings", "nowrap", "small"}
+
+
+def name_from_templates(raw: str) -> str | None:
+    """{{#invoke:DartsRankings|pdcflag|Gary Anderson|avg=99.44}} → Gary Anderson"""
+    for inner in TPL_RE.findall(raw):
+        parts = [x.strip() for x in inner.split("|")]
+        for part in parts[1:]:
+            low = part.lower()
+            if not part or "=" in part or low in SKIP_PARTS or re.fullmatch(r"[A-Z]{2,3}", part) \
+                    or re.fullmatch(r"[\d.]+", part):
+                continue
+            if re.search(r"[A-Za-zÀ-ÿ]", part):
+                return LINK_RE.sub(r"\1", part)
+    return None
+
+
 def clean_name(raw: str) -> str | None:
     links = LINK_RE.findall(raw)
+    tname = name_from_templates(raw)
+    if tname and not links:
+        return re.sub(r"\s+", " ", tname).strip()
     if links:
         cand = [l for l in links if not re.fullmatch(r"[A-Z]{2,3}", l)]
         name = cand[-1] if cand else links[-1]
@@ -64,7 +85,9 @@ def parse_brackets(wikitext: str) -> list[dict]:
         found = list(PARAM_RE.finditer(chunk))
         for k, mt in enumerate(found):
             end = found[k + 1].start() if k + 1 < len(found) else len(chunk)
-            val = chunk[mt.end():end].split("\n|")[0].strip().rstrip("}").strip()
+            val = chunk[mt.end():end].split("\n|")[0].strip()
+            while val.endswith("}}") and val.count("{{") < val.count("}}"):  # cierre de la plantilla del cuadro
+                val = val[:-2].rstrip()
             rd, kind, idx = mt.groups()
             slots.setdefault((int(rd), int(idx)), {})[kind] = val
         for (rd, idx), s in sorted(slots.items()):
