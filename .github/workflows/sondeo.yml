@@ -6,6 +6,9 @@ on:
       urls:
         description: "URLs separadas por espacios"
         required: true
+      mode:
+        description: "html (estructura) o flashscore (lector con Playwright)"
+        default: "html"
 
 permissions:
   contents: read
@@ -20,7 +23,16 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install -r scripts/requirements.txt
+      - name: Instalar Playwright
+        if: inputs.mode == 'flashscore'
+        run: pip install playwright && python -m playwright install --with-deps chromium
       - name: Sondear
         env:
           URLS: ${{ inputs.urls }}
-        run: python -u scripts/probe_source.py $URLS
+          MODE: ${{ inputs.mode }}
+        run: |
+          if [ "$MODE" = "flashscore" ]; then
+            cd scripts && for u in $URLS; do python -u sources/flashscore.py "$u" --stats 3; done
+          else
+            python -u scripts/probe_source.py $URLS
+          fi
