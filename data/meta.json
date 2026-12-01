@@ -1,1 +1,32 @@
-{"created_utc": "2026-12-01T00:00:00Z", "results_status": "Aún no se ha ejecutado la actualización automática."}
+{
+  "created_utc": "2026-12-01T00:00:00Z",
+  "results_status": "sin respuesta de Wikipedia (2027 PDC World Darts Championship)",
+  "history_update_utc": "2026-12-01T00:32:49Z",
+  "history_sources": {
+    "csv": 0,
+    "wikipedia": 0
+  },
+  "history_errors": [
+    "robots.txt no permite https://en.wikipedia.org/w/api.php: se omite",
+    "robots.txt no permite https://en.wikipedia.org/w/api.php: se omite",
+    "robots.txt no permite https://en.wikipedia.org/w/api.php: se omite",
+    "robots.txt no permite https://en.wikipedia.org/w/api.php: se omite",
+    "robots.txt no permite https://en.wikipedia.org/w/api.php: se omite",
+    "robots.txt no permite https://en.wikipedia.org/w/api.php: se omite",
+    "robots.txt no permite https://en.wikipedia.org/w/api.php: se omite",
+    "robots.txt no permite https://en.wikipedia.org/w/api.php: se omite",
+    "robots.txt no permite https://en.wikipedia.org/w/api.php: se omite",
+    "robots.txt no permite https://en.wikipedia.org/w/api.php: se omite",
+    "robots.txt no permite https://en.wikipedia.org/w/api.php: se omite",
+    "robots.txt no permite https://en.wikipedia.org/w/api.php: se omite",
+    "robots.txt no permite https://en.wikipedia.org/w/api.php: se omite",
+    "robots.txt no permite https://en.wikipedia.org/w/api.php: se omite",
+    "robots.txt no permite https://en.wikipedia.org/w/api.php: se omite",
+    "robots.txt no permite https://en.wikipedia.org/w/api.php: se omite",
+    "robots.txt no permite https://en.wikipedia.org/w/api.php: se omite",
+    "robots.txt no permite https://en.wikipedia.org/w/api.php: se omite",
+    "robots.txt no permite https://en.wikipedia.org/w/api.php: se omite"
+  ],
+  "history_matches": 4,
+  "results_check_utc": "2026-12-01T00:32:49Z"
+}
