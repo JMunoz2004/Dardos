@@ -99,15 +99,18 @@ def main():
     f = Fetcher()
     pairs_now = bp.resolve_bracket(draw, results)
     names = {pid: p["name"] for pid, p in draw["players"].items()}
-    found, used, tried = None, None, []
-    for k, src in enumerate(sources):  # por orden de prioridad; la primera que responda manda
+    # Se consultan todas las fuentes; en el casado manda la de mayor prioridad y las demás
+    # solo rellenan los partidos que a esa le falten.
+    responses, tried = [], []
+    for src in sources:
         rows = fetch_source(src, f, cfg, args, need_stats=stats_predicate(pairs_now, results, names))
         tried.append(f"{src['name']}: {'sin respuesta' if rows is None else f'{len(rows)} partidos'}")
         if rows is not None:
-            found, used = rows, src["name"]
-            if k > 0:
-                print(f"::notice title=Resultados del Mundial::Fuente principal sin respuesta; se usa {used}. " + "; ".join(tried))
-            break
+            responses.append((src["name"], rows))
+    if responses and responses[0][0] != sources[0]["name"]:
+        print(f"::notice title=Resultados del Mundial::{sources[0]['name']} sin respuesta; se usan las fuentes de respaldo. " + "; ".join(tried))
+    found = [dict(r, _src=name) for name, rows in reversed(responses) for r in rows] if responses else None
+    used = ", ".join(name for name, _ in responses)
     if found is None:
         msg = "Ninguna fuente de resultados ha respondido (" + "; ".join(tried) + "). results.json no se modifica."
         print(f"::warning title=Resultados del Mundial::{msg}")
@@ -145,7 +148,7 @@ def main():
                 log(f"{mid}: marcador {score} no válido para mejor de {bo[rnd]}; se ignora")
                 continue
             entry = dict(cur or {})
-            entry.update({"score": score, "source": used})
+            entry.update({"score": score, "source": m.get("_src", used)})
             stats = entry.get("stats") or {"a": {}, "b": {}}
             if avg[0]:
                 stats.setdefault("a", {})["avg"] = avg[0]
