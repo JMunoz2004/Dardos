@@ -61,17 +61,32 @@ def discover(f: Fetcher, year: int, max_age_hours: float) -> dict[str, str]:
 
 
 def event_date(wt: str, year: int) -> str:
+    """Último día del torneo según el infobox; nunca en el futuro ni fuera de su temporada."""
     m = re.search(r"\|\s*dates?\s*=\s*([^\n]*)", wt)
     txt = (m.group(1) if m else "").lower()
+    dt = _parse_dates(txt, year)
+    if dt is None or dt.year != year or dt > date.today():
+        dt = min(date(year, 7, 15), date.today())
+    return dt.isoformat()
+
+
+def _parse_dates(txt: str, year: int):
+    tpl = re.findall(r"(\d{4})\|(\d{1,2})\|(\d{1,2})", txt)  # {{start date|2026|1|30}}
+    if tpl:
+        y, mo, d = tpl[-1]
+        try:
+            return date(int(y), int(mo), int(d))
+        except ValueError:
+            pass
     found = re.findall(r"(\d{1,2})\s+(january|february|march|april|may|june|july|august|september|october|november|december)\s*(\d{4})?", txt)
     if found:
         d, mon, y = found[-1]
         try:
-            return date(int(y or year), MONTHS[mon], int(d)).isoformat()
+            return date(int(y or year), MONTHS[mon], int(d))
         except ValueError:
             pass
-    mm = re.search(r"(january|february|march|april|may|june|july|august|september|october|november|december)", txt)
-    return date(year, MONTHS[mm.group(1)] if mm else 7, 15).isoformat()
+    mm = re.findall(r"(january|february|march|april|may|june|july|august|september|october|november|december)", txt)
+    return date(year, MONTHS[mm[-1]], 15) if mm else None
 
 
 def round_label(rd: int, n_rounds: int) -> str:

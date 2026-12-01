@@ -42,11 +42,11 @@ function evaluate(over) {
 }
 
 const grid = [];
-for (const beta_avg of [0.05, 0.07, 0.09, 0.11, 0.13])
-  for (const day_sd of [1.5, 2.2, 3, 4])
-    for (const checkout_weight of [0, 0.25, 0.5])
-      for (const form_weight of [0, 0.3, 0.6])
-        for (const pressure_logit_scale of [0, 2, 4])
+for (const beta_avg of [0.09, 0.11, 0.13, 0.16, 0.2, 0.25])
+  for (const day_sd of [2.5, 3, 4, 5, 6, 7])
+    for (const checkout_weight of [0])
+      for (const form_weight of [0, 0.3])
+        for (const pressure_logit_scale of [0, 1, 2])
           grid.push({ beta_avg, day_sd, checkout_weight, form_weight, pressure_logit_scale });
 
 const base = evaluate({});
