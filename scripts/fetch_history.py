@@ -18,9 +18,9 @@ from datetime import date, datetime
 
 from lib.common import DATA, MANUAL, log, now_utc, read_csv, read_json, slugify, touch_meta, write_json
 from lib.http import Fetcher
-from sources import csv_manual, html_tables, wikipedia
+from sources import csv_manual, html_tables, wikipedia, wikipedia_events
 
-PRIORITY = {"csv": 3, "dartsdatabase": 2, "wikipedia": 1, "ejemplo": 0}
+PRIORITY = {"csv": 3, "dartsdatabase": 2, "wikipedia-eventos": 1, "wikipedia": 1, "ejemplo": 0}
 
 
 def prio(m):
@@ -80,7 +80,7 @@ def merge_all(existing: list[dict], incoming: list[dict]) -> list[dict]:
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--only", choices=["csv", "wikipedia", "tables"])
+    ap.add_argument("--only", choices=["csv", "wikipedia", "events", "tables"])
     args = ap.parse_args()
 
     cfg = read_json(DATA / "config.json")
@@ -103,6 +103,15 @@ def main():
         incoming += rows
         status["wikipedia"] = len(rows)
 
+    we = src_cfg.get("wikipedia_events", {})
+    if args.only in (None, "events") and we.get("enabled"):
+        first = max(we.get("from_year", 2015), cfg["history"]["from_year"])
+        current = int(cfg["final_date"][:4]) - 1  # temporada en curso (2026)
+        rows, per_event = wikipedia_events.circuit_history(f, range(first, current + 1), aliases, current)
+        incoming += rows
+        status["wikipedia_events"] = len(rows)
+        status["wikipedia_events_torneos"] = len(per_event)
+
     pt = src_cfg.get("player_tables", {})
     if args.only in (None, "tables") and pt.get("enabled"):
         n = 0
@@ -117,10 +126,11 @@ def main():
         status["player_tables"] = n
 
     # Una fuente que se ha vuelto a descargar sustituye a sus datos anteriores
-    refreshed = {k for k, v in status.items() if v and k in ("wikipedia", "player_tables")}
-    tags = {"wikipedia": ("wikipedia",), "player_tables": ("dartsdatabase", "www.")}
-    existing = [m for m in existing
-                if not any((m.get("source") or "").startswith(t) for r in refreshed for t in tags[r])]
+    refreshed = {k for k, v in status.items() if v and k in ("wikipedia", "wikipedia_events", "player_tables")}
+    sources_of = {"wikipedia": {"wikipedia"}, "wikipedia_events": {"wikipedia-eventos"},
+                  "player_tables": {"www.dartsdatabase.co.uk"}}
+    drop = set().union(*(sources_of[r] for r in refreshed)) if refreshed else set()
+    existing = [m for m in existing if (m.get("source") or "") not in drop]
 
     min_date = date(cfg["history"]["from_year"], 1, 1).isoformat()
     incoming = [m for m in incoming if m["date"] >= min_date or m.get("tier") == "worlds"]

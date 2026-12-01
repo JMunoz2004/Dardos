@@ -114,7 +114,7 @@ def parse_brackets(wikitext: str) -> list[dict]:
                 "p1": slugify(n1), "p2": slugify(n2), "names": {slugify(n1): n1, slugify(n2): n2},
                 "score": [sc1, sc2],
                 "avg": [float(a1[-1]) if a1 else None, float(a2[-1]) if a2 else None],
-                "rd": rd, "template": tmpl,
+                "rd": rd, "template": tmpl, "template_idx": i,
             })
     log(f"wikipedia: {len(out)} partidos con marcador encontrados")
     return out

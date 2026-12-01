@@ -24,8 +24,9 @@ from lib.common import (DATA, MANUAL, log, now_utc, read_csv, read_json, slugify
                         to_int, write_json)
 
 HIGH_TIERS = {"worlds", "tv_major"}
+LOW_TIERS = {"floor", "euro_tour"}
 LATE_ROUNDS = {"QF", "SF", "F"}
-EARLY_ROUNDS = {"R1", "R2", "L128", "L64", "L32"}
+EARLY_ROUNDS = {"R1", "R2", "L256", "L128", "L64", "L32"}
 BETA = 0.09                    # logit de leg por punto de "rating"
 DP_PER_POINT = BETA * 0.25     # ≈ pp de prob. de leg por punto de media (pendiente en p=0.5)
 COMPONENT_WEIGHTS = {
@@ -282,7 +283,7 @@ def pressure_for(pid, ms, baselines, top16, k) -> dict:
             comps[name] = {"delta_rating": r1(delta, 2), "value": delta * DP_PER_POINT, "n": len(hi),
                            "n_ref": len(lo)}
 
-    diff_comp("tv_vs_floor", lambda m: m.get("tier") in HIGH_TIERS, lambda m: m.get("tier") == "floor")
+    diff_comp("tv_vs_floor", lambda m: m.get("tier") in HIGH_TIERS, lambda m: m.get("tier") in LOW_TIERS)
     diff_comp("late_vs_early", lambda m: m.get("round") in LATE_ROUNDS, lambda m: m.get("round") in EARLY_ROUNDS)
     diff_comp("vs_top16", lambda m: m[other(side(m, pid))] in top16, lambda m: m[other(side(m, pid))] not in top16)
     diff_comp("ally_pally", lambda m: m.get("tier") == "worlds", lambda m: m.get("tier") != "worlds")
@@ -327,7 +328,7 @@ def pressure_for(pid, ms, baselines, top16, k) -> dict:
 
     # Diferencia alta/baja presión (para mostrar)
     hi = [st for m, _, st in resid_rows if m.get("tier") in HIGH_TIERS or m.get("round") in LATE_ROUNDS]
-    lo = [st for m, _, st in resid_rows if m.get("tier") == "floor" and m.get("round") not in LATE_ROUNDS]
+    lo = [st for m, _, st in resid_rows if m.get("tier") in LOW_TIERS and m.get("round") not in LATE_ROUNDS]
     high_low = None
     if hi and lo:
         high_low = {"avg_high": r1(mean([s.get("avg") for s in hi])), "avg_low": r1(mean([s.get("avg") for s in lo])),

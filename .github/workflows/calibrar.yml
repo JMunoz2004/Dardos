@@ -1,0 +1,30 @@
+name: Calibrar el modelo (diagnóstico)
+
+on:
+  workflow_dispatch:
+    inputs:
+      half_lives:
+        description: "Vidas medias de recencia a probar (días)"
+        default: "90 180 365"
+
+permissions:
+  contents: read
+
+jobs:
+  calibrate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - run: pip install -r scripts/requirements.txt
+      - name: Calibrar
+        working-directory: scripts
+        env:
+          HL: ${{ inputs.half_lives }}
+        run: python -u calibrate.py --half-lives $HL

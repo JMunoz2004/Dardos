@@ -1,9 +1,17 @@
 {
   "comment": "Fuentes para scripts/fetch_history.py. Activa solo las que permitan sus términos de uso. Los CSV de manual/matches/ se cargan siempre.",
-  "wikipedia_worlds": { "enabled": true, "from_year": 2008 },
+  "wikipedia_worlds": {
+    "enabled": true,
+    "from_year": 2008
+  },
+  "wikipedia_events": {
+    "enabled": true,
+    "from_year": 2015,
+    "comment": "Majors televisados, European Tour y World Series desde las páginas de cada temporada en Wikipedia (CC BY-SA)."
+  },
   "player_tables": {
     "enabled": false,
-    "comment": "Plantilla de URL con {key}. Rellena la columna dartsdatabase_key de manual/players_meta.csv con el identificador de cada jugador en esa web. Comprueba antes la URL exacta de la página de resultados del jugador y sus términos de uso.",
+    "comment": "DESACTIVADA: dartsdatabase.co.uk responde 403 a las descargas automáticas desde GitHub (comprobado el 01/12/2026). No intentar saltarse el bloqueo. Plantilla de URL con {key}. Rellena la columna dartsdatabase_key de manual/players_meta.csv con el identificador de cada jugador en esa web. Comprueba antes la URL exacta de la página de resultados del jugador y sus términos de uso.",
     "url_template": "https://www.dartsdatabase.co.uk/PlayerResults.aspx?playerKey={key}",
     "max_age_hours": 20
   },

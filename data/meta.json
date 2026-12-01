@@ -1,13 +1,12 @@
 {
   "created_utc": "2026-12-01T00:00:00Z",
   "results_status": "ok: 0 partidos leídos en Wikipedia, 0 nuevos/actualizados",
-  "history_update_utc": "2026-12-01T00:38:16Z",
+  "history_update_utc": "2026-12-01T01:00:57Z",
   "history_sources": {
-    "csv": 0,
-    "wikipedia": 1583
+    "csv": 0
   },
   "history_errors": [],
-  "history_matches": 1585,
+  "history_matches": 1523,
   "results_check_utc": "2026-12-01T00:38:16Z",
   "results_errors": []
 }
