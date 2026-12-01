@@ -1,4 +1,242 @@
 {
+  "adam-gawlas|gerwyn-price": {
+    "w": [
+      0,
+      1
+    ],
+    "last": [
+      {
+        "date": "2025-12-16",
+        "event": "Mundial 2026",
+        "score": [
+          0,
+          3
+        ],
+        "winner": "gerwyn-price"
+      }
+    ]
+  },
+  "adam-gawlas|ryan-searle": {
+    "w": [
+      0,
+      1
+    ],
+    "last": [
+      {
+        "date": "2022-12-16",
+        "event": "Mundial 2023",
+        "score": [
+          0,
+          3
+        ],
+        "winner": "ryan-searle"
+      }
+    ]
+  },
+  "adam-sevada|charlie-manby": {
+    "w": [
+      0,
+      1
+    ],
+    "last": [
+      {
+        "date": "2025-12-16",
+        "event": "Mundial 2026",
+        "score": [
+          0,
+          3
+        ],
+        "winner": "charlie-manby"
+      }
+    ]
+  },
+  "alan-soutar|callan-rydz": {
+    "w": [
+      0,
+      1
+    ],
+    "last": [
+      {
+        "date": "2021-12-28",
+        "event": "Mundial 2022",
+        "score": [
+          1,
+          4
+        ],
+        "winner": "callan-rydz"
+      }
+    ]
+  },
+  "alan-soutar|danny-noppert": {
+    "w": [
+      1,
+      0
+    ],
+    "last": [
+      {
+        "date": "2022-12-28",
+        "event": "Mundial 2023",
+        "score": [
+          4,
+          2
+        ],
+        "winner": "alan-soutar"
+      }
+    ]
+  },
+  "alan-soutar|daryl-gurney": {
+    "w": [
+      1,
+      0
+    ],
+    "last": [
+      {
+        "date": "2022-12-16",
+        "event": "Mundial 2023",
+        "score": [
+          3,
+          0
+        ],
+        "winner": "alan-soutar"
+      }
+    ]
+  },
+  "alan-soutar|gabriel-clemens": {
+    "w": [
+      0,
+      1
+    ],
+    "last": [
+      {
+        "date": "2022-12-28",
+        "event": "Mundial 2023",
+        "score": [
+          1,
+          4
+        ],
+        "winner": "gabriel-clemens"
+      }
+    ]
+  },
+  "alan-soutar|gian-van-veen": {
+    "w": [
+      0,
+      1
+    ],
+    "last": [
+      {
+        "date": "2025-12-16",
+        "event": "Mundial 2026",
+        "score": [
+          1,
+          3
+        ],
+        "winner": "gian-van-veen"
+      }
+    ]
+  },
+  "alan-soutar|mal-cuming": {
+    "w": [
+      1,
+      0
+    ],
+    "last": [
+      {
+        "date": "2022-12-16",
+        "event": "Mundial 2023",
+        "score": [
+          3,
+          0
+        ],
+        "winner": "alan-soutar"
+      }
+    ]
+  },
+  "alan-soutar|mensur-suljovic": {
+    "w": [
+      1,
+      0
+    ],
+    "last": [
+      {
+        "date": "2021-12-16",
+        "event": "Mundial 2022",
+        "score": [
+          3,
+          2
+        ],
+        "winner": "alan-soutar"
+      }
+    ]
+  },
+  "alexander-merkx|chris-dobey": {
+    "w": [
+      0,
+      1
+    ],
+    "last": [
+      {
+        "date": "2024-12-16",
+        "event": "Mundial 2025",
+        "score": [
+          1,
+          3
+        ],
+        "winner": "chris-dobey"
+      }
+    ]
+  },
+  "andrew-gilding|cam-crabtree": {
+    "w": [
+      1,
+      0
+    ],
+    "last": [
+      {
+        "date": "2025-12-16",
+        "event": "Mundial 2026",
+        "score": [
+          3,
+          1
+        ],
+        "winner": "andrew-gilding"
+      }
+    ]
+  },
+  "andrew-gilding|chris-dobey": {
+    "w": [
+      1,
+      0
+    ],
+    "last": [
+      {
+        "date": "2025-12-16",
+        "event": "Mundial 2026",
+        "score": [
+          3,
+          1
+        ],
+        "winner": "andrew-gilding"
+      }
+    ]
+  },
+  "andrew-gilding|dave-chisnall": {
+    "w": [
+      0,
+      1
+    ],
+    "last": [
+      {
+        "date": "2022-12-16",
+        "event": "Mundial 2023",
+        "score": [
+          1,
+          3
+        ],
+        "winner": "dave-chisnall"
+      }
+    ]
+  },
   "andrew-gilding|gerwyn-price": {
     "w": [
       1,
@@ -13,6 +251,210 @@
           0
         ],
         "winner": "andrew-gilding"
+      }
+    ]
+  },
+  "andrew-gilding|luke-littler": {
+    "w": [
+      0,
+      1
+    ],
+    "last": [
+      {
+        "date": "2023-12-16",
+        "event": "Mundial 2024",
+        "score": [
+          1,
+          3
+        ],
+        "winner": "luke-littler"
+      }
+    ]
+  },
+  "andrew-gilding|luke-woodhouse": {
+    "w": [
+      0,
+      1
+    ],
+    "last": [
+      {
+        "date": "2025-12-28",
+        "event": "Mundial 2026",
+        "score": [
+          1,
+          4
+        ],
+        "winner": "luke-woodhouse"
+      }
+    ]
+  },
+  "andrew-gilding|nathan-aspinall": {
+    "w": [
+      0,
+      1
+    ],
+    "last": [
+      {
+        "date": "2024-12-28",
+        "event": "Mundial 2025",
+        "score": [
+          0,
+          4
+        ],
+        "winner": "nathan-aspinall"
+      }
+    ]
+  },
+  "beau-greaves|daryl-gurney": {
+    "w": [
+      0,
+      1
+    ],
+    "last": [
+      {
+        "date": "2025-12-16",
+        "event": "Mundial 2026",
+        "score": [
+          2,
+          3
+        ],
+        "winner": "daryl-gurney"
+      }
+    ]
+  },
+  "beau-greaves|william-o-connor": {
+    "w": [
+      0,
+      1
+    ],
+    "last": [
+      {
+        "date": "2022-12-16",
+        "event": "Mundial 2023",
+        "score": [
+          0,
+          3
+        ],
+        "winner": "william-o-connor"
+      }
+    ]
+  },
+  "ben-robb|connor-scutt": {
+    "w": [
+      0,
+      1
+    ],
+    "last": [
+      {
+        "date": "2024-12-16",
+        "event": "Mundial 2025",
+        "score": [
+          0,
+          3
+        ],
+        "winner": "connor-scutt"
+      }
+    ]
+  },
+  "ben-robb|mickey-mansell": {
+    "w": [
+      0,
+      1
+    ],
+    "last": [
+      {
+        "date": "2022-12-16",
+        "event": "Mundial 2023",
+        "score": [
+          1,
+          3
+        ],
+        "winner": "mickey-mansell"
+      }
+    ]
+  },
+  "ben-robb|richard-veenstra": {
+    "w": [
+      0,
+      1
+    ],
+    "last": [
+      {
+        "date": "2023-12-16",
+        "event": "Mundial 2024",
+        "score": [
+          0,
+          3
+        ],
+        "winner": "richard-veenstra"
+      }
+    ]
+  },
+  "ben-robb|rusty-jake-rodriguez": {
+    "w": [
+      0,
+      1
+    ],
+    "last": [
+      {
+        "date": "2021-12-16",
+        "event": "Mundial 2022",
+        "score": [
+          1,
+          3
+        ],
+        "winner": "rusty-jake-rodriguez"
+      }
+    ]
+  },
+  "bradley-brooks|dirk-van-duijvenbode": {
+    "w": [
+      0,
+      1
+    ],
+    "last": [
+      {
+        "date": "2020-12-16",
+        "event": "Mundial 2021",
+        "score": [
+          2,
+          3
+        ],
+        "winner": "dirk-van-duijvenbode"
+      }
+    ]
+  },
+  "bradley-brooks|joe-cullen": {
+    "w": [
+      0,
+      1
+    ],
+    "last": [
+      {
+        "date": "2025-12-16",
+        "event": "Mundial 2026",
+        "score": [
+          0,
+          3
+        ],
+        "winner": "joe-cullen"
+      }
+    ]
+  },
+  "brendan-dolan|callan-rydz": {
+    "w": [
+      0,
+      1
+    ],
+    "last": [
+      {
+        "date": "2021-12-16",
+        "event": "Mundial 2022",
+        "score": [
+          0,
+          3
+        ],
+        "winner": "callan-rydz"
       }
     ]
   },
@@ -35,10 +477,19 @@
   },
   "brendan-dolan|gary-anderson": {
     "w": [
-      0,
+      1,
       1
     ],
     "last": [
+      {
+        "date": "2023-12-28",
+        "event": "Mundial 2024",
+        "score": [
+          4,
+          3
+        ],
+        "winner": "brendan-dolan"
+      },
       {
         "date": "2019-12-16",
         "event": "Mundial 2020",
@@ -47,6 +498,32 @@
           3
         ],
         "winner": "gary-anderson"
+      }
+    ]
+  },
+  "brendan-dolan|gerwyn-price": {
+    "w": [
+      1,
+      1
+    ],
+    "last": [
+      {
+        "date": "2023-12-28",
+        "event": "Mundial 2024",
+        "score": [
+          4,
+          2
+        ],
+        "winner": "brendan-dolan"
+      },
+      {
+        "date": "2020-12-28",
+        "event": "Mundial 2021",
+        "score": [
+          3,
+          4
+        ],
+        "winner": "gerwyn-price"
       }
     ]
   },
@@ -84,6 +561,23 @@
       }
     ]
   },
+  "brendan-dolan|jonny-clayton": {
+    "w": [
+      0,
+      1
+    ],
+    "last": [
+      {
+        "date": "2022-12-28",
+        "event": "Mundial 2023",
+        "score": [
+          1,
+          4
+        ],
+        "winner": "jonny-clayton"
+      }
+    ]
+  },
   "brendan-dolan|kim-huybrechts": {
     "w": [
       0,
@@ -98,6 +592,83 @@
           3
         ],
         "winner": "kim-huybrechts"
+      }
+    ]
+  },
+  "brendan-dolan|lok-yin-lee": {
+    "w": [
+      1,
+      0
+    ],
+    "last": [
+      {
+        "date": "2024-12-16",
+        "event": "Mundial 2025",
+        "score": [
+          3,
+          0
+        ],
+        "winner": "brendan-dolan"
+      }
+    ]
+  },
+  "brendan-dolan|luke-littler": {
+    "w": [
+      1,
+      1
+    ],
+    "last": [
+      {
+        "date": "2024-01-03",
+        "event": "Mundial 2024",
+        "score": [
+          13,
+          5
+        ],
+        "winner": "brendan-dolan"
+      },
+      {
+        "date": "2024-01-01",
+        "event": "Mundial 2024",
+        "score": [
+          1,
+          5
+        ],
+        "winner": "luke-littler"
+      }
+    ]
+  },
+  "brendan-dolan|michael-van-gerwen": {
+    "w": [
+      0,
+      1
+    ],
+    "last": [
+      {
+        "date": "2024-12-28",
+        "event": "Mundial 2025",
+        "score": [
+          2,
+          4
+        ],
+        "winner": "michael-van-gerwen"
+      }
+    ]
+  },
+  "brendan-dolan|mickey-mansell": {
+    "w": [
+      1,
+      0
+    ],
+    "last": [
+      {
+        "date": "2023-12-16",
+        "event": "Mundial 2024",
+        "score": [
+          3,
+          2
+        ],
+        "winner": "brendan-dolan"
       }
     ]
   },
@@ -144,6 +715,23 @@
       }
     ]
   },
+  "brendan-dolan|ryan-searle": {
+    "w": [
+      0,
+      1
+    ],
+    "last": [
+      {
+        "date": "2025-12-16",
+        "event": "Mundial 2026",
+        "score": [
+          0,
+          3
+        ],
+        "winner": "ryan-searle"
+      }
+    ]
+  },
   "callan-rydz|danny-noppert": {
     "w": [
       0,
@@ -158,6 +746,271 @@
           3
         ],
         "winner": "danny-noppert"
+      }
+    ]
+  },
+  "callan-rydz|daryl-gurney": {
+    "w": [
+      1,
+      0
+    ],
+    "last": [
+      {
+        "date": "2025-12-16",
+        "event": "Mundial 2026",
+        "score": [
+          3,
+          2
+        ],
+        "winner": "callan-rydz"
+      }
+    ]
+  },
+  "callan-rydz|james-wade": {
+    "w": [
+      0,
+      1
+    ],
+    "last": [
+      {
+        "date": "2020-12-16",
+        "event": "Mundial 2021",
+        "score": [
+          0,
+          3
+        ],
+        "winner": "james-wade"
+      }
+    ]
+  },
+  "callan-rydz|josh-rock": {
+    "w": [
+      0,
+      2
+    ],
+    "last": [
+      {
+        "date": "2025-12-28",
+        "event": "Mundial 2026",
+        "score": [
+          1,
+          4
+        ],
+        "winner": "josh-rock"
+      },
+      {
+        "date": "2022-12-16",
+        "event": "Mundial 2023",
+        "score": [
+          0,
+          3
+        ],
+        "winner": "josh-rock"
+      }
+    ]
+  },
+  "callan-rydz|martin-schindler": {
+    "w": [
+      1,
+      0
+    ],
+    "last": [
+      {
+        "date": "2024-12-16",
+        "event": "Mundial 2025",
+        "score": [
+          3,
+          0
+        ],
+        "winner": "callan-rydz"
+      }
+    ]
+  },
+  "callan-rydz|michael-van-gerwen": {
+    "w": [
+      1,
+      1
+    ],
+    "last": [
+      {
+        "date": "2025-01-03",
+        "event": "Mundial 2025",
+        "score": [
+          39011,
+          5
+        ],
+        "winner": "callan-rydz"
+      },
+      {
+        "date": "2025-01-01",
+        "event": "Mundial 2025",
+        "score": [
+          3,
+          5
+        ],
+        "winner": "michael-van-gerwen"
+      }
+    ]
+  },
+  "callan-rydz|nathan-aspinall": {
+    "w": [
+      1,
+      0
+    ],
+    "last": [
+      {
+        "date": "2021-12-28",
+        "event": "Mundial 2022",
+        "score": [
+          4,
+          0
+        ],
+        "winner": "callan-rydz"
+      }
+    ]
+  },
+  "callan-rydz|peter-wright": {
+    "w": [
+      1,
+      1
+    ],
+    "last": [
+      {
+        "date": "2022-01-03",
+        "event": "Mundial 2022",
+        "score": [
+          44,
+          5
+        ],
+        "winner": "callan-rydz"
+      },
+      {
+        "date": "2022-01-01",
+        "event": "Mundial 2022",
+        "score": [
+          4,
+          5
+        ],
+        "winner": "peter-wright"
+      }
+    ]
+  },
+  "callan-rydz|ricardo-pietreczko": {
+    "w": [
+      0,
+      1
+    ],
+    "last": [
+      {
+        "date": "2023-12-16",
+        "event": "Mundial 2024",
+        "score": [
+          2,
+          3
+        ],
+        "winner": "ricardo-pietreczko"
+      }
+    ]
+  },
+  "cameron-menzies|charlie-manby": {
+    "w": [
+      0,
+      1
+    ],
+    "last": [
+      {
+        "date": "2025-12-16",
+        "event": "Mundial 2026",
+        "score": [
+          2,
+          3
+        ],
+        "winner": "charlie-manby"
+      }
+    ]
+  },
+  "cameron-menzies|dave-chisnall": {
+    "w": [
+      0,
+      1
+    ],
+    "last": [
+      {
+        "date": "2023-12-16",
+        "event": "Mundial 2024",
+        "score": [
+          1,
+          3
+        ],
+        "winner": "dave-chisnall"
+      }
+    ]
+  },
+  "cameron-menzies|rusty-jake-rodriguez": {
+    "w": [
+      1,
+      0
+    ],
+    "last": [
+      {
+        "date": "2023-12-16",
+        "event": "Mundial 2024",
+        "score": [
+          3,
+          0
+        ],
+        "winner": "cameron-menzies"
+      }
+    ]
+  },
+  "charlie-manby|gian-van-veen": {
+    "w": [
+      0,
+      1
+    ],
+    "last": [
+      {
+        "date": "2026-01-03",
+        "event": "Mundial 2026",
+        "score": [
+          1,
+          47
+        ],
+        "winner": "gian-van-veen"
+      }
+    ]
+  },
+  "charlie-manby|ricky-evans": {
+    "w": [
+      1,
+      0
+    ],
+    "last": [
+      {
+        "date": "2025-12-28",
+        "event": "Mundial 2026",
+        "score": [
+          4,
+          2
+        ],
+        "winner": "charlie-manby"
+      }
+    ]
+  },
+  "chris-dobey|daryl-gurney": {
+    "w": [
+      0,
+      1
+    ],
+    "last": [
+      {
+        "date": "2020-12-28",
+        "event": "Mundial 2021",
+        "score": [
+          1,
+          4
+        ],
+        "winner": "daryl-gurney"
       }
     ]
   },
@@ -180,10 +1033,19 @@
   },
   "chris-dobey|gary-anderson": {
     "w": [
-      0,
+      1,
       1
     ],
     "last": [
+      {
+        "date": "2022-12-28",
+        "event": "Mundial 2023",
+        "score": [
+          4,
+          1
+        ],
+        "winner": "chris-dobey"
+      },
       {
         "date": "2018-12-20",
         "event": "Mundial 2019",
@@ -195,6 +1057,221 @@
       }
     ]
   },
+  "chris-dobey|gerwyn-price": {
+    "w": [
+      1,
+      1
+    ],
+    "last": [
+      {
+        "date": "2025-01-03",
+        "event": "Mundial 2025",
+        "score": [
+          5,
+          34
+        ],
+        "winner": "gerwyn-price"
+      },
+      {
+        "date": "2025-01-01",
+        "event": "Mundial 2025",
+        "score": [
+          5,
+          3
+        ],
+        "winner": "chris-dobey"
+      }
+    ]
+  },
+  "chris-dobey|josh-rock": {
+    "w": [
+      1,
+      0
+    ],
+    "last": [
+      {
+        "date": "2024-12-28",
+        "event": "Mundial 2025",
+        "score": [
+          4,
+          2
+        ],
+        "winner": "chris-dobey"
+      }
+    ]
+  },
+  "chris-dobey|kevin-doets": {
+    "w": [
+      1,
+      0
+    ],
+    "last": [
+      {
+        "date": "2024-12-28",
+        "event": "Mundial 2025",
+        "score": [
+          4,
+          3
+        ],
+        "winner": "chris-dobey"
+      }
+    ]
+  },
+  "chris-dobey|luke-humphries": {
+    "w": [
+      0,
+      1
+    ],
+    "last": [
+      {
+        "date": "2021-12-28",
+        "event": "Mundial 2022",
+        "score": [
+          3,
+          4
+        ],
+        "winner": "luke-humphries"
+      }
+    ]
+  },
+  "chris-dobey|michael-smith": {
+    "w": [
+      1,
+      0
+    ],
+    "last": [
+      {
+        "date": "2023-12-28",
+        "event": "Mundial 2024",
+        "score": [
+          4,
+          0
+        ],
+        "winner": "chris-dobey"
+      }
+    ]
+  },
+  "chris-dobey|michael-van-gerwen": {
+    "w": [
+      1,
+      2
+    ],
+    "last": [
+      {
+        "date": "2025-01-02",
+        "event": "Mundial 2025",
+        "score": [
+          1,
+          6
+        ],
+        "winner": "michael-van-gerwen"
+      },
+      {
+        "date": "2023-01-03",
+        "event": "Mundial 2023",
+        "score": [
+          1002023205511202315202219202025202220221125161349202320551110202219202217202320230117000407100198610320232120223202320230103200634198610,
+          5
+        ],
+        "winner": "chris-dobey"
+      },
+      {
+        "date": "2023-01-01",
+        "event": "Mundial 2023",
+        "score": [
+          0,
+          5
+        ],
+        "winner": "michael-van-gerwen"
+      }
+    ]
+  },
+  "chris-dobey|rob-cross": {
+    "w": [
+      1,
+      2
+    ],
+    "last": [
+      {
+        "date": "2024-01-03",
+        "event": "Mundial 2024",
+        "score": [
+          4,
+          52
+        ],
+        "winner": "rob-cross"
+      },
+      {
+        "date": "2024-01-01",
+        "event": "Mundial 2024",
+        "score": [
+          4,
+          5
+        ],
+        "winner": "rob-cross"
+      },
+      {
+        "date": "2022-12-28",
+        "event": "Mundial 2023",
+        "score": [
+          4,
+          2
+        ],
+        "winner": "chris-dobey"
+      }
+    ]
+  },
+  "chris-dobey|ross-smith": {
+    "w": [
+      1,
+      0
+    ],
+    "last": [
+      {
+        "date": "2023-12-28",
+        "event": "Mundial 2024",
+        "score": [
+          4,
+          2
+        ],
+        "winner": "chris-dobey"
+      }
+    ]
+  },
+  "chris-dobey|rusty-jake-rodriguez": {
+    "w": [
+      1,
+      0
+    ],
+    "last": [
+      {
+        "date": "2021-12-16",
+        "event": "Mundial 2022",
+        "score": [
+          3,
+          2
+        ],
+        "winner": "chris-dobey"
+      }
+    ]
+  },
+  "chris-dobey|william-o-connor": {
+    "w": [
+      1,
+      0
+    ],
+    "last": [
+      {
+        "date": "2023-12-16",
+        "event": "Mundial 2024",
+        "score": [
+          3,
+          2
+        ],
+        "winner": "chris-dobey"
+      }
+    ]
+  },
   "christian-kist|luke-littler": {
     "w": [
       0,
@@ -202,13 +1279,30 @@
     ],
     "last": [
       {
-        "date": "2023-12-20",
+        "date": "2023-12-16",
         "event": "Mundial 2024",
         "score": [
           0,
           3
         ],
         "winner": "luke-littler"
+      }
+    ]
+  },
+  "christian-kist|madars-razma": {
+    "w": [
+      0,
+      1
+    ],
+    "last": [
+      {
+        "date": "2024-12-16",
+        "event": "Mundial 2025",
+        "score": [
+          1,
+          3
+        ],
+        "winner": "madars-razma"
       }
     ]
   },
@@ -229,6 +1323,91 @@
       }
     ]
   },
+  "connor-scutt|damon-heta": {
+    "w": [
+      0,
+      1
+    ],
+    "last": [
+      {
+        "date": "2024-12-16",
+        "event": "Mundial 2025",
+        "score": [
+          1,
+          3
+        ],
+        "winner": "damon-heta"
+      }
+    ]
+  },
+  "connor-scutt|gary-anderson": {
+    "w": [
+      0,
+      1
+    ],
+    "last": [
+      {
+        "date": "2025-12-16",
+        "event": "Mundial 2026",
+        "score": [
+          1,
+          3
+        ],
+        "winner": "gary-anderson"
+      }
+    ]
+  },
+  "connor-scutt|gerwyn-price": {
+    "w": [
+      0,
+      1
+    ],
+    "last": [
+      {
+        "date": "2023-12-16",
+        "event": "Mundial 2024",
+        "score": [
+          0,
+          3
+        ],
+        "winner": "gerwyn-price"
+      }
+    ]
+  },
+  "cor-dekker|rob-cross": {
+    "w": [
+      0,
+      1
+    ],
+    "last": [
+      {
+        "date": "2025-12-16",
+        "event": "Mundial 2026",
+        "score": [
+          0,
+          3
+        ],
+        "winner": "rob-cross"
+      }
+    ]
+  },
+  "cristo-reyes|gian-van-veen": {
+    "w": [
+      0,
+      1
+    ],
+    "last": [
+      {
+        "date": "2025-12-16",
+        "event": "Mundial 2026",
+        "score": [
+          1,
+          3
+        ],
+        "winner": "gian-van-veen"
+      }
+    ]
+  },
   "cristo-reyes|rob-cross": {
     "w": [
       0,
@@ -246,6 +1425,100 @@
       }
     ]
   },
+  "damon-heta|joe-cullen": {
+    "w": [
+      0,
+      1
+    ],
+    "last": [
+      {
+        "date": "2022-12-28",
+        "event": "Mundial 2023",
+        "score": [
+          0,
+          4
+        ],
+        "winner": "joe-cullen"
+      }
+    ]
+  },
+  "damon-heta|luke-woodhouse": {
+    "w": [
+      1,
+      1
+    ],
+    "last": [
+      {
+        "date": "2024-12-28",
+        "event": "Mundial 2025",
+        "score": [
+          3,
+          4
+        ],
+        "winner": "luke-woodhouse"
+      },
+      {
+        "date": "2021-12-16",
+        "event": "Mundial 2022",
+        "score": [
+          3,
+          1
+        ],
+        "winner": "damon-heta"
+      }
+    ]
+  },
+  "damon-heta|peter-wright": {
+    "w": [
+      0,
+      1
+    ],
+    "last": [
+      {
+        "date": "2021-12-28",
+        "event": "Mundial 2022",
+        "score": [
+          2,
+          4
+        ],
+        "winner": "peter-wright"
+      }
+    ]
+  },
+  "damon-heta|rob-cross": {
+    "w": [
+      0,
+      1
+    ],
+    "last": [
+      {
+        "date": "2025-12-28",
+        "event": "Mundial 2026",
+        "score": [
+          0,
+          4
+        ],
+        "winner": "rob-cross"
+      }
+    ]
+  },
+  "damon-heta|scott-williams": {
+    "w": [
+      0,
+      1
+    ],
+    "last": [
+      {
+        "date": "2023-12-28",
+        "event": "Mundial 2024",
+        "score": [
+          1,
+          4
+        ],
+        "winner": "scott-williams"
+      }
+    ]
+  },
   "daniel-larsson|kim-huybrechts": {
     "w": [
       0,
@@ -260,6 +1533,74 @@
           3
         ],
         "winner": "kim-huybrechts"
+      }
+    ]
+  },
+  "danny-noppert|dave-chisnall": {
+    "w": [
+      0,
+      1
+    ],
+    "last": [
+      {
+        "date": "2020-12-28",
+        "event": "Mundial 2021",
+        "score": [
+          2,
+          4
+        ],
+        "winner": "dave-chisnall"
+      }
+    ]
+  },
+  "danny-noppert|david-cameron": {
+    "w": [
+      1,
+      0
+    ],
+    "last": [
+      {
+        "date": "2022-12-16",
+        "event": "Mundial 2023",
+        "score": [
+          3,
+          1
+        ],
+        "winner": "danny-noppert"
+      }
+    ]
+  },
+  "danny-noppert|jurjen-van-der-velde": {
+    "w": [
+      1,
+      0
+    ],
+    "last": [
+      {
+        "date": "2025-12-16",
+        "event": "Mundial 2026",
+        "score": [
+          3,
+          1
+        ],
+        "winner": "danny-noppert"
+      }
+    ]
+  },
+  "danny-noppert|justin-hood": {
+    "w": [
+      0,
+      1
+    ],
+    "last": [
+      {
+        "date": "2025-12-16",
+        "event": "Mundial 2026",
+        "score": [
+          2,
+          3
+        ],
+        "winner": "justin-hood"
       }
     ]
   },
@@ -297,6 +1638,57 @@
       }
     ]
   },
+  "danny-noppert|ryan-joyce": {
+    "w": [
+      0,
+      1
+    ],
+    "last": [
+      {
+        "date": "2024-12-16",
+        "event": "Mundial 2025",
+        "score": [
+          1,
+          3
+        ],
+        "winner": "ryan-joyce"
+      }
+    ]
+  },
+  "danny-noppert|ryan-searle": {
+    "w": [
+      0,
+      1
+    ],
+    "last": [
+      {
+        "date": "2021-12-28",
+        "event": "Mundial 2022",
+        "score": [
+          2,
+          4
+        ],
+        "winner": "ryan-searle"
+      }
+    ]
+  },
+  "danny-noppert|scott-williams": {
+    "w": [
+      0,
+      1
+    ],
+    "last": [
+      {
+        "date": "2023-12-16",
+        "event": "Mundial 2024",
+        "score": [
+          0,
+          3
+        ],
+        "winner": "scott-williams"
+      }
+    ]
+  },
   "darius-labanauskas|ian-white": {
     "w": [
       1,
@@ -311,6 +1703,23 @@
           1
         ],
         "winner": "darius-labanauskas"
+      }
+    ]
+  },
+  "darius-labanauskas|luke-littler": {
+    "w": [
+      0,
+      1
+    ],
+    "last": [
+      {
+        "date": "2025-12-16",
+        "event": "Mundial 2026",
+        "score": [
+          0,
+          3
+        ],
+        "winner": "luke-littler"
       }
     ]
   },
@@ -357,6 +1766,23 @@
       }
     ]
   },
+  "darius-labanauskas|mike-de-decker": {
+    "w": [
+      0,
+      1
+    ],
+    "last": [
+      {
+        "date": "2021-12-16",
+        "event": "Mundial 2022",
+        "score": [
+          1,
+          3
+        ],
+        "winner": "mike-de-decker"
+      }
+    ]
+  },
   "darius-labanauskas|raymond-van-barneveld": {
     "w": [
       1,
@@ -371,6 +1797,83 @@
           2
         ],
         "winner": "darius-labanauskas"
+      }
+    ]
+  },
+  "darius-labanauskas|ross-smith": {
+    "w": [
+      0,
+      1
+    ],
+    "last": [
+      {
+        "date": "2022-12-16",
+        "event": "Mundial 2023",
+        "score": [
+          1,
+          3
+        ],
+        "winner": "ross-smith"
+      }
+    ]
+  },
+  "darius-labanauskas|ryan-joyce": {
+    "w": [
+      0,
+      1
+    ],
+    "last": [
+      {
+        "date": "2024-12-16",
+        "event": "Mundial 2025",
+        "score": [
+          1,
+          3
+        ],
+        "winner": "ryan-joyce"
+      }
+    ]
+  },
+  "daryl-gurney|dave-chisnall": {
+    "w": [
+      0,
+      1
+    ],
+    "last": [
+      {
+        "date": "2023-12-28",
+        "event": "Mundial 2024",
+        "score": [
+          2,
+          4
+        ],
+        "winner": "dave-chisnall"
+      }
+    ]
+  },
+  "daryl-gurney|gerwyn-price": {
+    "w": [
+      1,
+      1
+    ],
+    "last": [
+      {
+        "date": "2021-01-03",
+        "event": "Mundial 2021",
+        "score": [
+          480152020100140180,
+          5
+        ],
+        "winner": "daryl-gurney"
+      },
+      {
+        "date": "2021-01-01",
+        "event": "Mundial 2021",
+        "score": [
+          4,
+          5
+        ],
+        "winner": "gerwyn-price"
       }
     ]
   },
@@ -391,6 +1894,23 @@
       }
     ]
   },
+  "daryl-gurney|jonny-clayton": {
+    "w": [
+      0,
+      1
+    ],
+    "last": [
+      {
+        "date": "2024-12-28",
+        "event": "Mundial 2025",
+        "score": [
+          3,
+          4
+        ],
+        "winner": "jonny-clayton"
+      }
+    ]
+  },
   "daryl-gurney|michael-van-gerwen": {
     "w": [
       0,
@@ -405,6 +1925,49 @@
           5
         ],
         "winner": "michael-van-gerwen"
+      }
+    ]
+  },
+  "daryl-gurney|ricky-evans": {
+    "w": [
+      2,
+      0
+    ],
+    "last": [
+      {
+        "date": "2023-12-28",
+        "event": "Mundial 2024",
+        "score": [
+          4,
+          2
+        ],
+        "winner": "daryl-gurney"
+      },
+      {
+        "date": "2021-12-16",
+        "event": "Mundial 2022",
+        "score": [
+          3,
+          1
+        ],
+        "winner": "daryl-gurney"
+      }
+    ]
+  },
+  "daryl-gurney|rob-cross": {
+    "w": [
+      0,
+      1
+    ],
+    "last": [
+      {
+        "date": "2021-12-28",
+        "event": "Mundial 2022",
+        "score": [
+          3,
+          4
+        ],
+        "winner": "rob-cross"
       }
     ]
   },
@@ -425,12 +1988,72 @@
       }
     ]
   },
+  "daryl-gurney|william-o-connor": {
+    "w": [
+      1,
+      0
+    ],
+    "last": [
+      {
+        "date": "2020-12-16",
+        "event": "Mundial 2021",
+        "score": [
+          3,
+          2
+        ],
+        "winner": "daryl-gurney"
+      }
+    ]
+  },
+  "dave-chisnall|fallon-sherrock": {
+    "w": [
+      1,
+      0
+    ],
+    "last": [
+      {
+        "date": "2025-12-16",
+        "event": "Mundial 2026",
+        "score": [
+          3,
+          0
+        ],
+        "winner": "dave-chisnall"
+      }
+    ]
+  },
+  "dave-chisnall|gabriel-clemens": {
+    "w": [
+      1,
+      0
+    ],
+    "last": [
+      {
+        "date": "2023-12-28",
+        "event": "Mundial 2024",
+        "score": [
+          4,
+          1
+        ],
+        "winner": "dave-chisnall"
+      }
+    ]
+  },
   "dave-chisnall|gary-anderson": {
     "w": [
       0,
-      3
+      4
     ],
     "last": [
+      {
+        "date": "2021-01-02",
+        "event": "Mundial 2021",
+        "score": [
+          3,
+          6
+        ],
+        "winner": "gary-anderson"
+      },
       {
         "date": "2019-01-03",
         "event": "Mundial 2019",
@@ -494,6 +2117,305 @@
       }
     ]
   },
+  "dave-chisnall|luke-humphries": {
+    "w": [
+      1,
+      1
+    ],
+    "last": [
+      {
+        "date": "2024-01-03",
+        "event": "Mundial 2024",
+        "score": [
+          19011,
+          5
+        ],
+        "winner": "dave-chisnall"
+      },
+      {
+        "date": "2024-01-01",
+        "event": "Mundial 2024",
+        "score": [
+          1,
+          5
+        ],
+        "winner": "luke-humphries"
+      }
+    ]
+  },
+  "dave-chisnall|michael-van-gerwen": {
+    "w": [
+      2,
+      0
+    ],
+    "last": [
+      {
+        "date": "2021-01-03",
+        "event": "Mundial 2021",
+        "score": [
+          52,
+          0
+        ],
+        "winner": "dave-chisnall"
+      },
+      {
+        "date": "2021-01-01",
+        "event": "Mundial 2021",
+        "score": [
+          5,
+          0
+        ],
+        "winner": "dave-chisnall"
+      }
+    ]
+  },
+  "dave-chisnall|mike-de-decker": {
+    "w": [
+      1,
+      0
+    ],
+    "last": [
+      {
+        "date": "2021-12-16",
+        "event": "Mundial 2022",
+        "score": [
+          3,
+          0
+        ],
+        "winner": "dave-chisnall"
+      }
+    ]
+  },
+  "dave-chisnall|ricardo-pietreczko": {
+    "w": [
+      0,
+      1
+    ],
+    "last": [
+      {
+        "date": "2025-12-16",
+        "event": "Mundial 2026",
+        "score": [
+          2,
+          3
+        ],
+        "winner": "ricardo-pietreczko"
+      }
+    ]
+  },
+  "dave-chisnall|ricky-evans": {
+    "w": [
+      0,
+      1
+    ],
+    "last": [
+      {
+        "date": "2024-12-16",
+        "event": "Mundial 2025",
+        "score": [
+          2,
+          3
+        ],
+        "winner": "ricky-evans"
+      }
+    ]
+  },
+  "dave-chisnall|stephen-bunting": {
+    "w": [
+      0,
+      1
+    ],
+    "last": [
+      {
+        "date": "2022-12-28",
+        "event": "Mundial 2023",
+        "score": [
+          2,
+          4
+        ],
+        "winner": "stephen-bunting"
+      }
+    ]
+  },
+  "david-cameron|mensur-suljovic": {
+    "w": [
+      0,
+      1
+    ],
+    "last": [
+      {
+        "date": "2025-12-16",
+        "event": "Mundial 2026",
+        "score": [
+          1,
+          3
+        ],
+        "winner": "mensur-suljovic"
+      }
+    ]
+  },
+  "david-cameron|ritchie-edhouse": {
+    "w": [
+      1,
+      0
+    ],
+    "last": [
+      {
+        "date": "2022-12-16",
+        "event": "Mundial 2023",
+        "score": [
+          3,
+          2
+        ],
+        "winner": "david-cameron"
+      }
+    ]
+  },
+  "david-munyua|kevin-doets": {
+    "w": [
+      0,
+      1
+    ],
+    "last": [
+      {
+        "date": "2025-12-16",
+        "event": "Mundial 2026",
+        "score": [
+          0,
+          3
+        ],
+        "winner": "kevin-doets"
+      }
+    ]
+  },
+  "david-munyua|mike-de-decker": {
+    "w": [
+      1,
+      0
+    ],
+    "last": [
+      {
+        "date": "2025-12-16",
+        "event": "Mundial 2026",
+        "score": [
+          3,
+          2
+        ],
+        "winner": "david-munyua"
+      }
+    ]
+  },
+  "dirk-van-duijvenbode|gary-anderson": {
+    "w": [
+      1,
+      1
+    ],
+    "last": [
+      {
+        "date": "2021-01-03",
+        "event": "Mundial 2021",
+        "score": [
+          13,
+          5
+        ],
+        "winner": "dirk-van-duijvenbode"
+      },
+      {
+        "date": "2021-01-01",
+        "event": "Mundial 2021",
+        "score": [
+          1,
+          5
+        ],
+        "winner": "gary-anderson"
+      }
+    ]
+  },
+  "dirk-van-duijvenbode|gerwyn-price": {
+    "w": [
+      0,
+      1
+    ],
+    "last": [
+      {
+        "date": "2021-12-28",
+        "event": "Mundial 2022",
+        "score": [
+          1,
+          4
+        ],
+        "winner": "gerwyn-price"
+      }
+    ]
+  },
+  "dirk-van-duijvenbode|james-hurrell": {
+    "w": [
+      0,
+      1
+    ],
+    "last": [
+      {
+        "date": "2025-12-16",
+        "event": "Mundial 2026",
+        "score": [
+          2,
+          3
+        ],
+        "winner": "james-hurrell"
+      }
+    ]
+  },
+  "dirk-van-duijvenbode|karel-sedlacek": {
+    "w": [
+      1,
+      0
+    ],
+    "last": [
+      {
+        "date": "2022-12-16",
+        "event": "Mundial 2023",
+        "score": [
+          3,
+          2
+        ],
+        "winner": "dirk-van-duijvenbode"
+      }
+    ]
+  },
+  "dirk-van-duijvenbode|madars-razma": {
+    "w": [
+      0,
+      1
+    ],
+    "last": [
+      {
+        "date": "2024-12-16",
+        "event": "Mundial 2025",
+        "score": [
+          1,
+          3
+        ],
+        "winner": "madars-razma"
+      }
+    ]
+  },
+  "dirk-van-duijvenbode|michael-van-gerwen": {
+    "w": [
+      0,
+      1
+    ],
+    "last": [
+      {
+        "date": "2022-12-28",
+        "event": "Mundial 2023",
+        "score": [
+          1,
+          4
+        ],
+        "winner": "michael-van-gerwen"
+      }
+    ]
+  },
   "dirk-van-duijvenbode|raymond-van-barneveld": {
     "w": [
       0,
@@ -508,6 +2430,66 @@
           3
         ],
         "winner": "raymond-van-barneveld"
+      }
+    ]
+  },
+  "dirk-van-duijvenbode|rob-cross": {
+    "w": [
+      1,
+      0
+    ],
+    "last": [
+      {
+        "date": "2020-12-16",
+        "event": "Mundial 2021",
+        "score": [
+          3,
+          2
+        ],
+        "winner": "dirk-van-duijvenbode"
+      }
+    ]
+  },
+  "dirk-van-duijvenbode|ross-smith": {
+    "w": [
+      2,
+      0
+    ],
+    "last": [
+      {
+        "date": "2022-12-28",
+        "event": "Mundial 2023",
+        "score": [
+          4,
+          3
+        ],
+        "winner": "dirk-van-duijvenbode"
+      },
+      {
+        "date": "2021-12-28",
+        "event": "Mundial 2022",
+        "score": [
+          4,
+          3
+        ],
+        "winner": "dirk-van-duijvenbode"
+      }
+    ]
+  },
+  "fallon-sherrock|jermaine-wattimena": {
+    "w": [
+      0,
+      1
+    ],
+    "last": [
+      {
+        "date": "2023-12-16",
+        "event": "Mundial 2024",
+        "score": [
+          1,
+          3
+        ],
+        "winner": "jermaine-wattimena"
       }
     ]
   },
@@ -528,6 +2510,236 @@
       }
     ]
   },
+  "fallon-sherrock|ricky-evans": {
+    "w": [
+      0,
+      1
+    ],
+    "last": [
+      {
+        "date": "2022-12-16",
+        "event": "Mundial 2023",
+        "score": [
+          1,
+          3
+        ],
+        "winner": "ricky-evans"
+      }
+    ]
+  },
+  "gabriel-clemens|gerwyn-price": {
+    "w": [
+      2,
+      0
+    ],
+    "last": [
+      {
+        "date": "2023-01-03",
+        "event": "Mundial 2023",
+        "score": [
+          52,
+          1
+        ],
+        "winner": "gabriel-clemens"
+      },
+      {
+        "date": "2023-01-01",
+        "event": "Mundial 2023",
+        "score": [
+          5,
+          1
+        ],
+        "winner": "gabriel-clemens"
+      }
+    ]
+  },
+  "gabriel-clemens|jonny-clayton": {
+    "w": [
+      0,
+      1
+    ],
+    "last": [
+      {
+        "date": "2021-12-28",
+        "event": "Mundial 2022",
+        "score": [
+          0,
+          4
+        ],
+        "winner": "jonny-clayton"
+      }
+    ]
+  },
+  "gabriel-clemens|krzysztof-ratajski": {
+    "w": [
+      0,
+      1
+    ],
+    "last": [
+      {
+        "date": "2020-12-28",
+        "event": "Mundial 2021",
+        "score": [
+          3,
+          4
+        ],
+        "winner": "krzysztof-ratajski"
+      }
+    ]
+  },
+  "gabriel-clemens|luke-humphries": {
+    "w": [
+      0,
+      1
+    ],
+    "last": [
+      {
+        "date": "2025-12-28",
+        "event": "Mundial 2026",
+        "score": [
+          2,
+          4
+        ],
+        "winner": "luke-humphries"
+      }
+    ]
+  },
+  "gabriel-clemens|man-lok-leung": {
+    "w": [
+      1,
+      0
+    ],
+    "last": [
+      {
+        "date": "2023-12-16",
+        "event": "Mundial 2024",
+        "score": [
+          3,
+          1
+        ],
+        "winner": "gabriel-clemens"
+      }
+    ]
+  },
+  "gabriel-clemens|michael-smith": {
+    "w": [
+      0,
+      1
+    ],
+    "last": [
+      {
+        "date": "2023-01-02",
+        "event": "Mundial 2023",
+        "score": [
+          2,
+          6
+        ],
+        "winner": "michael-smith"
+      }
+    ]
+  },
+  "gabriel-clemens|peter-wright": {
+    "w": [
+      1,
+      0
+    ],
+    "last": [
+      {
+        "date": "2020-12-28",
+        "event": "Mundial 2021",
+        "score": [
+          4,
+          3
+        ],
+        "winner": "gabriel-clemens"
+      }
+    ]
+  },
+  "gabriel-clemens|wessel-nijman": {
+    "w": [
+      1,
+      0
+    ],
+    "last": [
+      {
+        "date": "2025-12-16",
+        "event": "Mundial 2026",
+        "score": [
+          3,
+          0
+        ],
+        "winner": "gabriel-clemens"
+      }
+    ]
+  },
+  "gabriel-clemens|william-o-connor": {
+    "w": [
+      1,
+      0
+    ],
+    "last": [
+      {
+        "date": "2022-12-16",
+        "event": "Mundial 2023",
+        "score": [
+          3,
+          0
+        ],
+        "winner": "gabriel-clemens"
+      }
+    ]
+  },
+  "gary-anderson|gerwyn-price": {
+    "w": [
+      0,
+      1
+    ],
+    "last": [
+      {
+        "date": "2021-01-03",
+        "event": "Mundial 2021",
+        "score": [
+          3,
+          71
+        ],
+        "winner": "gerwyn-price"
+      }
+    ]
+  },
+  "gary-anderson|gian-van-veen": {
+    "w": [
+      0,
+      1
+    ],
+    "last": [
+      {
+        "date": "2026-01-02",
+        "event": "Mundial 2026",
+        "score": [
+          3,
+          6
+        ],
+        "winner": "gian-van-veen"
+      }
+    ]
+  },
+  "gary-anderson|ian-white": {
+    "w": [
+      1,
+      0
+    ],
+    "last": [
+      {
+        "date": "2021-12-28",
+        "event": "Mundial 2022",
+        "score": [
+          4,
+          3
+        ],
+        "winner": "gary-anderson"
+      }
+    ]
+  },
   "gary-anderson|james-wade": {
     "w": [
       1,
@@ -545,12 +2757,38 @@
       }
     ]
   },
+  "gary-anderson|jeffrey-de-graaf": {
+    "w": [
+      0,
+      1
+    ],
+    "last": [
+      {
+        "date": "2024-12-16",
+        "event": "Mundial 2025",
+        "score": [
+          0,
+          3
+        ],
+        "winner": "jeffrey-de-graaf"
+      }
+    ]
+  },
   "gary-anderson|jermaine-wattimena": {
     "w": [
-      1,
+      2,
       0
     ],
     "last": [
+      {
+        "date": "2025-12-28",
+        "event": "Mundial 2026",
+        "score": [
+          4,
+          3
+        ],
+        "winner": "gary-anderson"
+      },
       {
         "date": "2018-12-20",
         "event": "Mundial 2019",
@@ -562,12 +2800,98 @@
       }
     ]
   },
-  "gary-anderson|michael-van-gerwen": {
+  "gary-anderson|justin-hood": {
+    "w": [
+      1,
+      0
+    ],
+    "last": [
+      {
+        "date": "2026-01-01",
+        "event": "Mundial 2026",
+        "score": [
+          5,
+          2
+        ],
+        "winner": "gary-anderson"
+      }
+    ]
+  },
+  "gary-anderson|luke-humphries": {
+    "w": [
+      1,
+      0
+    ],
+    "last": [
+      {
+        "date": "2022-01-01",
+        "event": "Mundial 2022",
+        "score": [
+          5,
+          2
+        ],
+        "winner": "gary-anderson"
+      }
+    ]
+  },
+  "gary-anderson|madars-razma": {
     "w": [
       2,
+      0
+    ],
+    "last": [
+      {
+        "date": "2022-12-16",
+        "event": "Mundial 2023",
+        "score": [
+          3,
+          1
+        ],
+        "winner": "gary-anderson"
+      },
+      {
+        "date": "2020-12-16",
+        "event": "Mundial 2021",
+        "score": [
+          3,
+          1
+        ],
+        "winner": "gary-anderson"
+      }
+    ]
+  },
+  "gary-anderson|mensur-suljovic": {
+    "w": [
+      1,
+      0
+    ],
+    "last": [
+      {
+        "date": "2020-12-28",
+        "event": "Mundial 2021",
+        "score": [
+          4,
+          3
+        ],
+        "winner": "gary-anderson"
+      }
+    ]
+  },
+  "gary-anderson|michael-van-gerwen": {
+    "w": [
+      3,
       1
     ],
     "last": [
+      {
+        "date": "2026-01-03",
+        "event": "Mundial 2026",
+        "score": [
+          48,
+          1
+        ],
+        "winner": "gary-anderson"
+      },
       {
         "date": "2019-01-02",
         "event": "Mundial 2019",
@@ -617,9 +2941,18 @@
   "gary-anderson|peter-wright": {
     "w": [
       2,
-      0
+      1
     ],
     "last": [
+      {
+        "date": "2022-01-02",
+        "event": "Mundial 2022",
+        "score": [
+          4,
+          6
+        ],
+        "winner": "peter-wright"
+      },
       {
         "date": "2017-01-02",
         "event": "Mundial 2017",
@@ -657,6 +2990,23 @@
       }
     ]
   },
+  "gary-anderson|rob-cross": {
+    "w": [
+      1,
+      0
+    ],
+    "last": [
+      {
+        "date": "2021-12-28",
+        "event": "Mundial 2022",
+        "score": [
+          4,
+          3
+        ],
+        "winner": "gary-anderson"
+      }
+    ]
+  },
   "gary-anderson|ryan-searle": {
     "w": [
       1,
@@ -674,12 +3024,55 @@
       }
     ]
   },
-  "gerwyn-price|jonny-clayton": {
+  "gemma-hayter|josh-rock": {
     "w": [
       0,
       1
     ],
     "last": [
+      {
+        "date": "2025-12-16",
+        "event": "Mundial 2026",
+        "score": [
+          1,
+          3
+        ],
+        "winner": "josh-rock"
+      }
+    ]
+  },
+  "gerwyn-price|joe-cullen": {
+    "w": [
+      1,
+      0
+    ],
+    "last": [
+      {
+        "date": "2024-12-28",
+        "event": "Mundial 2025",
+        "score": [
+          4,
+          3
+        ],
+        "winner": "gerwyn-price"
+      }
+    ]
+  },
+  "gerwyn-price|jonny-clayton": {
+    "w": [
+      1,
+      1
+    ],
+    "last": [
+      {
+        "date": "2024-12-28",
+        "event": "Mundial 2025",
+        "score": [
+          4,
+          2
+        ],
+        "winner": "gerwyn-price"
+      },
       {
         "date": "2016-12-16",
         "event": "Mundial 2017",
@@ -688,6 +3081,83 @@
           3
         ],
         "winner": "jonny-clayton"
+      }
+    ]
+  },
+  "gerwyn-price|keane-barry": {
+    "w": [
+      1,
+      0
+    ],
+    "last": [
+      {
+        "date": "2024-12-16",
+        "event": "Mundial 2025",
+        "score": [
+          3,
+          0
+        ],
+        "winner": "gerwyn-price"
+      }
+    ]
+  },
+  "gerwyn-price|kim-huybrechts": {
+    "w": [
+      1,
+      0
+    ],
+    "last": [
+      {
+        "date": "2021-12-28",
+        "event": "Mundial 2022",
+        "score": [
+          4,
+          3
+        ],
+        "winner": "gerwyn-price"
+      }
+    ]
+  },
+  "gerwyn-price|luke-woodhouse": {
+    "w": [
+      1,
+      0
+    ],
+    "last": [
+      {
+        "date": "2022-12-16",
+        "event": "Mundial 2023",
+        "score": [
+          3,
+          1
+        ],
+        "winner": "gerwyn-price"
+      }
+    ]
+  },
+  "gerwyn-price|michael-smith": {
+    "w": [
+      0,
+      2
+    ],
+    "last": [
+      {
+        "date": "2022-01-03",
+        "event": "Mundial 2022",
+        "score": [
+          4,
+          52
+        ],
+        "winner": "michael-smith"
+      },
+      {
+        "date": "2022-01-01",
+        "event": "Mundial 2022",
+        "score": [
+          4,
+          5
+        ],
+        "winner": "michael-smith"
       }
     ]
   },
@@ -734,6 +3204,57 @@
       }
     ]
   },
+  "gerwyn-price|raymond-van-barneveld": {
+    "w": [
+      1,
+      0
+    ],
+    "last": [
+      {
+        "date": "2022-12-28",
+        "event": "Mundial 2023",
+        "score": [
+          4,
+          0
+        ],
+        "winner": "gerwyn-price"
+      }
+    ]
+  },
+  "gerwyn-price|ritchie-edhouse": {
+    "w": [
+      1,
+      0
+    ],
+    "last": [
+      {
+        "date": "2021-12-16",
+        "event": "Mundial 2022",
+        "score": [
+          3,
+          1
+        ],
+        "winner": "gerwyn-price"
+      }
+    ]
+  },
+  "gerwyn-price|stephen-bunting": {
+    "w": [
+      1,
+      0
+    ],
+    "last": [
+      {
+        "date": "2021-01-02",
+        "event": "Mundial 2021",
+        "score": [
+          6,
+          4
+        ],
+        "winner": "gerwyn-price"
+      }
+    ]
+  },
   "gerwyn-price|william-o-connor": {
     "w": [
       1,
@@ -751,7 +3272,237 @@
       }
     ]
   },
+  "gian-van-veen|luke-humphries": {
+    "w": [
+      1,
+      0
+    ],
+    "last": [
+      {
+        "date": "2026-01-01",
+        "event": "Mundial 2026",
+        "score": [
+          5,
+          1
+        ],
+        "winner": "gian-van-veen"
+      }
+    ]
+  },
   "gian-van-veen|luke-littler": {
+    "w": [
+      1,
+      1
+    ],
+    "last": [
+      {
+        "date": "2026-01-03",
+        "event": "Mundial 2026",
+        "score": [
+          11,
+          7
+        ],
+        "winner": "gian-van-veen"
+      },
+      {
+        "date": "2026-01-03",
+        "event": "Mundial 2026",
+        "score": [
+          1,
+          7
+        ],
+        "winner": "luke-littler"
+      }
+    ]
+  },
+  "gian-van-veen|madars-razma": {
+    "w": [
+      1,
+      0
+    ],
+    "last": [
+      {
+        "date": "2025-12-28",
+        "event": "Mundial 2026",
+        "score": [
+          4,
+          1
+        ],
+        "winner": "gian-van-veen"
+      }
+    ]
+  },
+  "gian-van-veen|man-lok-leung": {
+    "w": [
+      0,
+      1
+    ],
+    "last": [
+      {
+        "date": "2023-12-16",
+        "event": "Mundial 2024",
+        "score": [
+          2,
+          3
+        ],
+        "winner": "man-lok-leung"
+      }
+    ]
+  },
+  "gian-van-veen|ricardo-pietreczko": {
+    "w": [
+      0,
+      1
+    ],
+    "last": [
+      {
+        "date": "2024-12-16",
+        "event": "Mundial 2025",
+        "score": [
+          1,
+          3
+        ],
+        "winner": "ricardo-pietreczko"
+      }
+    ]
+  },
+  "haruki-muramatsu|scott-williams": {
+    "w": [
+      0,
+      1
+    ],
+    "last": [
+      {
+        "date": "2023-12-16",
+        "event": "Mundial 2024",
+        "score": [
+          1,
+          3
+        ],
+        "winner": "scott-williams"
+      }
+    ]
+  },
+  "ian-white|kim-huybrechts": {
+    "w": [
+      0,
+      1
+    ],
+    "last": [
+      {
+        "date": "2020-12-16",
+        "event": "Mundial 2021",
+        "score": [
+          1,
+          3
+        ],
+        "winner": "kim-huybrechts"
+      }
+    ]
+  },
+  "ian-white|luke-littler": {
+    "w": [
+      0,
+      1
+    ],
+    "last": [
+      {
+        "date": "2024-12-28",
+        "event": "Mundial 2025",
+        "score": [
+          1,
+          4
+        ],
+        "winner": "luke-littler"
+      }
+    ]
+  },
+  "ian-white|ritchie-edhouse": {
+    "w": [
+      1,
+      0
+    ],
+    "last": [
+      {
+        "date": "2024-12-16",
+        "event": "Mundial 2025",
+        "score": [
+          3,
+          1
+        ],
+        "winner": "ian-white"
+      }
+    ]
+  },
+  "ian-white|rob-cross": {
+    "w": [
+      0,
+      1
+    ],
+    "last": [
+      {
+        "date": "2025-12-16",
+        "event": "Mundial 2026",
+        "score": [
+          1,
+          3
+        ],
+        "winner": "rob-cross"
+      }
+    ]
+  },
+  "jamai-van-den-herik|madars-razma": {
+    "w": [
+      0,
+      1
+    ],
+    "last": [
+      {
+        "date": "2025-12-16",
+        "event": "Mundial 2026",
+        "score": [
+          1,
+          3
+        ],
+        "winner": "madars-razma"
+      }
+    ]
+  },
+  "james-hurrell|jim-long": {
+    "w": [
+      1,
+      0
+    ],
+    "last": [
+      {
+        "date": "2024-12-16",
+        "event": "Mundial 2025",
+        "score": [
+          3,
+          0
+        ],
+        "winner": "james-hurrell"
+      }
+    ]
+  },
+  "james-hurrell|michael-van-gerwen": {
+    "w": [
+      0,
+      1
+    ],
+    "last": [
+      {
+        "date": "2024-12-16",
+        "event": "Mundial 2025",
+        "score": [
+          0,
+          3
+        ],
+        "winner": "michael-van-gerwen"
+      }
+    ]
+  },
+  "james-hurrell|ryan-searle": {
     "w": [
       0,
       1
@@ -761,10 +3512,78 @@
         "date": "2026-01-03",
         "event": "Mundial 2026",
         "score": [
-          1,
-          7
+          0,
+          44
         ],
-        "winner": "luke-littler"
+        "winner": "ryan-searle"
+      }
+    ]
+  },
+  "james-hurrell|stephen-bunting": {
+    "w": [
+      1,
+      0
+    ],
+    "last": [
+      {
+        "date": "2025-12-28",
+        "event": "Mundial 2026",
+        "score": [
+          4,
+          3
+        ],
+        "winner": "james-hurrell"
+      }
+    ]
+  },
+  "james-wade|jermaine-wattimena": {
+    "w": [
+      0,
+      1
+    ],
+    "last": [
+      {
+        "date": "2024-12-16",
+        "event": "Mundial 2025",
+        "score": [
+          0,
+          3
+        ],
+        "winner": "jermaine-wattimena"
+      }
+    ]
+  },
+  "james-wade|maik-kuivenhoven": {
+    "w": [
+      1,
+      0
+    ],
+    "last": [
+      {
+        "date": "2021-12-16",
+        "event": "Mundial 2022",
+        "score": [
+          3,
+          1
+        ],
+        "winner": "james-wade"
+      }
+    ]
+  },
+  "james-wade|michael-smith": {
+    "w": [
+      0,
+      1
+    ],
+    "last": [
+      {
+        "date": "2022-01-02",
+        "event": "Mundial 2022",
+        "score": [
+          3,
+          6
+        ],
+        "winner": "michael-smith"
       }
     ]
   },
@@ -819,6 +3638,23 @@
       }
     ]
   },
+  "james-wade|ricky-evans": {
+    "w": [
+      0,
+      1
+    ],
+    "last": [
+      {
+        "date": "2025-12-16",
+        "event": "Mundial 2026",
+        "score": [
+          2,
+          3
+        ],
+        "winner": "ricky-evans"
+      }
+    ]
+  },
   "james-wade|ritchie-edhouse": {
     "w": [
       1,
@@ -850,6 +3686,91 @@
           4
         ],
         "winner": "ryan-joyce"
+      }
+    ]
+  },
+  "james-wade|stephen-bunting": {
+    "w": [
+      0,
+      1
+    ],
+    "last": [
+      {
+        "date": "2020-12-28",
+        "event": "Mundial 2021",
+        "score": [
+          2,
+          4
+        ],
+        "winner": "stephen-bunting"
+      }
+    ]
+  },
+  "jeffrey-de-graaf|michael-van-gerwen": {
+    "w": [
+      0,
+      1
+    ],
+    "last": [
+      {
+        "date": "2024-12-28",
+        "event": "Mundial 2025",
+        "score": [
+          2,
+          4
+        ],
+        "winner": "michael-van-gerwen"
+      }
+    ]
+  },
+  "jeffrey-de-graaf|paolo-nebrida": {
+    "w": [
+      1,
+      0
+    ],
+    "last": [
+      {
+        "date": "2024-12-28",
+        "event": "Mundial 2025",
+        "score": [
+          4,
+          1
+        ],
+        "winner": "jeffrey-de-graaf"
+      }
+    ]
+  },
+  "jeffrey-de-graaf|ritchie-edhouse": {
+    "w": [
+      1,
+      0
+    ],
+    "last": [
+      {
+        "date": "2023-12-16",
+        "event": "Mundial 2024",
+        "score": [
+          3,
+          2
+        ],
+        "winner": "jeffrey-de-graaf"
+      }
+    ]
+  },
+  "jeffrey-de-graaf|rob-cross": {
+    "w": [
+      0,
+      1
+    ],
+    "last": [
+      {
+        "date": "2023-12-28",
+        "event": "Mundial 2024",
+        "score": [
+          2,
+          4
+        ],
+        "winner": "rob-cross"
       }
     ]
   },
@@ -921,6 +3842,23 @@
       }
     ]
   },
+  "jeffrey-de-zwaan|ryan-searle": {
+    "w": [
+      0,
+      1
+    ],
+    "last": [
+      {
+        "date": "2020-12-16",
+        "event": "Mundial 2021",
+        "score": [
+          0,
+          3
+        ],
+        "winner": "ryan-searle"
+      }
+    ]
+  },
   "jermaine-wattimena|joe-cullen": {
     "w": [
       1,
@@ -955,6 +3893,23 @@
       }
     ]
   },
+  "jermaine-wattimena|martin-schindler": {
+    "w": [
+      0,
+      1
+    ],
+    "last": [
+      {
+        "date": "2023-12-16",
+        "event": "Mundial 2024",
+        "score": [
+          1,
+          3
+        ],
+        "winner": "martin-schindler"
+      }
+    ]
+  },
   "jermaine-wattimena|mensur-suljovic": {
     "w": [
       0,
@@ -969,6 +3924,40 @@
           3
         ],
         "winner": "mensur-suljovic"
+      }
+    ]
+  },
+  "jermaine-wattimena|peter-wright": {
+    "w": [
+      0,
+      1
+    ],
+    "last": [
+      {
+        "date": "2024-12-28",
+        "event": "Mundial 2025",
+        "score": [
+          2,
+          4
+        ],
+        "winner": "peter-wright"
+      }
+    ]
+  },
+  "jermaine-wattimena|scott-williams": {
+    "w": [
+      1,
+      0
+    ],
+    "last": [
+      {
+        "date": "2025-12-16",
+        "event": "Mundial 2026",
+        "score": [
+          3,
+          2
+        ],
+        "winner": "jermaine-wattimena"
       }
     ]
   },
@@ -989,12 +3978,89 @@
       }
     ]
   },
-  "joe-cullen|michael-van-gerwen": {
+  "joe-cullen|jonny-clayton": {
+    "w": [
+      1,
+      0
+    ],
+    "last": [
+      {
+        "date": "2020-12-28",
+        "event": "Mundial 2021",
+        "score": [
+          4,
+          3
+        ],
+        "winner": "joe-cullen"
+      }
+    ]
+  },
+  "joe-cullen|luke-humphries": {
     "w": [
       0,
       1
     ],
     "last": [
+      {
+        "date": "2023-12-28",
+        "event": "Mundial 2024",
+        "score": [
+          3,
+          4
+        ],
+        "winner": "luke-humphries"
+      }
+    ]
+  },
+  "joe-cullen|mensur-suljovic": {
+    "w": [
+      0,
+      1
+    ],
+    "last": [
+      {
+        "date": "2025-12-16",
+        "event": "Mundial 2026",
+        "score": [
+          1,
+          3
+        ],
+        "winner": "mensur-suljovic"
+      }
+    ]
+  },
+  "joe-cullen|michael-smith": {
+    "w": [
+      0,
+      1
+    ],
+    "last": [
+      {
+        "date": "2022-12-28",
+        "event": "Mundial 2023",
+        "score": [
+          1,
+          4
+        ],
+        "winner": "michael-smith"
+      }
+    ]
+  },
+  "joe-cullen|michael-van-gerwen": {
+    "w": [
+      0,
+      2
+    ],
+    "last": [
+      {
+        "date": "2020-12-28",
+        "event": "Mundial 2021",
+        "score": [
+          3,
+          4
+        ],
+        "winner": "michael-van-gerwen"
+      },
       {
         "date": "2014-12-16",
         "event": "Mundial 2015",
@@ -1023,6 +4089,193 @@
       }
     ]
   },
+  "joe-cullen|ricky-evans": {
+    "w": [
+      1,
+      0
+    ],
+    "last": [
+      {
+        "date": "2022-12-16",
+        "event": "Mundial 2023",
+        "score": [
+          3,
+          1
+        ],
+        "winner": "joe-cullen"
+      }
+    ]
+  },
+  "joe-cullen|ryan-searle": {
+    "w": [
+      1,
+      0
+    ],
+    "last": [
+      {
+        "date": "2023-12-28",
+        "event": "Mundial 2024",
+        "score": [
+          4,
+          2
+        ],
+        "winner": "joe-cullen"
+      }
+    ]
+  },
+  "joe-cullen|wessel-nijman": {
+    "w": [
+      1,
+      0
+    ],
+    "last": [
+      {
+        "date": "2024-12-16",
+        "event": "Mundial 2025",
+        "score": [
+          3,
+          0
+        ],
+        "winner": "joe-cullen"
+      }
+    ]
+  },
+  "jonny-clayton|josh-rock": {
+    "w": [
+      1,
+      0
+    ],
+    "last": [
+      {
+        "date": "2022-12-28",
+        "event": "Mundial 2023",
+        "score": [
+          4,
+          3
+        ],
+        "winner": "jonny-clayton"
+      }
+    ]
+  },
+  "jonny-clayton|keane-barry": {
+    "w": [
+      1,
+      0
+    ],
+    "last": [
+      {
+        "date": "2021-12-16",
+        "event": "Mundial 2022",
+        "score": [
+          3,
+          2
+        ],
+        "winner": "jonny-clayton"
+      }
+    ]
+  },
+  "jonny-clayton|krzysztof-ratajski": {
+    "w": [
+      1,
+      0
+    ],
+    "last": [
+      {
+        "date": "2023-12-28",
+        "event": "Mundial 2024",
+        "score": [
+          4,
+          2
+        ],
+        "winner": "jonny-clayton"
+      }
+    ]
+  },
+  "jonny-clayton|michael-smith": {
+    "w": [
+      0,
+      1
+    ],
+    "last": [
+      {
+        "date": "2021-12-28",
+        "event": "Mundial 2022",
+        "score": [
+          3,
+          4
+        ],
+        "winner": "michael-smith"
+      }
+    ]
+  },
+  "jonny-clayton|mickey-mansell": {
+    "w": [
+      1,
+      0
+    ],
+    "last": [
+      {
+        "date": "2024-12-16",
+        "event": "Mundial 2025",
+        "score": [
+          3,
+          2
+        ],
+        "winner": "jonny-clayton"
+      }
+    ]
+  },
+  "jonny-clayton|niels-zonneveld": {
+    "w": [
+      1,
+      0
+    ],
+    "last": [
+      {
+        "date": "2025-12-28",
+        "event": "Mundial 2026",
+        "score": [
+          4,
+          3
+        ],
+        "winner": "jonny-clayton"
+      }
+    ]
+  },
+  "jonny-clayton|rob-cross": {
+    "w": [
+      0,
+      1
+    ],
+    "last": [
+      {
+        "date": "2023-12-28",
+        "event": "Mundial 2024",
+        "score": [
+          0,
+          4
+        ],
+        "winner": "rob-cross"
+      }
+    ]
+  },
+  "jonny-clayton|ryan-searle": {
+    "w": [
+      0,
+      1
+    ],
+    "last": [
+      {
+        "date": "2026-01-01",
+        "event": "Mundial 2026",
+        "score": [
+          2,
+          5
+        ],
+        "winner": "ryan-searle"
+      }
+    ]
+  },
   "jonny-clayton|stephen-bunting": {
     "w": [
       0,
@@ -1037,6 +4290,219 @@
           4
         ],
         "winner": "stephen-bunting"
+      }
+    ]
+  },
+  "josh-rock|justin-hood": {
+    "w": [
+      1,
+      0
+    ],
+    "last": [
+      {
+        "date": "2026-01-03",
+        "event": "Mundial 2026",
+        "score": [
+          9011,
+          4
+        ],
+        "winner": "josh-rock"
+      }
+    ]
+  },
+  "josh-rock|nathan-aspinall": {
+    "w": [
+      1,
+      0
+    ],
+    "last": [
+      {
+        "date": "2022-12-28",
+        "event": "Mundial 2023",
+        "score": [
+          4,
+          3
+        ],
+        "winner": "josh-rock"
+      }
+    ]
+  },
+  "karel-sedlacek|raymond-smith": {
+    "w": [
+      1,
+      0
+    ],
+    "last": [
+      {
+        "date": "2022-12-16",
+        "event": "Mundial 2023",
+        "score": [
+          3,
+          0
+        ],
+        "winner": "karel-sedlacek"
+      }
+    ]
+  },
+  "karel-sedlacek|ryan-joyce": {
+    "w": [
+      0,
+      1
+    ],
+    "last": [
+      {
+        "date": "2020-12-16",
+        "event": "Mundial 2021",
+        "score": [
+          2,
+          3
+        ],
+        "winner": "ryan-joyce"
+      }
+    ]
+  },
+  "karel-sedlacek|wessel-nijman": {
+    "w": [
+      0,
+      1
+    ],
+    "last": [
+      {
+        "date": "2025-12-16",
+        "event": "Mundial 2026",
+        "score": [
+          0,
+          3
+        ],
+        "winner": "wessel-nijman"
+      }
+    ]
+  },
+  "keane-barry|kim-huybrechts": {
+    "w": [
+      1,
+      0
+    ],
+    "last": [
+      {
+        "date": "2024-12-16",
+        "event": "Mundial 2025",
+        "score": [
+          3,
+          1
+        ],
+        "winner": "keane-barry"
+      }
+    ]
+  },
+  "keane-barry|martin-schindler": {
+    "w": [
+      0,
+      1
+    ],
+    "last": [
+      {
+        "date": "2025-12-16",
+        "event": "Mundial 2026",
+        "score": [
+          0,
+          3
+        ],
+        "winner": "martin-schindler"
+      }
+    ]
+  },
+  "keane-barry|michael-van-gerwen": {
+    "w": [
+      0,
+      1
+    ],
+    "last": [
+      {
+        "date": "2023-12-16",
+        "event": "Mundial 2024",
+        "score": [
+          0,
+          3
+        ],
+        "winner": "michael-van-gerwen"
+      }
+    ]
+  },
+  "kevin-doets|krzysztof-ratajski": {
+    "w": [
+      1,
+      0
+    ],
+    "last": [
+      {
+        "date": "2024-12-28",
+        "event": "Mundial 2025",
+        "score": [
+          4,
+          3
+        ],
+        "winner": "kevin-doets"
+      }
+    ]
+  },
+  "kevin-doets|luke-humphries": {
+    "w": [
+      1,
+      0
+    ],
+    "last": [
+      {
+        "date": "2026-01-03",
+        "event": "Mundial 2026",
+        "score": [
+          16,
+          4
+        ],
+        "winner": "kevin-doets"
+      }
+    ]
+  },
+  "kevin-doets|michael-smith": {
+    "w": [
+      1,
+      1
+    ],
+    "last": [
+      {
+        "date": "2024-12-16",
+        "event": "Mundial 2025",
+        "score": [
+          3,
+          2
+        ],
+        "winner": "kevin-doets"
+      },
+      {
+        "date": "2023-12-16",
+        "event": "Mundial 2024",
+        "score": [
+          2,
+          3
+        ],
+        "winner": "michael-smith"
+      }
+    ]
+  },
+  "kevin-doets|nathan-aspinall": {
+    "w": [
+      1,
+      0
+    ],
+    "last": [
+      {
+        "date": "2025-12-28",
+        "event": "Mundial 2026",
+        "score": [
+          4,
+          3
+        ],
+        "winner": "kevin-doets"
       }
     ]
   },
@@ -1074,6 +4540,40 @@
       }
     ]
   },
+  "kim-huybrechts|peter-wright": {
+    "w": [
+      1,
+      0
+    ],
+    "last": [
+      {
+        "date": "2022-12-28",
+        "event": "Mundial 2023",
+        "score": [
+          4,
+          1
+        ],
+        "winner": "kim-huybrechts"
+      }
+    ]
+  },
+  "kim-huybrechts|richard-veenstra": {
+    "w": [
+      0,
+      1
+    ],
+    "last": [
+      {
+        "date": "2023-12-16",
+        "event": "Mundial 2024",
+        "score": [
+          0,
+          3
+        ],
+        "winner": "richard-veenstra"
+      }
+    ]
+  },
   "kim-huybrechts|rob-cross": {
     "w": [
       1,
@@ -1088,6 +4588,57 @@
           0
         ],
         "winner": "kim-huybrechts"
+      }
+    ]
+  },
+  "kim-huybrechts|ryan-searle": {
+    "w": [
+      0,
+      1
+    ],
+    "last": [
+      {
+        "date": "2020-12-28",
+        "event": "Mundial 2021",
+        "score": [
+          2,
+          4
+        ],
+        "winner": "ryan-searle"
+      }
+    ]
+  },
+  "krzysztof-ratajski|luke-littler": {
+    "w": [
+      0,
+      1
+    ],
+    "last": [
+      {
+        "date": "2026-01-01",
+        "event": "Mundial 2026",
+        "score": [
+          0,
+          5
+        ],
+        "winner": "luke-littler"
+      }
+    ]
+  },
+  "krzysztof-ratajski|luke-woodhouse": {
+    "w": [
+      1,
+      0
+    ],
+    "last": [
+      {
+        "date": "2026-01-03",
+        "event": "Mundial 2026",
+        "score": [
+          43,
+          2
+        ],
+        "winner": "krzysztof-ratajski"
       }
     ]
   },
@@ -1108,12 +4659,90 @@
       }
     ]
   },
-  "luke-humphries|luke-littler": {
+  "krzysztof-ratajski|ryan-joyce": {
     "w": [
-      1,
+      2,
       0
     ],
     "last": [
+      {
+        "date": "2025-12-16",
+        "event": "Mundial 2026",
+        "score": [
+          3,
+          1
+        ],
+        "winner": "krzysztof-ratajski"
+      },
+      {
+        "date": "2020-12-16",
+        "event": "Mundial 2021",
+        "score": [
+          3,
+          0
+        ],
+        "winner": "krzysztof-ratajski"
+      }
+    ]
+  },
+  "krzysztof-ratajski|stephen-bunting": {
+    "w": [
+      0,
+      2
+    ],
+    "last": [
+      {
+        "date": "2021-01-03",
+        "event": "Mundial 2021",
+        "score": [
+          3,
+          54
+        ],
+        "winner": "stephen-bunting"
+      },
+      {
+        "date": "2021-01-01",
+        "event": "Mundial 2021",
+        "score": [
+          3,
+          5
+        ],
+        "winner": "stephen-bunting"
+      }
+    ]
+  },
+  "lisa-ashton|michael-smith": {
+    "w": [
+      0,
+      1
+    ],
+    "last": [
+      {
+        "date": "2025-12-16",
+        "event": "Mundial 2026",
+        "score": [
+          0,
+          3
+        ],
+        "winner": "michael-smith"
+      }
+    ]
+  },
+  "luke-humphries|luke-littler": {
+    "w": [
+      2,
+      0
+    ],
+    "last": [
+      {
+        "date": "2024-01-03",
+        "event": "Mundial 2024",
+        "score": [
+          71,
+          4
+        ],
+        "winner": "luke-humphries"
+      },
       {
         "date": "2024-01-03",
         "event": "Mundial 2024",
@@ -1154,9 +4783,18 @@
   "luke-humphries|peter-wright": {
     "w": [
       0,
-      2
+      3
     ],
     "last": [
+      {
+        "date": "2024-12-28",
+        "event": "Mundial 2025",
+        "score": [
+          1,
+          4
+        ],
+        "winner": "peter-wright"
+      },
       {
         "date": "2020-01-03",
         "event": "Mundial 2020",
@@ -1177,6 +4815,23 @@
       }
     ]
   },
+  "luke-humphries|ricardo-pietreczko": {
+    "w": [
+      1,
+      0
+    ],
+    "last": [
+      {
+        "date": "2023-12-28",
+        "event": "Mundial 2024",
+        "score": [
+          4,
+          3
+        ],
+        "winner": "luke-humphries"
+      }
+    ]
+  },
   "luke-humphries|rob-cross": {
     "w": [
       1,
@@ -1194,12 +4849,38 @@
       }
     ]
   },
-  "luke-humphries|stephen-bunting": {
+  "luke-humphries|scott-williams": {
     "w": [
       1,
       0
     ],
     "last": [
+      {
+        "date": "2024-01-02",
+        "event": "Mundial 2024",
+        "score": [
+          6,
+          0
+        ],
+        "winner": "luke-humphries"
+      }
+    ]
+  },
+  "luke-humphries|stephen-bunting": {
+    "w": [
+      1,
+      1
+    ],
+    "last": [
+      {
+        "date": "2022-12-28",
+        "event": "Mundial 2023",
+        "score": [
+          1,
+          4
+        ],
+        "winner": "stephen-bunting"
+      },
       {
         "date": "2018-12-16",
         "event": "Mundial 2019",
@@ -1211,12 +4892,38 @@
       }
     ]
   },
-  "luke-littler|michael-van-gerwen": {
+  "luke-littler|mensur-suljovic": {
     "w": [
       1,
       0
     ],
     "last": [
+      {
+        "date": "2025-12-28",
+        "event": "Mundial 2026",
+        "score": [
+          4,
+          0
+        ],
+        "winner": "luke-littler"
+      }
+    ]
+  },
+  "luke-littler|michael-van-gerwen": {
+    "w": [
+      1,
+      1
+    ],
+    "last": [
+      {
+        "date": "2025-01-03",
+        "event": "Mundial 2025",
+        "score": [
+          7,
+          31
+        ],
+        "winner": "michael-van-gerwen"
+      },
       {
         "date": "2025-01-03",
         "event": "Mundial 2025",
@@ -1225,6 +4932,143 @@
           3
         ],
         "winner": "luke-littler"
+      }
+    ]
+  },
+  "luke-littler|nathan-aspinall": {
+    "w": [
+      1,
+      1
+    ],
+    "last": [
+      {
+        "date": "2025-01-03",
+        "event": "Mundial 2025",
+        "score": [
+          5,
+          23
+        ],
+        "winner": "nathan-aspinall"
+      },
+      {
+        "date": "2025-01-01",
+        "event": "Mundial 2025",
+        "score": [
+          5,
+          2
+        ],
+        "winner": "luke-littler"
+      }
+    ]
+  },
+  "luke-littler|raymond-van-barneveld": {
+    "w": [
+      1,
+      0
+    ],
+    "last": [
+      {
+        "date": "2023-12-28",
+        "event": "Mundial 2024",
+        "score": [
+          4,
+          1
+        ],
+        "winner": "luke-littler"
+      }
+    ]
+  },
+  "luke-littler|rob-cross": {
+    "w": [
+      1,
+      1
+    ],
+    "last": [
+      {
+        "date": "2026-01-03",
+        "event": "Mundial 2026",
+        "score": [
+          4,
+          22
+        ],
+        "winner": "rob-cross"
+      },
+      {
+        "date": "2024-01-02",
+        "event": "Mundial 2024",
+        "score": [
+          6,
+          2
+        ],
+        "winner": "luke-littler"
+      }
+    ]
+  },
+  "luke-littler|ryan-joyce": {
+    "w": [
+      1,
+      0
+    ],
+    "last": [
+      {
+        "date": "2024-12-28",
+        "event": "Mundial 2025",
+        "score": [
+          4,
+          3
+        ],
+        "winner": "luke-littler"
+      }
+    ]
+  },
+  "luke-littler|ryan-searle": {
+    "w": [
+      1,
+      0
+    ],
+    "last": [
+      {
+        "date": "2026-01-02",
+        "event": "Mundial 2026",
+        "score": [
+          6,
+          1
+        ],
+        "winner": "luke-littler"
+      }
+    ]
+  },
+  "luke-littler|stephen-bunting": {
+    "w": [
+      1,
+      0
+    ],
+    "last": [
+      {
+        "date": "2025-01-02",
+        "event": "Mundial 2025",
+        "score": [
+          6,
+          1
+        ],
+        "winner": "luke-littler"
+      }
+    ]
+  },
+  "luke-woodhouse|max-hopp": {
+    "w": [
+      1,
+      0
+    ],
+    "last": [
+      {
+        "date": "2025-12-16",
+        "event": "Mundial 2026",
+        "score": [
+          3,
+          0
+        ],
+        "winner": "luke-woodhouse"
       }
     ]
   },
@@ -1242,6 +5086,159 @@
           1
         ],
         "winner": "luke-woodhouse"
+      }
+    ]
+  },
+  "luke-woodhouse|mike-de-decker": {
+    "w": [
+      1,
+      0
+    ],
+    "last": [
+      {
+        "date": "2024-12-16",
+        "event": "Mundial 2025",
+        "score": [
+          3,
+          1
+        ],
+        "winner": "luke-woodhouse"
+      }
+    ]
+  },
+  "luke-woodhouse|stephen-bunting": {
+    "w": [
+      0,
+      1
+    ],
+    "last": [
+      {
+        "date": "2024-12-28",
+        "event": "Mundial 2025",
+        "score": [
+          0,
+          4
+        ],
+        "winner": "stephen-bunting"
+      }
+    ]
+  },
+  "madars-razma|michael-smith": {
+    "w": [
+      0,
+      1
+    ],
+    "last": [
+      {
+        "date": "2023-12-28",
+        "event": "Mundial 2024",
+        "score": [
+          1,
+          4
+        ],
+        "winner": "michael-smith"
+      }
+    ]
+  },
+  "madars-razma|mike-de-decker": {
+    "w": [
+      1,
+      0
+    ],
+    "last": [
+      {
+        "date": "2023-12-16",
+        "event": "Mundial 2024",
+        "score": [
+          3,
+          1
+        ],
+        "winner": "madars-razma"
+      }
+    ]
+  },
+  "madars-razma|stephen-bunting": {
+    "w": [
+      0,
+      1
+    ],
+    "last": [
+      {
+        "date": "2024-12-28",
+        "event": "Mundial 2025",
+        "score": [
+          1,
+          4
+        ],
+        "winner": "stephen-bunting"
+      }
+    ]
+  },
+  "man-lok-leung|ricky-evans": {
+    "w": [
+      0,
+      1
+    ],
+    "last": [
+      {
+        "date": "2025-12-16",
+        "event": "Mundial 2026",
+        "score": [
+          0,
+          3
+        ],
+        "winner": "ricky-evans"
+      }
+    ]
+  },
+  "martin-schindler|michael-smith": {
+    "w": [
+      0,
+      1
+    ],
+    "last": [
+      {
+        "date": "2022-12-28",
+        "event": "Mundial 2023",
+        "score": [
+          3,
+          4
+        ],
+        "winner": "michael-smith"
+      }
+    ]
+  },
+  "martin-schindler|ryan-searle": {
+    "w": [
+      0,
+      1
+    ],
+    "last": [
+      {
+        "date": "2025-12-28",
+        "event": "Mundial 2026",
+        "score": [
+          0,
+          4
+        ],
+        "winner": "ryan-searle"
+      }
+    ]
+  },
+  "martin-schindler|scott-williams": {
+    "w": [
+      0,
+      1
+    ],
+    "last": [
+      {
+        "date": "2023-12-28",
+        "event": "Mundial 2024",
+        "score": [
+          3,
+          4
+        ],
+        "winner": "scott-williams"
       }
     ]
   },
@@ -1282,15 +5279,41 @@
   "mensur-suljovic|michael-van-gerwen": {
     "w": [
       1,
-      0
+      1
     ],
     "last": [
+      {
+        "date": "2022-12-28",
+        "event": "Mundial 2023",
+        "score": [
+          2,
+          4
+        ],
+        "winner": "michael-van-gerwen"
+      },
       {
         "date": "2010-12-16",
         "event": "Mundial 2011",
         "score": [
           3,
           1
+        ],
+        "winner": "mensur-suljovic"
+      }
+    ]
+  },
+  "mensur-suljovic|mike-de-decker": {
+    "w": [
+      1,
+      0
+    ],
+    "last": [
+      {
+        "date": "2022-12-16",
+        "event": "Mundial 2023",
+        "score": [
+          3,
+          0
         ],
         "winner": "mensur-suljovic"
       }
@@ -1316,9 +5339,18 @@
   "michael-smith|michael-van-gerwen": {
     "w": [
       1,
-      0
+      1
     ],
     "last": [
+      {
+        "date": "2023-01-03",
+        "event": "Mundial 2023",
+        "score": [
+          7,
+          41
+        ],
+        "winner": "michael-van-gerwen"
+      },
       {
         "date": "2019-01-03",
         "event": "Mundial 2019",
@@ -1344,6 +5376,40 @@
           3
         ],
         "winner": "michael-smith"
+      }
+    ]
+  },
+  "michael-smith|niels-zonneveld": {
+    "w": [
+      0,
+      1
+    ],
+    "last": [
+      {
+        "date": "2025-12-16",
+        "event": "Mundial 2026",
+        "score": [
+          1,
+          3
+        ],
+        "winner": "niels-zonneveld"
+      }
+    ]
+  },
+  "michael-smith|peter-wright": {
+    "w": [
+      0,
+      1
+    ],
+    "last": [
+      {
+        "date": "2022-01-03",
+        "event": "Mundial 2022",
+        "score": [
+          5,
+          71
+        ],
+        "winner": "peter-wright"
       }
     ]
   },
@@ -1402,6 +5468,49 @@
         "score": [
           4,
           1
+        ],
+        "winner": "michael-smith"
+      }
+    ]
+  },
+  "michael-smith|stephen-bunting": {
+    "w": [
+      1,
+      1
+    ],
+    "last": [
+      {
+        "date": "2023-01-03",
+        "event": "Mundial 2023",
+        "score": [
+          5,
+          33
+        ],
+        "winner": "stephen-bunting"
+      },
+      {
+        "date": "2023-01-01",
+        "event": "Mundial 2023",
+        "score": [
+          5,
+          3
+        ],
+        "winner": "michael-smith"
+      }
+    ]
+  },
+  "michael-smith|william-o-connor": {
+    "w": [
+      1,
+      0
+    ],
+    "last": [
+      {
+        "date": "2021-12-28",
+        "event": "Mundial 2022",
+        "score": [
+          4,
+          2
         ],
         "winner": "michael-smith"
       }
@@ -1485,12 +5594,38 @@
       }
     ]
   },
-  "michael-van-gerwen|ricky-evans": {
+  "michael-van-gerwen|richard-veenstra": {
     "w": [
       1,
       0
     ],
     "last": [
+      {
+        "date": "2023-12-28",
+        "event": "Mundial 2024",
+        "score": [
+          4,
+          0
+        ],
+        "winner": "michael-van-gerwen"
+      }
+    ]
+  },
+  "michael-van-gerwen|ricky-evans": {
+    "w": [
+      2,
+      0
+    ],
+    "last": [
+      {
+        "date": "2020-12-28",
+        "event": "Mundial 2021",
+        "score": [
+          4,
+          0
+        ],
+        "winner": "michael-van-gerwen"
+      },
       {
         "date": "2019-12-28",
         "event": "Mundial 2020",
@@ -1545,12 +5680,47 @@
       }
     ]
   },
+  "michael-van-gerwen|scott-williams": {
+    "w": [
+      0,
+      2
+    ],
+    "last": [
+      {
+        "date": "2024-01-03",
+        "event": "Mundial 2024",
+        "score": [
+          3,
+          54
+        ],
+        "winner": "scott-williams"
+      },
+      {
+        "date": "2024-01-01",
+        "event": "Mundial 2024",
+        "score": [
+          3,
+          5
+        ],
+        "winner": "scott-williams"
+      }
+    ]
+  },
   "michael-van-gerwen|stephen-bunting": {
     "w": [
-      1,
+      2,
       0
     ],
     "last": [
+      {
+        "date": "2023-12-28",
+        "event": "Mundial 2024",
+        "score": [
+          4,
+          0
+        ],
+        "winner": "michael-van-gerwen"
+      },
       {
         "date": "2019-12-28",
         "event": "Mundial 2020",
@@ -1559,6 +5729,304 @@
           0
         ],
         "winner": "michael-van-gerwen"
+      }
+    ]
+  },
+  "michael-van-gerwen|william-o-connor": {
+    "w": [
+      1,
+      0
+    ],
+    "last": [
+      {
+        "date": "2025-12-16",
+        "event": "Mundial 2026",
+        "score": [
+          3,
+          1
+        ],
+        "winner": "michael-van-gerwen"
+      }
+    ]
+  },
+  "mickey-mansell|peter-wright": {
+    "w": [
+      0,
+      1
+    ],
+    "last": [
+      {
+        "date": "2022-12-16",
+        "event": "Mundial 2023",
+        "score": [
+          0,
+          3
+        ],
+        "winner": "peter-wright"
+      }
+    ]
+  },
+  "mickey-mansell|ricky-evans": {
+    "w": [
+      0,
+      1
+    ],
+    "last": [
+      {
+        "date": "2020-12-16",
+        "event": "Mundial 2021",
+        "score": [
+          1,
+          3
+        ],
+        "winner": "ricky-evans"
+      }
+    ]
+  },
+  "nathan-aspinall|ricardo-pietreczko": {
+    "w": [
+      1,
+      0
+    ],
+    "last": [
+      {
+        "date": "2024-12-28",
+        "event": "Mundial 2025",
+        "score": [
+          4,
+          0
+        ],
+        "winner": "nathan-aspinall"
+      }
+    ]
+  },
+  "nathan-aspinall|ricky-evans": {
+    "w": [
+      0,
+      1
+    ],
+    "last": [
+      {
+        "date": "2023-12-16",
+        "event": "Mundial 2024",
+        "score": [
+          0,
+          3
+        ],
+        "winner": "ricky-evans"
+      }
+    ]
+  },
+  "niels-zonneveld|ross-smith": {
+    "w": [
+      0,
+      1
+    ],
+    "last": [
+      {
+        "date": "2023-12-16",
+        "event": "Mundial 2024",
+        "score": [
+          1,
+          3
+        ],
+        "winner": "ross-smith"
+      }
+    ]
+  },
+  "niels-zonneveld|william-o-connor": {
+    "w": [
+      0,
+      1
+    ],
+    "last": [
+      {
+        "date": "2020-12-16",
+        "event": "Mundial 2021",
+        "score": [
+          0,
+          3
+        ],
+        "winner": "william-o-connor"
+      }
+    ]
+  },
+  "niko-springer|scott-williams": {
+    "w": [
+      0,
+      1
+    ],
+    "last": [
+      {
+        "date": "2024-12-16",
+        "event": "Mundial 2025",
+        "score": [
+          1,
+          3
+        ],
+        "winner": "scott-williams"
+      }
+    ]
+  },
+  "nitin-kumar|richard-veenstra": {
+    "w": [
+      1,
+      0
+    ],
+    "last": [
+      {
+        "date": "2025-12-16",
+        "event": "Mundial 2026",
+        "score": [
+          3,
+          2
+        ],
+        "winner": "nitin-kumar"
+      }
+    ]
+  },
+  "nitin-kumar|ricky-evans": {
+    "w": [
+      0,
+      1
+    ],
+    "last": [
+      {
+        "date": "2021-12-16",
+        "event": "Mundial 2022",
+        "score": [
+          0,
+          3
+        ],
+        "winner": "ricky-evans"
+      }
+    ]
+  },
+  "nitin-kumar|stephen-bunting": {
+    "w": [
+      0,
+      1
+    ],
+    "last": [
+      {
+        "date": "2025-12-16",
+        "event": "Mundial 2026",
+        "score": [
+          0,
+          3
+        ],
+        "winner": "stephen-bunting"
+      }
+    ]
+  },
+  "owen-bates|ryan-joyce": {
+    "w": [
+      0,
+      1
+    ],
+    "last": [
+      {
+        "date": "2025-12-16",
+        "event": "Mundial 2026",
+        "score": [
+          0,
+          3
+        ],
+        "winner": "ryan-joyce"
+      }
+    ]
+  },
+  "paolo-nebrida|ross-smith": {
+    "w": [
+      1,
+      0
+    ],
+    "last": [
+      {
+        "date": "2024-12-16",
+        "event": "Mundial 2025",
+        "score": [
+          3,
+          0
+        ],
+        "winner": "paolo-nebrida"
+      }
+    ]
+  },
+  "paolo-nebrida|scott-williams": {
+    "w": [
+      0,
+      1
+    ],
+    "last": [
+      {
+        "date": "2025-12-16",
+        "event": "Mundial 2026",
+        "score": [
+          0,
+          3
+        ],
+        "winner": "scott-williams"
+      }
+    ]
+  },
+  "peter-wright|ryan-searle": {
+    "w": [
+      1,
+      0
+    ],
+    "last": [
+      {
+        "date": "2021-12-28",
+        "event": "Mundial 2022",
+        "score": [
+          4,
+          1
+        ],
+        "winner": "peter-wright"
+      }
+    ]
+  },
+  "peter-wright|stephen-bunting": {
+    "w": [
+      0,
+      2
+    ],
+    "last": [
+      {
+        "date": "2025-01-03",
+        "event": "Mundial 2025",
+        "score": [
+          2,
+          52
+        ],
+        "winner": "stephen-bunting"
+      },
+      {
+        "date": "2025-01-01",
+        "event": "Mundial 2025",
+        "score": [
+          2,
+          5
+        ],
+        "winner": "stephen-bunting"
+      }
+    ]
+  },
+  "raymond-van-barneveld|rob-cross": {
+    "w": [
+      0,
+      1
+    ],
+    "last": [
+      {
+        "date": "2021-12-16",
+        "event": "Mundial 2022",
+        "score": [
+          1,
+          3
+        ],
+        "winner": "rob-cross"
       }
     ]
   },
@@ -1579,6 +6047,134 @@
       }
     ]
   },
+  "ricardo-pietreczko|scott-williams": {
+    "w": [
+      1,
+      0
+    ],
+    "last": [
+      {
+        "date": "2024-12-28",
+        "event": "Mundial 2025",
+        "score": [
+          4,
+          1
+        ],
+        "winner": "ricardo-pietreczko"
+      }
+    ]
+  },
+  "rob-cross|scott-williams": {
+    "w": [
+      1,
+      1
+    ],
+    "last": [
+      {
+        "date": "2024-12-16",
+        "event": "Mundial 2025",
+        "score": [
+          1,
+          3
+        ],
+        "winner": "scott-williams"
+      },
+      {
+        "date": "2022-12-16",
+        "event": "Mundial 2023",
+        "score": [
+          3,
+          1
+        ],
+        "winner": "rob-cross"
+      }
+    ]
+  },
+  "ross-smith|stephen-bunting": {
+    "w": [
+      1,
+      0
+    ],
+    "last": [
+      {
+        "date": "2021-12-16",
+        "event": "Mundial 2022",
+        "score": [
+          3,
+          2
+        ],
+        "winner": "ross-smith"
+      }
+    ]
+  },
+  "ryan-joyce|ryan-searle": {
+    "w": [
+      1,
+      0
+    ],
+    "last": [
+      {
+        "date": "2024-12-28",
+        "event": "Mundial 2025",
+        "score": [
+          4,
+          3
+        ],
+        "winner": "ryan-joyce"
+      }
+    ]
+  },
+  "ryan-joyce|scott-williams": {
+    "w": [
+      0,
+      1
+    ],
+    "last": [
+      {
+        "date": "2022-12-16",
+        "event": "Mundial 2023",
+        "score": [
+          1,
+          3
+        ],
+        "winner": "scott-williams"
+      }
+    ]
+  },
+  "ryan-joyce|stephen-bunting": {
+    "w": [
+      0,
+      1
+    ],
+    "last": [
+      {
+        "date": "2023-12-16",
+        "event": "Mundial 2024",
+        "score": [
+          0,
+          3
+        ],
+        "winner": "stephen-bunting"
+      }
+    ]
+  },
+  "ryan-searle|stephen-bunting": {
+    "w": [
+      0,
+      1
+    ],
+    "last": [
+      {
+        "date": "2020-12-28",
+        "event": "Mundial 2021",
+        "score": [
+          3,
+          4
+        ],
+        "winner": "stephen-bunting"
+      }
+    ]
+  },
   "ryan-searle|william-o-connor": {
     "w": [
       1,
@@ -1593,6 +6189,23 @@
           1
         ],
         "winner": "ryan-searle"
+      }
+    ]
+  },
+  "sebastian-bialecki|stephen-bunting": {
+    "w": [
+      0,
+      1
+    ],
+    "last": [
+      {
+        "date": "2025-12-16",
+        "event": "Mundial 2026",
+        "score": [
+          2,
+          3
+        ],
+        "winner": "stephen-bunting"
       }
     ]
   }
