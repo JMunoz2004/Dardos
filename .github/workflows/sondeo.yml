@@ -30,6 +30,7 @@ jobs:
         env:
           URLS: ${{ inputs.urls }}
           MODE: ${{ inputs.mode }}
+          FS_DEBUG: "1"
         run: |
           if [ "$MODE" = "flashscore" ]; then
             cd scripts && for u in $URLS; do python -u sources/flashscore.py "$u" --stats 3; done

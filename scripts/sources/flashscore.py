@@ -15,6 +15,7 @@ Prueba manual:
 """
 from __future__ import annotations
 
+import os
 import re
 import sys
 import time
@@ -64,7 +65,7 @@ def name_key(name: str) -> str:
     """'Van Gerwen M.' o 'Michael van Gerwen' → 'vangerwen-m'."""
     s = unicodedata.normalize("NFKD", name.replace("ł", "l").replace("Ł", "L")).encode("ascii", "ignore").decode()
     s = re.sub(r"\(.*?\)", "", s).strip()
-    toks = s.replace("-", " ").split()
+    toks = s.split()
     if not toks:
         return ""
     if re.fullmatch(r"[A-Za-z]\.?", toks[-1]):           # formato Flashscore: Apellido I.
@@ -126,6 +127,9 @@ def fetch(url: str, want_stats: set[str] | None = None, max_stats: int = 20, tim
                 more.first.click()
                 time.sleep(2.5)
             raw = page.evaluate(EXTRACT_ROWS_JS)
+            if os.environ.get("FS_DEBUG"):
+                log("DEBUG filas:", len(raw), raw[:3])
+                log("DEBUG html:", page.evaluate("() => { const n = document.querySelector('[id^=\\'g_\\']'); return n ? n.outerHTML.slice(0, 2500) : 'nada'; }"))
         except PWTimeout:
             log(f"flashscore: la página no cargó a tiempo o no muestra partidos ({url})")
             browser.close()
