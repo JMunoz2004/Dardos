@@ -1,19 +1,19 @@
 {
-  "generated_utc": "2026-12-01T01:26:23Z",
+  "generated_utc": "2026-12-01T01:34:05Z",
   "status": "ok",
   "note": "Menor Brier y log-loss = mejor. Acierto = % de partidos en que el favorito del modelo ganó.",
   "overall": {
     "with": {
       "n": 1486,
-      "brier": 0.2145,
-      "logloss": 0.6209,
-      "accuracy": 0.6595
+      "brier": 0.2147,
+      "logloss": 0.6213,
+      "accuracy": 0.6608
     },
     "without": {
       "n": 1486,
-      "brier": 0.2136,
-      "logloss": 0.6168,
-      "accuracy": 0.6803
+      "brier": 0.2138,
+      "logloss": 0.6173,
+      "accuracy": 0.6817
     }
   },
   "years": [
@@ -216,44 +216,44 @@
       "year": 2022,
       "with": {
         "n": 92,
-        "brier": 0.2131,
-        "logloss": 0.6115,
+        "brier": 0.2169,
+        "logloss": 0.6201,
         "accuracy": 0.6522
       },
       "without": {
         "n": 92,
-        "brier": 0.2114,
-        "logloss": 0.6078,
-        "accuracy": 0.6413
+        "brier": 0.2158,
+        "logloss": 0.6175,
+        "accuracy": 0.6522
       }
     },
     {
       "year": 2023,
       "with": {
         "n": 95,
-        "brier": 0.2099,
-        "logloss": 0.6142,
-        "accuracy": 0.7158
+        "brier": 0.2091,
+        "logloss": 0.6123,
+        "accuracy": 0.7263
       },
       "without": {
         "n": 95,
-        "brier": 0.2076,
-        "logloss": 0.6103,
-        "accuracy": 0.7368
+        "brier": 0.2067,
+        "logloss": 0.6081,
+        "accuracy": 0.7474
       }
     },
     {
       "year": 2024,
       "with": {
         "n": 95,
-        "brier": 0.2217,
-        "logloss": 0.6505,
+        "brier": 0.222,
+        "logloss": 0.6515,
         "accuracy": 0.6526
       },
       "without": {
         "n": 95,
-        "brier": 0.2245,
-        "logloss": 0.6538,
+        "brier": 0.2247,
+        "logloss": 0.6542,
         "accuracy": 0.6421
       }
     },
@@ -262,8 +262,8 @@
       "with": {
         "n": 94,
         "brier": 0.2228,
-        "logloss": 0.6261,
-        "accuracy": 0.6064
+        "logloss": 0.626,
+        "accuracy": 0.617
       },
       "without": {
         "n": 94,
@@ -276,14 +276,14 @@
       "year": 2026,
       "with": {
         "n": 126,
-        "brier": 0.1917,
-        "logloss": 0.5565,
+        "brier": 0.1915,
+        "logloss": 0.5562,
         "accuracy": 0.7143
       },
       "without": {
         "n": 126,
         "brier": 0.192,
-        "logloss": 0.558,
+        "logloss": 0.5579,
         "accuracy": 0.7222
       }
     }

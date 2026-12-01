@@ -314,7 +314,7 @@
     ],
     "last": [
       {
-        "date": "2026-12-15",
+        "date": "2026-07-15",
         "event": "PDC World Masters",
         "score": [
           3,
@@ -331,7 +331,7 @@
     ],
     "last": [
       {
-        "date": "2026-12-15",
+        "date": "2026-07-15",
         "event": "PDC World Masters",
         "score": [
           3,
@@ -562,7 +562,7 @@
     ],
     "last": [
       {
-        "date": "2026-12-15",
+        "date": "2026-07-15",
         "event": "PDC World Masters",
         "score": [
           1,
@@ -2563,7 +2563,7 @@
     ],
     "last": [
       {
-        "date": "2026-12-15",
+        "date": "2026-07-15",
         "event": "PDC World Masters",
         "score": [
           3,
@@ -3758,7 +3758,7 @@
     ],
     "last": [
       {
-        "date": "2026-12-15",
+        "date": "2026-07-15",
         "event": "PDC World Masters",
         "score": [
           0,
@@ -5312,7 +5312,7 @@
     ],
     "last": [
       {
-        "date": "2026-12-15",
+        "date": "2026-07-15",
         "event": "PDC World Masters",
         "score": [
           2,
@@ -5502,7 +5502,7 @@
     ],
     "last": [
       {
-        "date": "2026-12-15",
+        "date": "2026-07-15",
         "event": "PDC World Masters",
         "score": [
           3,
@@ -6981,7 +6981,7 @@
     ],
     "last": [
       {
-        "date": "2026-12-15",
+        "date": "2026-07-15",
         "event": "PDC World Masters",
         "score": [
           4,
@@ -7297,7 +7297,7 @@
     ],
     "last": [
       {
-        "date": "2026-12-15",
+        "date": "2026-07-15",
         "event": "PDC World Masters",
         "score": [
           2,
@@ -7473,15 +7473,6 @@
     ],
     "last": [
       {
-        "date": "2026-12-15",
-        "event": "PDC World Masters",
-        "score": [
-          3,
-          0
-        ],
-        "winner": "chris-dobey"
-      },
-      {
         "date": "2026-10-04",
         "event": "World Grand Prix (darts)",
         "score": [
@@ -7489,6 +7480,15 @@
           2
         ],
         "winner": "jermaine-wattimena"
+      },
+      {
+        "date": "2026-07-15",
+        "event": "PDC World Masters",
+        "score": [
+          3,
+          0
+        ],
+        "winner": "chris-dobey"
       },
       {
         "date": "2025-09-07",
@@ -8854,6 +8854,23 @@
       }
     ]
   },
+  "chris-dobey|sebastian-bialecki": {
+    "w": [
+      0,
+      1
+    ],
+    "last": [
+      {
+        "date": "2026-05-31",
+        "event": "Baltic Sea Darts Open",
+        "score": [
+          3,
+          6
+        ],
+        "winner": "sebastian-bialecki"
+      }
+    ]
+  },
   "chris-dobey|stephen-bunting": {
     "w": [
       4,
@@ -9138,7 +9155,7 @@
     ],
     "last": [
       {
-        "date": "2026-12-15",
+        "date": "2026-07-15",
         "event": "PDC World Masters",
         "score": [
           0,
@@ -9497,7 +9514,7 @@
     ],
     "last": [
       {
-        "date": "2026-12-15",
+        "date": "2026-07-15",
         "event": "PDC World Masters",
         "score": [
           3,
@@ -9514,7 +9531,7 @@
     ],
     "last": [
       {
-        "date": "2026-12-15",
+        "date": "2026-07-15",
         "event": "PDC World Masters",
         "score": [
           1,
@@ -9591,7 +9608,7 @@
     ],
     "last": [
       {
-        "date": "2026-12-15",
+        "date": "2026-07-15",
         "event": "PDC World Masters",
         "score": [
           3,
@@ -9736,7 +9753,7 @@
     ],
     "last": [
       {
-        "date": "2026-12-15",
+        "date": "2026-07-15",
         "event": "PDC World Masters",
         "score": [
           1,
@@ -11541,20 +11558,20 @@
     ],
     "last": [
       {
-        "date": "2026-12-15",
-        "event": "PDC World Masters",
-        "score": [
-          3,
-          1
-        ],
-        "winner": "damon-heta"
-      },
-      {
         "date": "2026-09-15",
         "event": "Flanders Darts Trophy",
         "score": [
           6,
           5
+        ],
+        "winner": "damon-heta"
+      },
+      {
+        "date": "2026-07-15",
+        "event": "PDC World Masters",
+        "score": [
+          3,
+          1
         ],
         "winner": "damon-heta"
       },
@@ -12617,7 +12634,7 @@
     ],
     "last": [
       {
-        "date": "2026-12-15",
+        "date": "2026-07-15",
         "event": "PDC World Masters",
         "score": [
           3,
@@ -13531,7 +13548,7 @@
     ],
     "last": [
       {
-        "date": "2026-12-15",
+        "date": "2026-07-15",
         "event": "PDC World Masters",
         "score": [
           0,
@@ -14617,15 +14634,6 @@
     ],
     "last": [
       {
-        "date": "2026-12-15",
-        "event": "PDC World Masters",
-        "score": [
-          4,
-          0
-        ],
-        "winner": "danny-noppert"
-      },
-      {
         "date": "2026-10-25",
         "event": "European Championship (darts)",
         "score": [
@@ -14633,6 +14641,15 @@
           6
         ],
         "winner": "stephen-bunting"
+      },
+      {
+        "date": "2026-07-15",
+        "event": "PDC World Masters",
+        "score": [
+          4,
+          0
+        ],
+        "winner": "danny-noppert"
       },
       {
         "date": "2025-10-12",
@@ -16876,9 +16893,18 @@
   "daryl-gurney|sebastian-bialecki": {
     "w": [
       1,
-      0
+      1
     ],
     "last": [
+      {
+        "date": "2026-10-18",
+        "event": "Dutch Darts Championship",
+        "score": [
+          4,
+          6
+        ],
+        "winner": "sebastian-bialecki"
+      },
       {
         "date": "2026-03-15",
         "event": "European Darts Trophy",
@@ -17740,20 +17766,20 @@
     ],
     "last": [
       {
-        "date": "2026-12-15",
-        "event": "PDC World Masters",
-        "score": [
-          1,
-          3
-        ],
-        "winner": "luke-humphries"
-      },
-      {
         "date": "2026-10-04",
         "event": "World Grand Prix (darts)",
         "score": [
           0,
           2
+        ],
+        "winner": "luke-humphries"
+      },
+      {
+        "date": "2026-07-15",
+        "event": "PDC World Masters",
+        "score": [
+          1,
+          3
         ],
         "winner": "luke-humphries"
       },
@@ -21477,7 +21503,7 @@
     ],
     "last": [
       {
-        "date": "2026-12-15",
+        "date": "2026-07-15",
         "event": "PDC World Masters",
         "score": [
           1,
@@ -21547,7 +21573,7 @@
         "winner": "gerwyn-price"
       },
       {
-        "date": "2021-05-28",
+        "date": "2022-07-15",
         "event": "Premier League Darts",
         "score": [
           3,
@@ -21556,7 +21582,7 @@
         "winner": "gerwyn-price"
       },
       {
-        "date": "2021-05-28",
+        "date": "2022-07-15",
         "event": "Premier League Darts",
         "score": [
           4,
@@ -21652,7 +21678,7 @@
     ],
     "last": [
       {
-        "date": "2026-12-15",
+        "date": "2026-07-15",
         "event": "PDC World Masters",
         "score": [
           3,
@@ -21670,7 +21696,7 @@
         "winner": "gary-anderson"
       },
       {
-        "date": "2021-05-28",
+        "date": "2022-07-15",
         "event": "Premier League Darts",
         "score": [
           4,
@@ -21679,7 +21705,7 @@
         "winner": "james-wade"
       },
       {
-        "date": "2021-05-28",
+        "date": "2022-07-15",
         "event": "Premier League Darts",
         "score": [
           2,
@@ -21783,7 +21809,7 @@
         "winner": "gary-anderson"
       },
       {
-        "date": "2021-05-28",
+        "date": "2022-07-15",
         "event": "Premier League Darts",
         "score": [
           1,
@@ -21792,7 +21818,7 @@
         "winner": "joe-cullen"
       },
       {
-        "date": "2021-05-28",
+        "date": "2022-07-15",
         "event": "Premier League Darts",
         "score": [
           5,
@@ -21827,7 +21853,7 @@
         "winner": "gary-anderson"
       },
       {
-        "date": "2021-05-28",
+        "date": "2022-07-15",
         "event": "Premier League Darts",
         "score": [
           6,
@@ -21836,7 +21862,7 @@
         "winner": "gary-anderson"
       },
       {
-        "date": "2021-05-28",
+        "date": "2022-07-15",
         "event": "Premier League Darts",
         "score": [
           2,
@@ -21845,7 +21871,7 @@
         "winner": "jonny-clayton"
       },
       {
-        "date": "2021-05-28",
+        "date": "2022-07-15",
         "event": "Premier League Darts",
         "score": [
           4,
@@ -22103,7 +22129,7 @@
         "winner": "gary-anderson"
       },
       {
-        "date": "2021-05-28",
+        "date": "2022-07-15",
         "event": "Premier League Darts",
         "score": [
           1,
@@ -22112,7 +22138,7 @@
         "winner": "michael-smith"
       },
       {
-        "date": "2021-05-28",
+        "date": "2022-07-15",
         "event": "Premier League Darts",
         "score": [
           6,
@@ -22121,7 +22147,7 @@
         "winner": "gary-anderson"
       },
       {
-        "date": "2021-05-28",
+        "date": "2022-07-15",
         "event": "Premier League Darts",
         "score": [
           2,
@@ -22174,7 +22200,7 @@
         "winner": "michael-van-gerwen"
       },
       {
-        "date": "2021-05-28",
+        "date": "2022-07-15",
         "event": "Premier League Darts",
         "score": [
           6,
@@ -22183,7 +22209,7 @@
         "winner": "gary-anderson"
       },
       {
-        "date": "2021-05-28",
+        "date": "2022-07-15",
         "event": "Premier League Darts",
         "score": [
           0,
@@ -22305,15 +22331,6 @@
     ],
     "last": [
       {
-        "date": "2026-12-15",
-        "event": "PDC World Masters",
-        "score": [
-          3,
-          2
-        ],
-        "winner": "gary-anderson"
-      },
-      {
         "date": "2026-10-04",
         "event": "World Grand Prix (darts)",
         "score": [
@@ -22321,6 +22338,15 @@
           3
         ],
         "winner": "niels-zonneveld"
+      },
+      {
+        "date": "2026-07-15",
+        "event": "PDC World Masters",
+        "score": [
+          3,
+          2
+        ],
+        "winner": "gary-anderson"
       },
       {
         "date": "2021-10-31",
@@ -22357,16 +22383,7 @@
     ],
     "last": [
       {
-        "date": "2022-01-02",
-        "event": "Mundial 2022",
-        "score": [
-          4,
-          6
-        ],
-        "winner": "peter-wright"
-      },
-      {
-        "date": "2021-05-28",
+        "date": "2022-07-15",
         "event": "Premier League Darts",
         "score": [
           4,
@@ -22375,7 +22392,7 @@
         "winner": "peter-wright"
       },
       {
-        "date": "2021-05-28",
+        "date": "2022-07-15",
         "event": "Premier League Darts",
         "score": [
           6,
@@ -22384,7 +22401,7 @@
         "winner": "gary-anderson"
       },
       {
-        "date": "2021-05-28",
+        "date": "2022-07-15",
         "event": "Premier League Darts",
         "score": [
           5,
@@ -22393,13 +22410,22 @@
         "winner": "peter-wright"
       },
       {
-        "date": "2021-05-28",
+        "date": "2022-07-15",
         "event": "Premier League Darts",
         "score": [
           6,
           2
         ],
         "winner": "gary-anderson"
+      },
+      {
+        "date": "2022-01-02",
+        "event": "Mundial 2022",
+        "score": [
+          4,
+          6
+        ],
+        "winner": "peter-wright"
       },
       {
         "date": "2017-01-02",
@@ -22768,7 +22794,7 @@
     ],
     "last": [
       {
-        "date": "2026-12-15",
+        "date": "2026-07-15",
         "event": "PDC World Masters",
         "score": [
           3,
@@ -22830,16 +22856,7 @@
         "winner": "james-wade"
       },
       {
-        "date": "2022-04-15",
-        "event": "New Zealand Darts Masters",
-        "score": [
-          6,
-          2
-        ],
-        "winner": "gerwyn-price"
-      },
-      {
-        "date": "2021-05-28",
+        "date": "2022-07-15",
         "event": "Premier League Darts",
         "score": [
           3,
@@ -22848,7 +22865,7 @@
         "winner": "james-wade"
       },
       {
-        "date": "2021-05-28",
+        "date": "2022-07-15",
         "event": "Premier League Darts",
         "score": [
           6,
@@ -22857,7 +22874,7 @@
         "winner": "gerwyn-price"
       },
       {
-        "date": "2021-05-28",
+        "date": "2022-07-15",
         "event": "Premier League Darts",
         "score": [
           5,
@@ -22866,10 +22883,19 @@
         "winner": "james-wade"
       },
       {
-        "date": "2021-05-28",
+        "date": "2022-07-15",
         "event": "Premier League Darts",
         "score": [
           2,
+          6
+        ],
+        "winner": "james-wade"
+      },
+      {
+        "date": "2022-07-15",
+        "event": "Premier League Darts",
+        "score": [
+          1,
           6
         ],
         "winner": "james-wade"
@@ -22962,7 +22988,7 @@
         "winner": "gerwyn-price"
       },
       {
-        "date": "2021-05-28",
+        "date": "2022-07-15",
         "event": "Premier League Darts",
         "score": [
           5,
@@ -22971,7 +22997,7 @@
         "winner": "joe-cullen"
       },
       {
-        "date": "2021-05-28",
+        "date": "2022-07-15",
         "event": "Premier League Darts",
         "score": [
           0,
@@ -22980,7 +23006,7 @@
         "winner": "joe-cullen"
       },
       {
-        "date": "2021-05-28",
+        "date": "2022-07-15",
         "event": "Premier League Darts",
         "score": [
           3,
@@ -22997,20 +23023,20 @@
     ],
     "last": [
       {
-        "date": "2026-12-15",
-        "event": "PDC World Masters",
-        "score": [
-          4,
-          3
-        ],
-        "winner": "gerwyn-price"
-      },
-      {
         "date": "2026-10-04",
         "event": "World Grand Prix (darts)",
         "score": [
           3,
           2
+        ],
+        "winner": "gerwyn-price"
+      },
+      {
+        "date": "2026-07-15",
+        "event": "PDC World Masters",
+        "score": [
+          4,
+          3
         ],
         "winner": "gerwyn-price"
       },
@@ -23440,7 +23466,7 @@
     ],
     "last": [
       {
-        "date": "2026-12-15",
+        "date": "2026-07-15",
         "event": "PDC World Masters",
         "score": [
           4,
@@ -24228,7 +24254,7 @@
         "winner": "gerwyn-price"
       },
       {
-        "date": "2021-05-28",
+        "date": "2022-07-15",
         "event": "Premier League Darts",
         "score": [
           2,
@@ -24652,16 +24678,43 @@
   },
   "gerwyn-price|sebastian-bialecki": {
     "w": [
-      1,
-      0
+      3,
+      1
     ],
     "last": [
+      {
+        "date": "2026-11-15",
+        "event": "Players Championship Finals",
+        "score": [
+          4,
+          6
+        ],
+        "winner": "sebastian-bialecki"
+      },
+      {
+        "date": "2026-10-04",
+        "event": "World Grand Prix (darts)",
+        "score": [
+          2,
+          0
+        ],
+        "winner": "gerwyn-price"
+      },
       {
         "date": "2025-11-15",
         "event": "Players Championship Finals",
         "score": [
           6,
           1
+        ],
+        "winner": "gerwyn-price"
+      },
+      {
+        "date": "2025-07-05",
+        "event": "Poland Darts Masters",
+        "score": [
+          6,
+          3
         ],
         "winner": "gerwyn-price"
       }
@@ -24859,15 +24912,6 @@
     ],
     "last": [
       {
-        "date": "2026-12-15",
-        "event": "PDC World Masters",
-        "score": [
-          4,
-          2
-        ],
-        "winner": "gian-van-veen"
-      },
-      {
         "date": "2026-10-04",
         "event": "World Grand Prix (darts)",
         "score": [
@@ -24875,6 +24919,15 @@
           3
         ],
         "winner": "james-wade"
+      },
+      {
+        "date": "2026-07-15",
+        "event": "PDC World Masters",
+        "score": [
+          4,
+          2
+        ],
+        "winner": "gian-van-veen"
       },
       {
         "date": "2025-08-31",
@@ -25210,7 +25263,7 @@
     ],
     "last": [
       {
-        "date": "2026-12-15",
+        "date": "2026-07-15",
         "event": "PDC World Masters",
         "score": [
           0,
@@ -25569,7 +25622,7 @@
     ],
     "last": [
       {
-        "date": "2026-12-15",
+        "date": "2026-07-15",
         "event": "PDC World Masters",
         "score": [
           4,
@@ -25892,7 +25945,7 @@
     ],
     "last": [
       {
-        "date": "2026-12-15",
+        "date": "2026-07-15",
         "event": "PDC World Masters",
         "score": [
           3,
@@ -25978,6 +26031,23 @@
           6
         ],
         "winner": "scott-williams"
+      }
+    ]
+  },
+  "gian-van-veen|sebastian-bialecki": {
+    "w": [
+      1,
+      0
+    ],
+    "last": [
+      {
+        "date": "2026-10-18",
+        "event": "Dutch Darts Championship",
+        "score": [
+          6,
+          0
+        ],
+        "winner": "gian-van-veen"
       }
     ]
   },
@@ -26162,7 +26232,7 @@
     ],
     "last": [
       {
-        "date": "2026-12-15",
+        "date": "2026-07-15",
         "event": "PDC World Masters",
         "score": [
           1,
@@ -26966,7 +27036,7 @@
     ],
     "last": [
       {
-        "date": "2026-12-15",
+        "date": "2026-07-15",
         "event": "PDC World Masters",
         "score": [
           3,
@@ -27110,6 +27180,23 @@
           4
         ],
         "winner": "ryan-searle"
+      }
+    ]
+  },
+  "james-hurrell|sebastian-bialecki": {
+    "w": [
+      0,
+      1
+    ],
+    "last": [
+      {
+        "date": "2026-05-31",
+        "event": "Baltic Sea Darts Open",
+        "score": [
+          3,
+          6
+        ],
+        "winner": "sebastian-bialecki"
       }
     ]
   },
@@ -27276,7 +27363,7 @@
         "winner": "joe-cullen"
       },
       {
-        "date": "2021-05-28",
+        "date": "2022-07-15",
         "event": "Premier League Darts",
         "score": [
           6,
@@ -27285,7 +27372,7 @@
         "winner": "james-wade"
       },
       {
-        "date": "2021-05-28",
+        "date": "2022-07-15",
         "event": "Premier League Darts",
         "score": [
           6,
@@ -27294,7 +27381,7 @@
         "winner": "james-wade"
       },
       {
-        "date": "2021-05-28",
+        "date": "2022-07-15",
         "event": "Premier League Darts",
         "score": [
           3,
@@ -27303,7 +27390,7 @@
         "winner": "joe-cullen"
       },
       {
-        "date": "2021-05-28",
+        "date": "2022-07-15",
         "event": "Premier League Darts",
         "score": [
           0,
@@ -27356,7 +27443,7 @@
         "winner": "james-wade"
       },
       {
-        "date": "2021-05-28",
+        "date": "2022-07-15",
         "event": "Premier League Darts",
         "score": [
           6,
@@ -27365,7 +27452,7 @@
         "winner": "james-wade"
       },
       {
-        "date": "2021-05-28",
+        "date": "2022-07-15",
         "event": "Premier League Darts",
         "score": [
           4,
@@ -27374,7 +27461,7 @@
         "winner": "jonny-clayton"
       },
       {
-        "date": "2021-05-28",
+        "date": "2022-07-15",
         "event": "Premier League Darts",
         "score": [
           1,
@@ -27383,7 +27470,7 @@
         "winner": "jonny-clayton"
       },
       {
-        "date": "2021-05-28",
+        "date": "2022-07-15",
         "event": "Premier League Darts",
         "score": [
           6,
@@ -27392,7 +27479,7 @@
         "winner": "james-wade"
       },
       {
-        "date": "2021-05-28",
+        "date": "2022-07-15",
         "event": "Premier League Darts",
         "score": [
           2,
@@ -27777,7 +27864,7 @@
     ],
     "last": [
       {
-        "date": "2026-12-15",
+        "date": "2026-07-15",
         "event": "PDC World Masters",
         "score": [
           3,
@@ -27979,16 +28066,7 @@
         "winner": "michael-smith"
       },
       {
-        "date": "2022-01-02",
-        "event": "Mundial 2022",
-        "score": [
-          3,
-          6
-        ],
-        "winner": "michael-smith"
-      },
-      {
-        "date": "2021-05-28",
+        "date": "2022-07-15",
         "event": "Premier League Darts",
         "score": [
           1,
@@ -27997,13 +28075,22 @@
         "winner": "michael-smith"
       },
       {
-        "date": "2021-05-28",
+        "date": "2022-07-15",
         "event": "Premier League Darts",
         "score": [
           6,
           5
         ],
         "winner": "james-wade"
+      },
+      {
+        "date": "2022-01-02",
+        "event": "Mundial 2022",
+        "score": [
+          3,
+          6
+        ],
+        "winner": "michael-smith"
       }
     ]
   },
@@ -28023,16 +28110,7 @@
         "winner": "michael-van-gerwen"
       },
       {
-        "date": "2022-05-01",
-        "event": "Austrian Darts Open",
-        "score": [
-          5,
-          6
-        ],
-        "winner": "michael-van-gerwen"
-      },
-      {
-        "date": "2021-05-28",
+        "date": "2022-07-15",
         "event": "Premier League Darts",
         "score": [
           5,
@@ -28041,7 +28119,7 @@
         "winner": "michael-van-gerwen"
       },
       {
-        "date": "2021-05-28",
+        "date": "2022-07-15",
         "event": "Premier League Darts",
         "score": [
           6,
@@ -28050,7 +28128,7 @@
         "winner": "james-wade"
       },
       {
-        "date": "2021-05-28",
+        "date": "2022-07-15",
         "event": "Premier League Darts",
         "score": [
           1,
@@ -28059,10 +28137,19 @@
         "winner": "michael-van-gerwen"
       },
       {
-        "date": "2021-05-28",
+        "date": "2022-07-15",
         "event": "Premier League Darts",
         "score": [
           3,
+          6
+        ],
+        "winner": "michael-van-gerwen"
+      },
+      {
+        "date": "2022-05-01",
+        "event": "Austrian Darts Open",
+        "score": [
+          5,
           6
         ],
         "winner": "michael-van-gerwen"
@@ -28297,7 +28384,7 @@
         "winner": "peter-wright"
       },
       {
-        "date": "2021-05-28",
+        "date": "2022-07-15",
         "event": "Premier League Darts",
         "score": [
           3,
@@ -28306,7 +28393,7 @@
         "winner": "peter-wright"
       },
       {
-        "date": "2021-05-28",
+        "date": "2022-07-15",
         "event": "Premier League Darts",
         "score": [
           6,
@@ -28315,7 +28402,7 @@
         "winner": "james-wade"
       },
       {
-        "date": "2021-05-28",
+        "date": "2022-07-15",
         "event": "Premier League Darts",
         "score": [
           2,
@@ -28324,7 +28411,7 @@
         "winner": "peter-wright"
       },
       {
-        "date": "2021-05-28",
+        "date": "2022-07-15",
         "event": "Premier League Darts",
         "score": [
           5,
@@ -29115,21 +29202,29 @@
       }
     ]
   },
+  "jeffrey-de-graaf|sebastian-bialecki": {
+    "w": [
+      0,
+      1
+    ],
+    "last": [
+      {
+        "date": "2026-11-15",
+        "event": "Players Championship Finals",
+        "score": [
+          4,
+          6
+        ],
+        "winner": "sebastian-bialecki"
+      }
+    ]
+  },
   "jeffrey-de-graaf|stephen-bunting": {
     "w": [
       3,
       2
     ],
     "last": [
-      {
-        "date": "2026-12-15",
-        "event": "PDC World Masters",
-        "score": [
-          1,
-          3
-        ],
-        "winner": "stephen-bunting"
-      },
       {
         "date": "2026-10-11",
         "event": "Swiss Darts Trophy",
@@ -29138,6 +29233,15 @@
           4
         ],
         "winner": "jeffrey-de-graaf"
+      },
+      {
+        "date": "2026-07-15",
+        "event": "PDC World Masters",
+        "score": [
+          1,
+          3
+        ],
+        "winner": "stephen-bunting"
       },
       {
         "date": "2024-05-26",
@@ -29528,7 +29632,7 @@
     ],
     "last": [
       {
-        "date": "2026-12-15",
+        "date": "2026-07-15",
         "event": "PDC World Masters",
         "score": [
           3,
@@ -30855,7 +30959,7 @@
     ],
     "last": [
       {
-        "date": "2026-12-15",
+        "date": "2026-07-15",
         "event": "PDC World Masters",
         "score": [
           0,
@@ -31085,7 +31189,7 @@
     ],
     "last": [
       {
-        "date": "2026-12-15",
+        "date": "2026-07-15",
         "event": "PDC World Masters",
         "score": [
           3,
@@ -31102,7 +31206,7 @@
     ],
     "last": [
       {
-        "date": "2026-12-15",
+        "date": "2026-07-15",
         "event": "PDC World Masters",
         "score": [
           3,
@@ -31119,7 +31223,7 @@
     ],
     "last": [
       {
-        "date": "2026-12-15",
+        "date": "2026-07-15",
         "event": "PDC World Masters",
         "score": [
           1,
@@ -31136,11 +31240,28 @@
     ],
     "last": [
       {
-        "date": "2026-12-15",
+        "date": "2026-07-15",
         "event": "PDC World Masters",
         "score": [
           3,
           1
+        ],
+        "winner": "jimmy-van-schie"
+      }
+    ]
+  },
+  "jimmy-van-schie|sebastian-bialecki": {
+    "w": [
+      1,
+      0
+    ],
+    "last": [
+      {
+        "date": "2026-05-31",
+        "event": "Baltic Sea Darts Open",
+        "score": [
+          6,
+          4
         ],
         "winner": "jimmy-van-schie"
       }
@@ -31180,7 +31301,7 @@
         "winner": "jonny-clayton"
       },
       {
-        "date": "2021-05-28",
+        "date": "2022-07-15",
         "event": "Premier League Darts",
         "score": [
           2,
@@ -31189,7 +31310,7 @@
         "winner": "jonny-clayton"
       },
       {
-        "date": "2021-05-28",
+        "date": "2022-07-15",
         "event": "Premier League Darts",
         "score": [
           4,
@@ -31198,7 +31319,7 @@
         "winner": "jonny-clayton"
       },
       {
-        "date": "2021-05-28",
+        "date": "2022-07-15",
         "event": "Premier League Darts",
         "score": [
           1,
@@ -31207,7 +31328,7 @@
         "winner": "jonny-clayton"
       },
       {
-        "date": "2021-05-28",
+        "date": "2022-07-15",
         "event": "Premier League Darts",
         "score": [
           6,
@@ -31661,7 +31782,7 @@
         "winner": "michael-smith"
       },
       {
-        "date": "2021-05-28",
+        "date": "2022-07-15",
         "event": "Premier League Darts",
         "score": [
           5,
@@ -31670,7 +31791,7 @@
         "winner": "michael-smith"
       },
       {
-        "date": "2021-05-28",
+        "date": "2022-07-15",
         "event": "Premier League Darts",
         "score": [
           6,
@@ -31732,7 +31853,7 @@
         "winner": "michael-van-gerwen"
       },
       {
-        "date": "2021-05-28",
+        "date": "2022-07-15",
         "event": "Premier League Darts",
         "score": [
           3,
@@ -31741,7 +31862,7 @@
         "winner": "michael-van-gerwen"
       },
       {
-        "date": "2021-05-28",
+        "date": "2022-07-15",
         "event": "Premier League Darts",
         "score": [
           1,
@@ -31750,7 +31871,7 @@
         "winner": "michael-van-gerwen"
       },
       {
-        "date": "2021-05-28",
+        "date": "2022-07-15",
         "event": "Premier League Darts",
         "score": [
           6,
@@ -31933,7 +32054,7 @@
         "winner": "peter-wright"
       },
       {
-        "date": "2021-05-28",
+        "date": "2022-07-15",
         "event": "Premier League Darts",
         "score": [
           6,
@@ -31942,7 +32063,7 @@
         "winner": "joe-cullen"
       },
       {
-        "date": "2021-05-28",
+        "date": "2022-07-15",
         "event": "Premier League Darts",
         "score": [
           4,
@@ -31951,7 +32072,7 @@
         "winner": "peter-wright"
       },
       {
-        "date": "2021-05-28",
+        "date": "2022-07-15",
         "event": "Premier League Darts",
         "score": [
           5,
@@ -33127,31 +33248,31 @@
         "winner": "jonny-clayton"
       },
       {
-        "date": "2022-04-15",
-        "event": "New Zealand Darts Masters",
-        "score": [
-          7,
-          5
-        ],
-        "winner": "jonny-clayton"
-      },
-      {
-        "date": "2021-12-28",
-        "event": "Mundial 2022",
-        "score": [
-          3,
-          4
-        ],
-        "winner": "michael-smith"
-      },
-      {
-        "date": "2021-05-28",
+        "date": "2022-07-15",
         "event": "Premier League Darts",
         "score": [
           2,
           6
         ],
         "winner": "michael-smith"
+      },
+      {
+        "date": "2022-07-15",
+        "event": "Premier League Darts",
+        "score": [
+          6,
+          1
+        ],
+        "winner": "jonny-clayton"
+      },
+      {
+        "date": "2022-07-15",
+        "event": "Premier League Darts",
+        "score": [
+          6,
+          3
+        ],
+        "winner": "jonny-clayton"
       }
     ]
   },
@@ -33444,6 +33565,42 @@
         "winner": "peter-wright"
       },
       {
+        "date": "2022-07-15",
+        "event": "Premier League Darts",
+        "score": [
+          6,
+          5
+        ],
+        "winner": "jonny-clayton"
+      },
+      {
+        "date": "2022-07-15",
+        "event": "Premier League Darts",
+        "score": [
+          6,
+          4
+        ],
+        "winner": "jonny-clayton"
+      },
+      {
+        "date": "2022-07-15",
+        "event": "Premier League Darts",
+        "score": [
+          1,
+          6
+        ],
+        "winner": "peter-wright"
+      },
+      {
+        "date": "2022-07-15",
+        "event": "Premier League Darts",
+        "score": [
+          6,
+          3
+        ],
+        "winner": "jonny-clayton"
+      },
+      {
         "date": "2022-05-22",
         "event": "European Darts Grand Prix",
         "score": [
@@ -33460,42 +33617,6 @@
           7
         ],
         "winner": "peter-wright"
-      },
-      {
-        "date": "2021-05-28",
-        "event": "Premier League Darts",
-        "score": [
-          6,
-          5
-        ],
-        "winner": "jonny-clayton"
-      },
-      {
-        "date": "2021-05-28",
-        "event": "Premier League Darts",
-        "score": [
-          6,
-          4
-        ],
-        "winner": "jonny-clayton"
-      },
-      {
-        "date": "2021-05-28",
-        "event": "Premier League Darts",
-        "score": [
-          1,
-          6
-        ],
-        "winner": "peter-wright"
-      },
-      {
-        "date": "2021-05-28",
-        "event": "Premier League Darts",
-        "score": [
-          6,
-          3
-        ],
-        "winner": "jonny-clayton"
       }
     ]
   },
@@ -33788,6 +33909,23 @@
       }
     ]
   },
+  "jonny-clayton|sebastian-bialecki": {
+    "w": [
+      1,
+      0
+    ],
+    "last": [
+      {
+        "date": "2026-03-22",
+        "event": "Belgian Darts Open",
+        "score": [
+          6,
+          3
+        ],
+        "winner": "jonny-clayton"
+      }
+    ]
+  },
   "jonny-clayton|stephen-bunting": {
     "w": [
       6,
@@ -33910,8 +34048,8 @@
     ],
     "last": [
       {
-        "date": "2026-12-15",
-        "event": "PDC World Masters",
+        "date": "2026-10-04",
+        "event": "World Grand Prix (darts)",
         "score": [
           3,
           1
@@ -33919,8 +34057,8 @@
         "winner": "jonny-clayton"
       },
       {
-        "date": "2026-10-04",
-        "event": "World Grand Prix (darts)",
+        "date": "2026-07-15",
+        "event": "PDC World Masters",
         "score": [
           3,
           1
@@ -34137,7 +34275,7 @@
     ],
     "last": [
       {
-        "date": "2026-12-15",
+        "date": "2026-07-15",
         "event": "PDC World Masters",
         "score": [
           0,
@@ -34644,7 +34782,7 @@
     ],
     "last": [
       {
-        "date": "2026-12-15",
+        "date": "2026-07-15",
         "event": "PDC World Masters",
         "score": [
           4,
@@ -35010,7 +35148,7 @@
     ],
     "last": [
       {
-        "date": "2026-12-15",
+        "date": "2026-07-15",
         "event": "PDC World Masters",
         "score": [
           3,
@@ -35416,6 +35554,23 @@
       }
     ]
   },
+  "karel-sedlacek|sebastian-bialecki": {
+    "w": [
+      1,
+      0
+    ],
+    "last": [
+      {
+        "date": "2026-10-11",
+        "event": "Swiss Darts Trophy",
+        "score": [
+          6,
+          4
+        ],
+        "winner": "karel-sedlacek"
+      }
+    ]
+  },
   "karel-sedlacek|stephen-bunting": {
     "w": [
       0,
@@ -35570,7 +35725,7 @@
     ],
     "last": [
       {
-        "date": "2026-12-15",
+        "date": "2026-07-15",
         "event": "PDC World Masters",
         "score": [
           3,
@@ -35960,7 +36115,7 @@
     ],
     "last": [
       {
-        "date": "2026-12-15",
+        "date": "2026-07-15",
         "event": "PDC World Masters",
         "score": [
           2,
@@ -36766,7 +36921,7 @@
     ],
     "last": [
       {
-        "date": "2026-12-15",
+        "date": "2026-07-15",
         "event": "PDC World Masters",
         "score": [
           1,
@@ -37070,6 +37225,23 @@
       }
     ]
   },
+  "kim-huybrechts|sebastian-bialecki": {
+    "w": [
+      0,
+      1
+    ],
+    "last": [
+      {
+        "date": "2026-09-15",
+        "event": "Flanders Darts Trophy",
+        "score": [
+          5,
+          6
+        ],
+        "winner": "sebastian-bialecki"
+      }
+    ]
+  },
   "kim-huybrechts|stephen-bunting": {
     "w": [
       2,
@@ -37295,7 +37467,7 @@
     ],
     "last": [
       {
-        "date": "2026-12-15",
+        "date": "2026-07-15",
         "event": "PDC World Masters",
         "score": [
           1,
@@ -37347,7 +37519,7 @@
     ],
     "last": [
       {
-        "date": "2026-12-15",
+        "date": "2026-07-15",
         "event": "PDC World Masters",
         "score": [
           3,
@@ -38119,6 +38291,23 @@
       }
     ]
   },
+  "krzysztof-ratajski|sebastian-bialecki": {
+    "w": [
+      1,
+      0
+    ],
+    "last": [
+      {
+        "date": "2026-07-12",
+        "event": "European Darts Open",
+        "score": [
+          7,
+          5
+        ],
+        "winner": "krzysztof-ratajski"
+      }
+    ]
+  },
   "krzysztof-ratajski|stephen-bunting": {
     "w": [
       0,
@@ -38401,7 +38590,7 @@
     ],
     "last": [
       {
-        "date": "2026-12-15",
+        "date": "2026-07-15",
         "event": "PDC World Masters",
         "score": [
           5,
@@ -38499,7 +38688,7 @@
     ],
     "last": [
       {
-        "date": "2026-12-15",
+        "date": "2026-07-15",
         "event": "PDC World Masters",
         "score": [
           4,
@@ -39900,7 +40089,7 @@
     ],
     "last": [
       {
-        "date": "2026-12-15",
+        "date": "2026-07-15",
         "event": "PDC World Masters",
         "score": [
           3,
@@ -40296,7 +40485,7 @@
     ],
     "last": [
       {
-        "date": "2026-12-15",
+        "date": "2026-07-15",
         "event": "PDC World Masters",
         "score": [
           4,
@@ -40542,7 +40731,7 @@
     ],
     "last": [
       {
-        "date": "2026-12-15",
+        "date": "2026-07-15",
         "event": "PDC World Masters",
         "score": [
           3,
@@ -41772,7 +41961,7 @@
     ],
     "last": [
       {
-        "date": "2026-12-15",
+        "date": "2026-07-15",
         "event": "PDC World Masters",
         "score": [
           3,
@@ -42562,6 +42751,23 @@
           4
         ],
         "winner": "scott-williams"
+      }
+    ]
+  },
+  "martin-schindler|sebastian-bialecki": {
+    "w": [
+      1,
+      0
+    ],
+    "last": [
+      {
+        "date": "2023-09-24",
+        "event": "Hungarian Darts Trophy",
+        "score": [
+          6,
+          1
+        ],
+        "winner": "martin-schindler"
       }
     ]
   },
@@ -43416,7 +43622,7 @@
         "winner": "michael-smith"
       },
       {
-        "date": "2021-05-28",
+        "date": "2022-07-15",
         "event": "Premier League Darts",
         "score": [
           2,
@@ -43425,7 +43631,7 @@
         "winner": "michael-van-gerwen"
       },
       {
-        "date": "2021-05-28",
+        "date": "2022-07-15",
         "event": "Premier League Darts",
         "score": [
           4,
@@ -43434,7 +43640,7 @@
         "winner": "michael-van-gerwen"
       },
       {
-        "date": "2021-05-28",
+        "date": "2022-07-15",
         "event": "Premier League Darts",
         "score": [
           5,
@@ -43752,10 +43958,10 @@
         "winner": "michael-smith"
       },
       {
-        "date": "2022-02-27",
-        "event": "International Darts Open",
+        "date": "2022-07-15",
+        "event": "Premier League Darts",
         "score": [
-          5,
+          3,
           6
         ],
         "winner": "peter-wright"
@@ -46568,6 +46774,23 @@
       }
     ]
   },
+  "niels-zonneveld|sebastian-bialecki": {
+    "w": [
+      1,
+      0
+    ],
+    "last": [
+      {
+        "date": "2024-08-15",
+        "event": "Hungarian Darts Trophy",
+        "score": [
+          6,
+          5
+        ],
+        "winner": "niels-zonneveld"
+      }
+    ]
+  },
   "niels-zonneveld|stephen-bunting": {
     "w": [
       1,
@@ -46904,7 +47127,7 @@
     ],
     "last": [
       {
-        "date": "2026-12-15",
+        "date": "2026-07-15",
         "event": "PDC World Masters",
         "score": [
           0,
@@ -47033,7 +47256,7 @@
     ],
     "last": [
       {
-        "date": "2026-12-15",
+        "date": "2026-07-15",
         "event": "PDC World Masters",
         "score": [
           0,
@@ -48576,15 +48799,6 @@
     ],
     "last": [
       {
-        "date": "2026-12-15",
-        "event": "PDC World Masters",
-        "score": [
-          3,
-          1
-        ],
-        "winner": "rob-cross"
-      },
-      {
         "date": "2026-09-20",
         "event": "World Series of Darts Finals",
         "score": [
@@ -48592,6 +48806,15 @@
           6
         ],
         "winner": "ryan-searle"
+      },
+      {
+        "date": "2026-07-15",
+        "event": "PDC World Masters",
+        "score": [
+          3,
+          1
+        ],
+        "winner": "rob-cross"
       },
       {
         "date": "2026-05-24",
@@ -49424,10 +49647,36 @@
       }
     ]
   },
+  "sebastian-bialecki|wessel-nijman": {
+    "w": [
+      1,
+      1
+    ],
+    "last": [
+      {
+        "date": "2026-09-15",
+        "event": "Flanders Darts Trophy",
+        "score": [
+          4,
+          6
+        ],
+        "winner": "wessel-nijman"
+      },
+      {
+        "date": "2026-03-22",
+        "event": "Belgian Darts Open",
+        "score": [
+          6,
+          3
+        ],
+        "winner": "sebastian-bialecki"
+      }
+    ]
+  },
   "sebastian-bialecki|william-o-connor": {
     "w": [
       1,
-      0
+      1
     ],
     "last": [
       {
@@ -49438,6 +49687,15 @@
           5
         ],
         "winner": "sebastian-bialecki"
+      },
+      {
+        "date": "2026-04-06",
+        "event": "German Darts Grand Prix",
+        "score": [
+          2,
+          6
+        ],
+        "winner": "william-o-connor"
       }
     ]
   },
