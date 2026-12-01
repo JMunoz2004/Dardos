@@ -139,6 +139,11 @@ jobs:
           mkdir -p _site
           cp -r index.html .nojekyll css js data _site/
           rm -rf _site/data/snapshots
+          # Cada publicación cambia la URL del JS/CSS (?v=commit) para que el navegador no use la versión antigua
+          V="$(git rev-parse --short=8 HEAD)"
+          sed -i -E "s#(from '\.{1,2}/[^']+\.js)'#\1?v=$V'#g" _site/js/*.js _site/js/views/*.js
+          sed -i -E "s#(src=\"js/app\.js)\"#\1?v=$V\"#; s#(href=\"css/styles\.css)\"#\1?v=$V\"#" _site/index.html
+          grep -c "?v=$V" _site/js/app.js _site/index.html
 
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
