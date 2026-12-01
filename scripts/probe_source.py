@@ -19,6 +19,13 @@ for url in sys.argv[1:]:
     if html is None:
         print("SIN RESPUESTA / BLOQUEADO:", f.errors[-1:] if f.errors else "")
         continue
+    if "action=raw" in url:
+        print("RAW len", len(html))
+        print(html[:1500])
+        print("-- BRACKETS", re.findall(r"\{\{\s*([^|}]*Bracket[^|}]*)", html)[:10])
+        print("-- LINKS", sorted(set(re.findall(r"\[\[(20\d\d [^\]|#]+)", html)))[:150])
+        print("-- DATES", re.findall(r"\|\s*dates?\s*=\s*([^\n]*)", html)[:3])
+        continue
     soup = BeautifulSoup(html, "lxml")
     print("TITLE", soup.title.get_text(strip=True) if soup.title else None, "| len", len(html))
     if re.search(r"cf-chl|challenge-platform|Just a moment", html):
