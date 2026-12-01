@@ -20,4 +20,7 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install -r scripts/requirements.txt
-      - run: python scripts/probe_source.py ${{ inputs.urls }}
+      - name: Sondear
+        env:
+          URLS: ${{ inputs.urls }}
+        run: python -u scripts/probe_source.py $URLS
