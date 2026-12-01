@@ -47,6 +47,11 @@ EXTRACT_ROWS_JS = r"""
 }
 """
 
+DEBUG_ROW_JS = r"""
+() => { const n = document.querySelector('[id^="g_"]');
+  return n ? n.outerHTML.replace(/src="data:[^"]*"/g, '').slice(-1800) : 'nada'; }
+"""
+
 EXTRACT_STATS_JS = r"""
 () => {
   const rows = [];
@@ -136,7 +141,7 @@ def fetch(url: str, want_stats: set[str] | None = None, max_stats: int = 20, tim
             raw = page.evaluate(EXTRACT_ROWS_JS)
             if os.environ.get("FS_DEBUG"):
                 log("DEBUG filas:", len(raw), raw[:3])
-                log("DEBUG html (final):", page.evaluate("() => { const n = document.querySelector('[id^=\\'g_\\']'); return n ? n.outerHTML.replace(/src=\\"data:[^\\"]*\\"/g, '').slice(-1800) : 'nada'; }"))
+                log("DEBUG html (final):", page.evaluate(DEBUG_ROW_JS))
         except PWTimeout:
             log(f"flashscore: la página no cargó a tiempo o no muestra partidos ({url})")
             browser.close()
