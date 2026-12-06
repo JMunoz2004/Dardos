@@ -134,7 +134,7 @@ jobs:
       - name: Preparar la web
         run: |
           mkdir -p _site
-          cp -r index.html .nojekyll css js data _site/
+          cp -r index.html .nojekyll manifest.webmanifest icons css js data _site/
           rm -rf _site/data/snapshots
           # Cada publicación cambia la URL del JS/CSS (?v=commit) para que el navegador no use la versión antigua
           V="$(git rev-parse --short=8 HEAD)"

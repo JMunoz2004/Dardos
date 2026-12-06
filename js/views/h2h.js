@@ -1,4 +1,4 @@
-import { esc, pct, fmt, flag, ring, marketsBlock, pname, signed } from '../ui.js';
+import { esc, pct, fmt, flag, ring, marketsBlock, pname, signed, boardGauge } from '../ui.js';
 
 export default function h2h(el, ctx, [aId, bId, rId]) {
   const sorted = [...ctx.players].sort((x, y) => x.name.localeCompare(y.name, 'es'));
@@ -51,15 +51,19 @@ function render(out, ctx, a, b, r) {
     return `<tr><td class="pa num" ${cls(x, y)}>${fmt(x, d)}</td><td class="l" style="text-align:center">${lbl}</td><td class="pb num" ${cls(y, x)}>${fmt(y, d)}</td></tr>`;
   };
   out.innerHTML = `
-    <section class="oche">
-      <div class="duel">
+    <section class="stage"><div class="stage-grid">
+      ${boardGauge(pred.winner.a, { favName: (pred.winner.a >= .5 ? A : B).name.split(' ').slice(-1)[0] })}
+      <div><div class="duel">
         <div class="side a"><div class="pct pa">${pct(pred.winner.a)}</div><div class="name"><a href="#/jugador/${esc(a)}">${esc(A.name)}</a></div><div class="meta">${flag(A.country)}</div></div>
         <div class="vs">contra</div>
         <div class="side b"><div class="pct pb">${pct(pred.winner.b)}</div><div class="name"><a href="#/jugador/${esc(b)}">${esc(B.name)}</a></div><div class="meta">${flag(B.country)}</div></div>
       </div>
-      ${ring(pred.winner.a, 'big')}
-      <div class="oche-facts"><span>Historial directo: ${wins ? `<b class="pa">${wins[0]}</b> – <b class="pb">${wins[1]}</b>` : 'sin partidos en el histórico'}</span><span>${ctx.pressure ? 'Con' : 'Sin'} factor presión</span></div>
-    </section>
+      <div class="facts">
+        <div class="fact"><b>${wins ? `<span class="pa">${wins[0]}</span> – <span class="pb">${wins[1]}</span>` : '—'}</b><span>Historial directo</span></div>
+        <div class="fact"><b>${fmt(pa.avg)} / ${fmt(pb.avg)}</b><span>Nivel del modelo</span></div>
+        <div class="fact"><b>${ctx.pressure ? 'Activado' : 'Desactivado'}</b><span>Factor presión</span></div>
+      </div></div>
+    </div></section>
     <div class="two-col">
       <section><h2>Estadísticas</h2><div class="table-wrap"><table><tbody>
         <tr><td class="pa num"><b>${fmt(pa.avg)}</b></td><td class="l" style="text-align:center">Nivel del modelo</td><td class="pb num"><b>${fmt(pb.avg)}</b></td></tr>

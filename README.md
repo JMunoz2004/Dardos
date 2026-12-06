@@ -1,4 +1,4 @@
-# El Oche: estadísticas y predicciones del Mundial PDC 2026/27
+# Dardos: estadísticas y predicciones del Mundial PDC 2026/27
 
 Web estática para GitHub Pages que analiza a los 128 jugadores del Mundial de dardos de la PDC (Alexandra Palace, 11 de diciembre de 2026 al 3 de enero de 2027), calcula un **índice de presión** para cada uno y predice todos los mercados de cada partido. El cuadro se actualiza solo durante el torneo.
 
@@ -15,10 +15,22 @@ Todo se calcula en el navegador o en GitHub Actions a partir de los JSON del rep
 
 ---
 
+## Añadirla a la pantalla de inicio del móvil
+
+La web funciona como una app: se abre a pantalla completa, con el icono de la diana y el nombre **Dardos**.
+- **iPhone (Safari):** botón Compartir → «Añadir a pantalla de inicio».
+- **Android (Chrome):** menú ⋮ → «Añadir a pantalla de inicio» o «Instalar app».
+
+Los iconos están en `icons/` y se regeneran con `python scripts/make_icons.py`; el nombre y los colores, en `manifest.webmanifest`.
+
+---
+
 ## Estructura
 
 ```
 index.html               Página única (rutas con #/…)
+manifest.webmanifest     Nombre «Dardos», icono y colores para la pantalla de inicio
+icons/                   Iconos de la app (diana con dardo)
 css/styles.css           Estilos, móvil primero, modo claro y oscuro
 js/
   model.js               EL MODELO: leg → set → partido, Monte Carlo, torneo (lo usan la web y Node)

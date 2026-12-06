@@ -93,7 +93,7 @@ export function matchCard(ctx, m, { showWhen = true } = {}) {
     if (s.a?.highest_co || s.b?.highest_co) bits.push(`Cierre máx. ${Math.max(s.a?.highest_co || 0, s.b?.highest_co || 0)}`);
     foot = `<div class="foot"><span>${bits.join('. ') || 'Jugado'}</span><span class="tag played">Final</span></div>`;
   } else if (m.a && m.b && !pred) {
-    foot = `<div class="foot"><span>${showWhen && m.scheduled_utc ? esc(when(m.scheduled_utc).replace(' (hora de España)', '')) : 'Sin predicción'}</span><span>No hay datos</span></div>`;
+    foot = `<div class="foot"><span>${showWhen && m.scheduled_utc ? esc(when(m.scheduled_utc).replace(' (hora de España)', '')) : 'Sin predicción'}</span><span></span></div>`;
   } else if (pred) {
     const top = Object.entries(pred.correct_score).sort((x, y) => y[1] - x[1])[0];
     const val = ctx.valueCount(m.id);
@@ -137,9 +137,50 @@ export function marketsBlock(ctx, pred, aId, bId, oddsEntry = {}) {
 
 export function setActiveTab(hash) {
   const base = '#/' + (hash.split('/')[1] || '');
-  document.querySelectorAll('nav.tabs a').forEach((a) => {
+  document.querySelectorAll('nav.tabs a, nav.dock a').forEach((a) => {
     const href = a.getAttribute('href');
     const on = href === base || (base === '#/jugador' && href === '#/jugadores') || (base === '#/partido' && href === '#/cuadro');
     if (on) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current');
   });
 }
+
+// ---------------------------------------------------------------------------
+// Diana-medidor: el anillo de dobles muestra la probabilidad (verde = A, rojo = B)
+// ---------------------------------------------------------------------------
+const BOARD_NUMS = [20, 1, 18, 4, 13, 6, 10, 15, 2, 17, 3, 19, 7, 16, 8, 11, 14, 9, 12, 5];
+export function boardGauge(pa, { favName = '', label = '' } = {}) {
+  const C = 2 * Math.PI * 88;
+  const polar = (r, deg) => [100 + r * Math.cos((deg - 90) * Math.PI / 180), 100 + r * Math.sin((deg - 90) * Math.PI / 180)];
+  const wedge = (r1, r2, a0, a1) => {
+    const [x1, y1] = polar(r2, a0), [x2, y2] = polar(r2, a1), [x3, y3] = polar(r1, a1), [x4, y4] = polar(r1, a0);
+    return `M${x1.toFixed(2)},${y1.toFixed(2)} A${r2},${r2} 0 0 1 ${x2.toFixed(2)},${y2.toFixed(2)} L${x3.toFixed(2)},${y3.toFixed(2)} A${r1},${r1} 0 0 0 ${x4.toFixed(2)},${y4.toFixed(2)}Z`;
+  };
+  let segs = '', treble = '', wires = '', nums = '';
+  for (let k = 0; k < 20; k++) {
+    const a0 = k * 18 - 9, a1 = a0 + 18;
+    segs += `<path d="${wedge(44, 82, a0, a1)}" fill="${k % 2 ? '#e9dfc6' : '#1a1a1a'}"/>`;
+    treble += `<path d="${wedge(60, 66, a0, a1)}" fill="${k % 2 ? '#1d7048' : '#b73328'}"/>`;
+    const [x1, y1] = polar(44, a0), [x2, y2] = polar(92, a0);
+    wires += `<line x1="${x1.toFixed(2)}" y1="${y1.toFixed(2)}" x2="${x2.toFixed(2)}" y2="${y2.toFixed(2)}"/>`;
+    const [nx, ny] = polar(96.5, k * 18);
+    nums += `<text x="${nx.toFixed(1)}" y="${ny.toFixed(1)}">${BOARD_NUMS[k]}</text>`;
+  }
+  const favA = pa >= 0.5;
+  const big = Math.round(100 * Math.max(pa, 1 - pa));
+  return `<svg class="gauge" viewBox="-4 -4 208 208" role="img" aria-label="${esc(label || `${pct(pa)} frente a ${pct(1 - pa)}`)}">
+    <circle cx="100" cy="100" r="103" fill="#0c0f0d"/>
+    <g opacity=".9">${segs}${treble}</g>
+    <circle cx="100" cy="100" r="88" fill="none" stroke="#c23a2e" stroke-width="9"/>
+    <circle class="seg" cx="100" cy="100" r="88" fill="none" stroke="#2f9a66" stroke-width="9"
+      stroke-dasharray="${C.toFixed(2)}" stroke-dashoffset="${(C * (1 - pa)).toFixed(2)}" transform="rotate(-90 100 100)"
+      style="--from:${C.toFixed(2)}"/>
+    <g stroke="#c9c9bf" stroke-width=".7" opacity=".75">${wires}<circle cx="100" cy="100" r="92.5" fill="none"/><circle cx="100" cy="100" r="83.5" fill="none"/><circle cx="100" cy="100" r="66" fill="none"/><circle cx="100" cy="100" r="60" fill="none"/></g>
+    <g font-family="Barlow Condensed, sans-serif" font-weight="700" font-size="7.5" fill="#e8e4d8" text-anchor="middle" dominant-baseline="central">${nums}</g>
+    <circle cx="100" cy="100" r="43" fill="#0f1512" stroke="#c9c9bf" stroke-width=".7"/>
+    <text x="100" y="${favName ? 96 : 101}" text-anchor="middle" dominant-baseline="central" font-family="Barlow Condensed, sans-serif" font-weight="800" font-size="34" fill="${favA ? '#56c48f' : '#f07468'}">${big}%</text>
+    ${favName ? `<text x="100" y="122" text-anchor="middle" font-family="Barlow, sans-serif" font-weight="600" font-size="8.5" fill="#a7b4ac">${esc(favName)}</text>` : ''}
+  </svg>`;
+}
+
+/** Iniciales para el avatar de un jugador. */
+export const initials = (name = '') => name.split(/\s+/).filter(Boolean).map((w) => w[0]).filter((c) => /[A-ZÀ-Ý]/.test(c)).slice(0, 2).join('') || '·';

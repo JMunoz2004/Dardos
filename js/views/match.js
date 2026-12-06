@@ -1,4 +1,4 @@
-import { esc, pct, odds, fmt, ring, flag, marketsBlock, when, pname, candidates } from '../ui.js';
+import { esc, pct, odds, fmt, ring, flag, marketsBlock, when, pname, candidates, boardGauge } from '../ui.js';
 
 export default function match(el, ctx, [mid]) {
   const m = ctx.bracket[mid];
@@ -27,7 +27,7 @@ export default function match(el, ctx, [mid]) {
     const who = [m.a, m.b].filter((id) => ctx.noData(id)).map((id) => esc(pname(ctx, id))).join(' ni de ');
     const s = res?.stats || {};
     el.innerHTML = `${head}
-      <section class="oche"><div class="duel">
+      <section class="stage"><div class="duel">
         <div class="side a"><div class="name"><a href="#/jugador/${esc(m.a)}">${esc(A?.name)}</a></div><div class="meta">${flag(A?.country)} ${ctx.noData(m.a) ? 'sin datos' : ''}</div></div>
         <div class="vs">contra</div>
         <div class="side b"><div class="name"><a href="#/jugador/${esc(m.b)}">${esc(B?.name)}</a></div><div class="meta">${ctx.noData(m.b) ? 'sin datos' : ''} ${flag(B?.country)}</div></div>
@@ -46,19 +46,20 @@ export default function match(el, ctx, [mid]) {
       <p class="muted" style="font-size:.9rem">Antes del partido el modelo daba a ${esc(A?.name)} un ${pct(pred.winner.a)} de ganar${res.source ? `. Fuente: ${esc(res.source)}` : ''}.</p></section>`;
   }
   el.innerHTML = `${head}
-    <section class="oche">
-      <div class="duel">
+    <section class="stage"><div class="stage-grid">
+      ${boardGauge(pred.winner.a, { favName: (pred.winner.a >= .5 ? A : B)?.name?.split(' ').slice(-1)[0], label: `${A?.name} ${pct(pred.winner.a)}, ${B?.name} ${pct(pred.winner.b)}` })}
+      <div><div class="duel">
         <div class="side a"><div class="pct pa">${pct(pred.winner.a)}</div><div class="name"><a href="#/jugador/${esc(m.a)}">${esc(A?.name)}</a></div><div class="meta">${flag(A?.country)} media ${fmt(ctx.prof(m.a).avg)}, presión ${fmt(100 * ctx.prof(m.a).pi, 1)}</div></div>
         <div class="vs">contra</div>
         <div class="side b"><div class="pct pb">${pct(pred.winner.b)}</div><div class="name"><a href="#/jugador/${esc(m.b)}">${esc(B?.name)}</a></div><div class="meta">media ${fmt(ctx.prof(m.b).avg)}, presión ${fmt(100 * ctx.prof(m.b).pi, 1)} ${flag(B?.country)}</div></div>
       </div>
-      ${ring(pred.winner.a, 'big')}
-      <div class="oche-facts">
-        <span>Leg con su saque: <b class="pa">${pct(pred.leg.aServe)}</b> / <b class="pb">${pct(1 - pred.leg.bServe)}</b></span>
-        <span>Cálculo exacto ${pct(pred.exact, 1)} frente a Monte Carlo ${pct(pred.winner.a, 1)} (${pred.n.toLocaleString('es-ES')} simulaciones)</span>
-        <span>${ctx.pressure ? 'Con' : 'Sin'} factor presión</span>
-      </div>
-    </section>
+      <div class="facts">
+        <div class="fact"><b><span class="pa">${pct(pred.leg.aServe)}</span> / <span class="pb">${pct(1 - pred.leg.bServe)}</span></b><span>Legs ganados con su saque</span></div>
+        <div class="fact"><b>${odds(1 / pred.winner.a)} / ${odds(1 / pred.winner.b)}</b><span>Cuota justa</span></div>
+        <div class="fact"><b>${pct(pred.exact, 1)}</b><span>Cálculo exacto (Monte Carlo ${pct(pred.winner.a, 1)})</span></div>
+        <div class="fact"><b>${ctx.pressure ? 'Activado' : 'Desactivado'}</b><span>Factor presión</span></div>
+      </div></div>
+    </div></section>
     ${resultBlock}
     <p style="margin-top:1rem"><a href="#/cara-a-cara/${esc(m.a)}/${esc(m.b)}/${m.round}">Comparar estadísticas cara a cara</a></p>
     ${marketsBlock(ctx, pred, m.a, m.b, ctx.oddsFor(mid))}

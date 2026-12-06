@@ -1,8 +1,8 @@
 {
   "edition": "2026/27",
   "status": "confirmado",
-  "source": "Sorteo oficial PDC (30/11/2026). Orden de cuadro contrastado con pdc.tv",
-  "generated_utc": "2026-11-30T23:54:24Z",
+  "source": "Sorteo oficial PDC (30/11/2026) y orden de juego de primera ronda (01/12/2026)",
+  "generated_utc": "2026-12-06T15:09:21Z",
   "players": {
     "luke-littler": {
       "name": "Luke Littler",
@@ -653,7 +653,8 @@
       "a": "luke-littler",
       "b": "christian-kist",
       "seed_a": 1,
-      "scheduled_utc": "2026-12-11T19:00:00Z"
+      "scheduled_utc": "2026-12-11T19:00:00Z",
+      "session_order": 3
     },
     {
       "id": "R1-02",
@@ -662,7 +663,8 @@
       "a": "maik-kuivenhoven",
       "b": "adam-sevada",
       "seed_a": null,
-      "scheduled_utc": null
+      "scheduled_utc": "2026-12-12T19:00:00Z",
+      "session_order": 1
     },
     {
       "id": "R1-03",
@@ -671,7 +673,8 @@
       "a": "joe-cullen",
       "b": "tommy-morris",
       "seed_a": 32,
-      "scheduled_utc": null
+      "scheduled_utc": "2026-12-11T19:00:00Z",
+      "session_order": 1
     },
     {
       "id": "R1-04",
@@ -680,7 +683,8 @@
       "a": "scott-williams",
       "b": "jeffrey-de-zwaan",
       "seed_a": null,
-      "scheduled_utc": null
+      "scheduled_utc": "2026-12-12T12:30:00Z",
+      "session_order": 1
     },
     {
       "id": "R1-05",
@@ -689,7 +693,8 @@
       "a": "chris-dobey",
       "b": "cor-dekker",
       "seed_a": 16,
-      "scheduled_utc": null
+      "scheduled_utc": "2026-12-13T12:30:00Z",
+      "session_order": 4
     },
     {
       "id": "R1-06",
@@ -698,7 +703,8 @@
       "a": "ian-white",
       "b": "kam-weng-cheng",
       "seed_a": null,
-      "scheduled_utc": null
+      "scheduled_utc": "2026-12-13T12:30:00Z",
+      "session_order": 1
     },
     {
       "id": "R1-07",
@@ -707,7 +713,8 @@
       "a": "kevin-doets",
       "b": "dawid-herberg",
       "seed_a": 17,
-      "scheduled_utc": null
+      "scheduled_utc": "2026-12-16T12:30:00Z",
+      "session_order": 3
     },
     {
       "id": "R1-08",
@@ -716,7 +723,8 @@
       "a": "connor-scutt",
       "b": "carl-wilson",
       "seed_a": null,
-      "scheduled_utc": null
+      "scheduled_utc": "2026-12-13T12:30:00Z",
+      "session_order": 2
     },
     {
       "id": "R1-09",
@@ -725,7 +733,8 @@
       "a": "james-wade",
       "b": "beau-greaves",
       "seed_a": 8,
-      "scheduled_utc": null
+      "scheduled_utc": "2026-12-12T19:00:00Z",
+      "session_order": 3
     },
     {
       "id": "R1-10",
@@ -734,7 +743,8 @@
       "a": "gabriel-clemens",
       "b": "mal-cuming",
       "seed_a": null,
-      "scheduled_utc": null
+      "scheduled_utc": "2026-12-12T19:00:00Z",
+      "session_order": 4
     },
     {
       "id": "R1-11",
@@ -743,7 +753,8 @@
       "a": "cameron-menzies",
       "b": "jack-drayton",
       "seed_a": 25,
-      "scheduled_utc": null
+      "scheduled_utc": "2026-12-12T12:30:00Z",
+      "session_order": 2
     },
     {
       "id": "R1-12",
@@ -752,7 +763,8 @@
       "a": "jeffrey-de-graaf",
       "b": "david-fidler",
       "seed_a": null,
-      "scheduled_utc": null
+      "scheduled_utc": "2026-12-11T19:00:00Z",
+      "session_order": 4
     },
     {
       "id": "R1-13",
@@ -761,7 +773,8 @@
       "a": "nathan-aspinall",
       "b": "jimmy-van-schie",
       "seed_a": 9,
-      "scheduled_utc": null
+      "scheduled_utc": "2026-12-19T19:00:00Z",
+      "session_order": 3
     },
     {
       "id": "R1-14",
@@ -770,7 +783,8 @@
       "a": "callan-rydz",
       "b": "kaya-baysal",
       "seed_a": null,
-      "scheduled_utc": null
+      "scheduled_utc": "2026-12-12T12:30:00Z",
+      "session_order": 3
     },
     {
       "id": "R1-15",
@@ -779,7 +793,8 @@
       "a": "rob-cross",
       "b": "derek-coulson",
       "seed_a": 24,
-      "scheduled_utc": null
+      "scheduled_utc": "2026-12-14T19:00:00Z",
+      "session_order": 2
     },
     {
       "id": "R1-16",
@@ -788,7 +803,8 @@
       "a": "ricardo-pietreczko",
       "b": "daniel-klose",
       "seed_a": null,
-      "scheduled_utc": null
+      "scheduled_utc": "2026-12-19T19:00:00Z",
+      "session_order": 2
     },
     {
       "id": "R1-17",
@@ -797,7 +813,8 @@
       "a": "luke-humphries",
       "b": "owen-bates",
       "seed_a": 4,
-      "scheduled_utc": null
+      "scheduled_utc": "2026-12-16T19:00:00Z",
+      "session_order": 3
     },
     {
       "id": "R1-18",
@@ -806,7 +823,8 @@
       "a": "bradley-brooks",
       "b": "paul-krohne",
       "seed_a": null,
-      "scheduled_utc": null
+      "scheduled_utc": "2026-12-17T19:00:00Z",
+      "session_order": 1
     },
     {
       "id": "R1-19",
@@ -815,7 +833,8 @@
       "a": "william-o-connor",
       "b": "lihao-wen",
       "seed_a": 29,
-      "scheduled_utc": null
+      "scheduled_utc": "2026-12-18T19:00:00Z",
+      "session_order": 4
     },
     {
       "id": "R1-20",
@@ -824,7 +843,8 @@
       "a": "ritchie-edhouse",
       "b": "darius-labanauskas",
       "seed_a": null,
-      "scheduled_utc": null
+      "scheduled_utc": "2026-12-17T12:30:00Z",
+      "session_order": 2
     },
     {
       "id": "R1-21",
@@ -833,7 +853,8 @@
       "a": "josh-rock",
       "b": "adam-gawlas",
       "seed_a": 13,
-      "scheduled_utc": null
+      "scheduled_utc": "2026-12-16T12:30:00Z",
+      "session_order": 4
     },
     {
       "id": "R1-22",
@@ -842,7 +863,8 @@
       "a": "james-hurrell",
       "b": "charlie-manby",
       "seed_a": null,
-      "scheduled_utc": null
+      "scheduled_utc": "2026-12-15T19:00:00Z",
+      "session_order": 2
     },
     {
       "id": "R1-23",
@@ -851,7 +873,8 @@
       "a": "jermaine-wattimena",
       "b": "jesus-salate",
       "seed_a": 20,
-      "scheduled_utc": null
+      "scheduled_utc": "2026-12-17T19:00:00Z",
+      "session_order": 2
     },
     {
       "id": "R1-24",
@@ -860,7 +883,8 @@
       "a": "ricky-evans",
       "b": "darryl-pilgrim",
       "seed_a": null,
-      "scheduled_utc": null
+      "scheduled_utc": "2026-12-17T19:00:00Z",
+      "session_order": 4
     },
     {
       "id": "R1-25",
@@ -869,7 +893,8 @@
       "a": "jonny-clayton",
       "b": "joe-hunt",
       "seed_a": 5,
-      "scheduled_utc": null
+      "scheduled_utc": "2026-12-15T19:00:00Z",
+      "session_order": 3
     },
     {
       "id": "R1-26",
@@ -878,7 +903,8 @@
       "a": "cristo-reyes",
       "b": "archie-self",
       "seed_a": null,
-      "scheduled_utc": null
+      "scheduled_utc": "2026-12-15T19:00:00Z",
+      "session_order": 1
     },
     {
       "id": "R1-27",
@@ -887,7 +913,8 @@
       "a": "andrew-gilding",
       "b": "lok-yin-lee",
       "seed_a": 28,
-      "scheduled_utc": null
+      "scheduled_utc": "2026-12-13T12:30:00Z",
+      "session_order": 3
     },
     {
       "id": "R1-28",
@@ -896,7 +923,8 @@
       "a": "kim-huybrechts",
       "b": "haruki-muramatsu",
       "seed_a": null,
-      "scheduled_utc": null
+      "scheduled_utc": "2026-12-14T19:00:00Z",
+      "session_order": 1
     },
     {
       "id": "R1-29",
@@ -905,7 +933,8 @@
       "a": "martin-schindler",
       "b": "mario-vandenbogaerde",
       "seed_a": 12,
-      "scheduled_utc": null
+      "scheduled_utc": "2026-12-18T12:30:00Z",
+      "session_order": 4
     },
     {
       "id": "R1-30",
@@ -914,7 +943,8 @@
       "a": "karel-sedlacek",
       "b": "david-munyua",
       "seed_a": null,
-      "scheduled_utc": null
+      "scheduled_utc": "2026-12-16T19:00:00Z",
+      "session_order": 1
     },
     {
       "id": "R1-31",
@@ -923,7 +953,8 @@
       "a": "krzysztof-ratajski",
       "b": "jim-long",
       "seed_a": 21,
-      "scheduled_utc": null
+      "scheduled_utc": "2026-12-19T12:30:00Z",
+      "session_order": 3
     },
     {
       "id": "R1-32",
@@ -932,7 +963,8 @@
       "a": "sebastian-bialecki",
       "b": "christian-perez",
       "seed_a": null,
-      "scheduled_utc": null
+      "scheduled_utc": "2026-12-16T12:30:00Z",
+      "session_order": 1
     },
     {
       "id": "R1-33",
@@ -941,7 +973,8 @@
       "a": "gian-van-veen",
       "b": "fred-krueger",
       "seed_a": 2,
-      "scheduled_utc": null
+      "scheduled_utc": "2026-12-13T19:00:00Z",
+      "session_order": 3
     },
     {
       "id": "R1-34",
@@ -950,7 +983,8 @@
       "a": "peter-wright",
       "b": "henry-coates",
       "seed_a": null,
-      "scheduled_utc": null
+      "scheduled_utc": "2026-12-18T12:30:00Z",
+      "session_order": 3
     },
     {
       "id": "R1-35",
@@ -959,7 +993,8 @@
       "a": "daryl-gurney",
       "b": "andras-borbely",
       "seed_a": 31,
-      "scheduled_utc": null
+      "scheduled_utc": "2026-12-15T12:30:00Z",
+      "session_order": 2
     },
     {
       "id": "R1-36",
@@ -968,7 +1003,8 @@
       "a": "mensur-suljovic",
       "b": "stef-kosters",
       "seed_a": null,
-      "scheduled_utc": null
+      "scheduled_utc": "2026-12-17T12:30:00Z",
+      "session_order": 1
     },
     {
       "id": "R1-37",
@@ -977,7 +1013,8 @@
       "a": "danny-noppert",
       "b": "brayden-hall",
       "seed_a": 15,
-      "scheduled_utc": null
+      "scheduled_utc": "2026-12-19T12:30:00Z",
+      "session_order": 4
     },
     {
       "id": "R1-38",
@@ -986,7 +1023,8 @@
       "a": "justin-hood",
       "b": "daniel-larsson",
       "seed_a": null,
-      "scheduled_utc": null
+      "scheduled_utc": "2026-12-15T12:30:00Z",
+      "session_order": 1
     },
     {
       "id": "R1-39",
@@ -995,7 +1033,8 @@
       "a": "gary-anderson",
       "b": "jurjen-van-der-velde",
       "seed_a": 18,
-      "scheduled_utc": null
+      "scheduled_utc": "2026-12-13T19:00:00Z",
+      "session_order": 4
     },
     {
       "id": "R1-40",
@@ -1004,7 +1043,8 @@
       "a": "michael-smith",
       "b": "brody-klinge",
       "seed_a": null,
-      "scheduled_utc": null
+      "scheduled_utc": "2026-12-14T19:00:00Z",
+      "session_order": 4
     },
     {
       "id": "R1-41",
@@ -1013,7 +1053,8 @@
       "a": "ross-smith",
       "b": "rusty-jake-rodriguez",
       "seed_a": 7,
-      "scheduled_utc": null
+      "scheduled_utc": "2026-12-14T19:00:00Z",
+      "session_order": 3
     },
     {
       "id": "R1-42",
@@ -1022,7 +1063,8 @@
       "a": "rob-owen",
       "b": "david-cameron",
       "seed_a": null,
-      "scheduled_utc": null
+      "scheduled_utc": "2026-12-16T12:30:00Z",
+      "session_order": 2
     },
     {
       "id": "R1-43",
@@ -1031,7 +1073,8 @@
       "a": "niels-zonneveld",
       "b": "gary-mawson",
       "seed_a": 26,
-      "scheduled_utc": null
+      "scheduled_utc": "2026-12-12T19:00:00Z",
+      "session_order": 2
     },
     {
       "id": "R1-44",
@@ -1040,7 +1083,8 @@
       "a": "madars-razma",
       "b": "paolo-nebrida",
       "seed_a": null,
-      "scheduled_utc": null
+      "scheduled_utc": "2026-12-13T19:00:00Z",
+      "session_order": 1
     },
     {
       "id": "R1-45",
@@ -1049,7 +1093,8 @@
       "a": "stephen-bunting",
       "b": "motomu-sakai",
       "seed_a": 10,
-      "scheduled_utc": null
+      "scheduled_utc": "2026-12-17T12:30:00Z",
+      "session_order": 4
     },
     {
       "id": "R1-46",
@@ -1058,7 +1103,8 @@
       "a": "lukas-wenig",
       "b": "vicky-pruim",
       "seed_a": null,
-      "scheduled_utc": null
+      "scheduled_utc": "2026-12-13T19:00:00Z",
+      "session_order": 2
     },
     {
       "id": "R1-47",
@@ -1067,7 +1113,8 @@
       "a": "dirk-van-duijvenbode",
       "b": "rudie-van-staden",
       "seed_a": 23,
-      "scheduled_utc": null
+      "scheduled_utc": "2026-12-17T12:30:00Z",
+      "session_order": 3
     },
     {
       "id": "R1-48",
@@ -1076,7 +1123,8 @@
       "a": "raymond-van-barneveld",
       "b": "gemma-hayter",
       "seed_a": null,
-      "scheduled_utc": null
+      "scheduled_utc": "2026-12-16T19:00:00Z",
+      "session_order": 2
     },
     {
       "id": "R1-49",
@@ -1085,7 +1133,8 @@
       "a": "gerwyn-price",
       "b": "raymond-smith",
       "seed_a": 3,
-      "scheduled_utc": null
+      "scheduled_utc": "2026-12-17T19:00:00Z",
+      "session_order": 3
     },
     {
       "id": "R1-50",
@@ -1094,7 +1143,8 @@
       "a": "alan-soutar",
       "b": "alexander-merkx",
       "seed_a": null,
-      "scheduled_utc": null
+      "scheduled_utc": "2026-12-15T12:30:00Z",
+      "session_order": 3
     },
     {
       "id": "R1-51",
@@ -1103,7 +1153,8 @@
       "a": "niko-springer",
       "b": "tom-bissell",
       "seed_a": 30,
-      "scheduled_utc": null
+      "scheduled_utc": "2026-12-16T19:00:00Z",
+      "session_order": 4
     },
     {
       "id": "R1-52",
@@ -1112,7 +1163,8 @@
       "a": "brendan-dolan",
       "b": "ryuta-arihara",
       "seed_a": null,
-      "scheduled_utc": null
+      "scheduled_utc": "2026-12-18T12:30:00Z",
+      "session_order": 1
     },
     {
       "id": "R1-53",
@@ -1121,7 +1173,8 @@
       "a": "ryan-searle",
       "b": "tom-sykes",
       "seed_a": 14,
-      "scheduled_utc": null
+      "scheduled_utc": "2026-12-15T12:30:00Z",
+      "session_order": 4
     },
     {
       "id": "R1-54",
@@ -1130,7 +1183,8 @@
       "a": "mickey-mansell",
       "b": "cam-crabtree",
       "seed_a": null,
-      "scheduled_utc": null
+      "scheduled_utc": "2026-12-18T19:00:00Z",
+      "session_order": 1
     },
     {
       "id": "R1-55",
@@ -1139,7 +1193,8 @@
       "a": "luke-woodhouse",
       "b": "ben-robb",
       "seed_a": 19,
-      "scheduled_utc": null
+      "scheduled_utc": "2026-12-19T19:00:00Z",
+      "session_order": 4
     },
     {
       "id": "R1-56",
@@ -1148,7 +1203,8 @@
       "a": "richard-veenstra",
       "b": "man-lok-leung",
       "seed_a": null,
-      "scheduled_utc": null
+      "scheduled_utc": "2026-12-19T12:30:00Z",
+      "session_order": 1
     },
     {
       "id": "R1-57",
@@ -1157,7 +1213,8 @@
       "a": "michael-van-gerwen",
       "b": "jose-marques",
       "seed_a": 6,
-      "scheduled_utc": null
+      "scheduled_utc": "2026-12-18T19:00:00Z",
+      "session_order": 3
     },
     {
       "id": "R1-58",
@@ -1166,7 +1223,8 @@
       "a": "keane-barry",
       "b": "fallon-sherrock",
       "seed_a": null,
-      "scheduled_utc": null
+      "scheduled_utc": "2026-12-18T19:00:00Z",
+      "session_order": 2
     },
     {
       "id": "R1-59",
@@ -1175,7 +1233,8 @@
       "a": "ryan-joyce",
       "b": "leon-weber",
       "seed_a": 27,
-      "scheduled_utc": null
+      "scheduled_utc": "2026-12-18T12:30:00Z",
+      "session_order": 2
     },
     {
       "id": "R1-60",
@@ -1184,7 +1243,8 @@
       "a": "mike-de-decker",
       "b": "nitin-kumar",
       "seed_a": null,
-      "scheduled_utc": null
+      "scheduled_utc": "2026-12-19T19:00:00Z",
+      "session_order": 1
     },
     {
       "id": "R1-61",
@@ -1193,7 +1253,8 @@
       "a": "wessel-nijman",
       "b": "jamai-van-den-herik",
       "seed_a": 11,
-      "scheduled_utc": null
+      "scheduled_utc": "2026-12-12T12:30:00Z",
+      "session_order": 4
     },
     {
       "id": "R1-62",
@@ -1202,7 +1263,8 @@
       "a": "max-hopp",
       "b": "greg-ritchie",
       "seed_a": null,
-      "scheduled_utc": null
+      "scheduled_utc": "2026-12-11T19:00:00Z",
+      "session_order": 2
     },
     {
       "id": "R1-63",
@@ -1211,7 +1273,8 @@
       "a": "damon-heta",
       "b": "anton-ostlund",
       "seed_a": 22,
-      "scheduled_utc": null
+      "scheduled_utc": "2026-12-15T19:00:00Z",
+      "session_order": 4
     },
     {
       "id": "R1-64",
@@ -1220,7 +1283,8 @@
       "a": "dave-chisnall",
       "b": "lisa-ashton",
       "seed_a": null,
-      "scheduled_utc": null
+      "scheduled_utc": "2026-12-19T12:30:00Z",
+      "session_order": 2
     },
     {
       "id": "R2-01",

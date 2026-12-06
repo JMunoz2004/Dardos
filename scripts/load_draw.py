@@ -35,6 +35,7 @@ def build(csv_path: Path) -> dict:
             "id": f"R1-{i:02d}", "round": "R1", "quarter": int(r.get("quarter") or 0) or None,
             "a": a, "b": b, "seed_a": players[a]["seed"],
             "scheduled_utc": r.get("scheduled_utc") or None,
+            "session_order": int(r["session_order"]) if r.get("session_order") else None,
         })
 
     prev = [m["id"] for m in matches]
@@ -50,7 +51,7 @@ def build(csv_path: Path) -> dict:
     return {
         "edition": read_json(DATA / "config.json", {}).get("edition", ""),
         "status": "confirmado",
-        "source": "Sorteo oficial PDC (30/11/2026). Orden de cuadro contrastado con pdc.tv",
+        "source": "Sorteo oficial PDC (30/11/2026) y orden de juego de primera ronda (01/12/2026)",
         "generated_utc": now_utc(),
         "players": players,
         "matches": matches,

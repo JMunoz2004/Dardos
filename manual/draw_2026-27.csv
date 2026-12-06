@@ -1,65 +1,65 @@
-pos,quarter,seed_a,player_a,player_b,cat_a,cat_b,scheduled_utc
-1,1,1,Luke Littler,Christian Kist,seed,qualifier,2026-12-11T19:00:00Z
-2,1,,Maik Kuivenhoven,Adam Sevada,ranked,qualifier,
-3,1,32,Joe Cullen,Tommy Morris,seed,qualifier,
-4,1,,Scott Williams,Jeffrey de Zwaan,ranked,qualifier,
-5,1,16,Chris Dobey,Cor Dekker,seed,qualifier,
-6,1,,Ian White,Kam Weng Cheng,ranked,qualifier,
-7,1,17,Kevin Doets,Dawid Herberg,seed,qualifier,
-8,1,,Connor Scutt,Carl Wilson,ranked,qualifier,
-9,1,8,James Wade,Beau Greaves,seed,qualifier,
-10,1,,Gabriel Clemens,Mal Cuming,ranked,qualifier,
-11,1,25,Cameron Menzies,Jack Drayton,seed,qualifier,
-12,1,,Jeffrey de Graaf,David Fidler,ranked,qualifier,
-13,1,9,Nathan Aspinall,Jimmy van Schie,seed,qualifier,
-14,1,,Callan Rydz,Kaya Baysal,ranked,qualifier,
-15,1,24,Rob Cross,Derek Coulson,seed,qualifier,
-16,1,,Ricardo Pietreczko,Daniel Klose,ranked,qualifier,
-17,2,4,Luke Humphries,Owen Bates,seed,qualifier,
-18,2,,Bradley Brooks,Paul Krohne,ranked,qualifier,
-19,2,29,William O'Connor,Lihao Wen,seed,qualifier,
-20,2,,Ritchie Edhouse,Darius Labanauskas,ranked,qualifier,
-21,2,13,Josh Rock,Adam Gawlas,seed,qualifier,
-22,2,,James Hurrell,Charlie Manby,ranked,qualifier,
-23,2,20,Jermaine Wattimena,Jesus Salate,seed,qualifier,
-24,2,,Ricky Evans,Darryl Pilgrim,ranked,qualifier,
-25,2,5,Jonny Clayton,Joe Hunt,seed,qualifier,
-26,2,,Cristo Reyes,Archie Self,ranked,qualifier,
-27,2,28,Andrew Gilding,Lok Yin Lee,seed,qualifier,
-28,2,,Kim Huybrechts,Haruki Muramatsu,ranked,qualifier,
-29,2,12,Martin Schindler,Mario Vandenbogaerde,seed,qualifier,
-30,2,,Karel Sedlacek,David Munyua,ranked,qualifier,
-31,2,21,Krzysztof Ratajski,Jim Long,seed,qualifier,
-32,2,,Sebastian Bialecki,Christian Perez,ranked,qualifier,
-33,3,2,Gian van Veen,Fred Krueger,seed,qualifier,
-34,3,,Peter Wright,Henry Coates,ranked,qualifier,
-35,3,31,Daryl Gurney,Andras Borbely,seed,qualifier,
-36,3,,Mensur Suljovic,Stef Kosters,ranked,qualifier,
-37,3,15,Danny Noppert,Brayden Hall,seed,qualifier,
-38,3,,Justin Hood,Daniel Larsson,ranked,qualifier,
-39,3,18,Gary Anderson,Jurjen van der Velde,seed,qualifier,
-40,3,,Michael Smith,Brody Klinge,ranked,qualifier,
-41,3,7,Ross Smith,Rusty-Jake Rodriguez,seed,qualifier,
-42,3,,Rob Owen,David Cameron,ranked,qualifier,
-43,3,26,Niels Zonneveld,Gary Mawson,seed,qualifier,
-44,3,,Madars Razma,Paolo Nebrida,ranked,qualifier,
-45,3,10,Stephen Bunting,Motomu Sakai,seed,qualifier,
-46,3,,Lukas Wenig,Vicky Pruim,ranked,qualifier,
-47,3,23,Dirk van Duijvenbode,Rudie van Staden,seed,qualifier,
-48,3,,Raymond van Barneveld,Gemma Hayter,ranked,qualifier,
-49,4,3,Gerwyn Price,Raymond Smith,seed,qualifier,
-50,4,,Alan Soutar,Alexander Merkx,ranked,qualifier,
-51,4,30,Niko Springer,Tom Bissell,seed,qualifier,
-52,4,,Brendan Dolan,Ryuta Arihara,ranked,qualifier,
-53,4,14,Ryan Searle,Tom Sykes,seed,qualifier,
-54,4,,Mickey Mansell,Cam Crabtree,ranked,qualifier,
-55,4,19,Luke Woodhouse,Ben Robb,seed,qualifier,
-56,4,,Richard Veenstra,Man Lok Leung,ranked,qualifier,
-57,4,6,Michael van Gerwen,Jose Marques,seed,qualifier,
-58,4,,Keane Barry,Fallon Sherrock,ranked,qualifier,
-59,4,27,Ryan Joyce,Leon Weber,seed,qualifier,
-60,4,,Mike De Decker,Nitin Kumar,ranked,qualifier,
-61,4,11,Wessel Nijman,Jamai van den Herik,seed,qualifier,
-62,4,,Max Hopp,Greg Ritchie,ranked,qualifier,
-63,4,22,Damon Heta,Anton Ostlund,seed,qualifier,
-64,4,,Dave Chisnall,Lisa Ashton,ranked,qualifier,
+pos,quarter,seed_a,player_a,player_b,cat_a,cat_b,scheduled_utc,session_order
+1,1,1,Luke Littler,Christian Kist,seed,qualifier,2026-12-11T19:00:00Z,3
+2,1,,Maik Kuivenhoven,Adam Sevada,ranked,qualifier,2026-12-12T19:00:00Z,1
+3,1,32,Joe Cullen,Tommy Morris,seed,qualifier,2026-12-11T19:00:00Z,1
+4,1,,Scott Williams,Jeffrey de Zwaan,ranked,qualifier,2026-12-12T12:30:00Z,1
+5,1,16,Chris Dobey,Cor Dekker,seed,qualifier,2026-12-13T12:30:00Z,4
+6,1,,Ian White,Kam Weng Cheng,ranked,qualifier,2026-12-13T12:30:00Z,1
+7,1,17,Kevin Doets,Dawid Herberg,seed,qualifier,2026-12-16T12:30:00Z,3
+8,1,,Connor Scutt,Carl Wilson,ranked,qualifier,2026-12-13T12:30:00Z,2
+9,1,8,James Wade,Beau Greaves,seed,qualifier,2026-12-12T19:00:00Z,3
+10,1,,Gabriel Clemens,Mal Cuming,ranked,qualifier,2026-12-12T19:00:00Z,4
+11,1,25,Cameron Menzies,Jack Drayton,seed,qualifier,2026-12-12T12:30:00Z,2
+12,1,,Jeffrey de Graaf,David Fidler,ranked,qualifier,2026-12-11T19:00:00Z,4
+13,1,9,Nathan Aspinall,Jimmy van Schie,seed,qualifier,2026-12-19T19:00:00Z,3
+14,1,,Callan Rydz,Kaya Baysal,ranked,qualifier,2026-12-12T12:30:00Z,3
+15,1,24,Rob Cross,Derek Coulson,seed,qualifier,2026-12-14T19:00:00Z,2
+16,1,,Ricardo Pietreczko,Daniel Klose,ranked,qualifier,2026-12-19T19:00:00Z,2
+17,2,4,Luke Humphries,Owen Bates,seed,qualifier,2026-12-16T19:00:00Z,3
+18,2,,Bradley Brooks,Paul Krohne,ranked,qualifier,2026-12-17T19:00:00Z,1
+19,2,29,William O'Connor,Lihao Wen,seed,qualifier,2026-12-18T19:00:00Z,4
+20,2,,Ritchie Edhouse,Darius Labanauskas,ranked,qualifier,2026-12-17T12:30:00Z,2
+21,2,13,Josh Rock,Adam Gawlas,seed,qualifier,2026-12-16T12:30:00Z,4
+22,2,,James Hurrell,Charlie Manby,ranked,qualifier,2026-12-15T19:00:00Z,2
+23,2,20,Jermaine Wattimena,Jesus Salate,seed,qualifier,2026-12-17T19:00:00Z,2
+24,2,,Ricky Evans,Darryl Pilgrim,ranked,qualifier,2026-12-17T19:00:00Z,4
+25,2,5,Jonny Clayton,Joe Hunt,seed,qualifier,2026-12-15T19:00:00Z,3
+26,2,,Cristo Reyes,Archie Self,ranked,qualifier,2026-12-15T19:00:00Z,1
+27,2,28,Andrew Gilding,Lok Yin Lee,seed,qualifier,2026-12-13T12:30:00Z,3
+28,2,,Kim Huybrechts,Haruki Muramatsu,ranked,qualifier,2026-12-14T19:00:00Z,1
+29,2,12,Martin Schindler,Mario Vandenbogaerde,seed,qualifier,2026-12-18T12:30:00Z,4
+30,2,,Karel Sedlacek,David Munyua,ranked,qualifier,2026-12-16T19:00:00Z,1
+31,2,21,Krzysztof Ratajski,Jim Long,seed,qualifier,2026-12-19T12:30:00Z,3
+32,2,,Sebastian Bialecki,Christian Perez,ranked,qualifier,2026-12-16T12:30:00Z,1
+33,3,2,Gian van Veen,Fred Krueger,seed,qualifier,2026-12-13T19:00:00Z,3
+34,3,,Peter Wright,Henry Coates,ranked,qualifier,2026-12-18T12:30:00Z,3
+35,3,31,Daryl Gurney,Andras Borbely,seed,qualifier,2026-12-15T12:30:00Z,2
+36,3,,Mensur Suljovic,Stef Kosters,ranked,qualifier,2026-12-17T12:30:00Z,1
+37,3,15,Danny Noppert,Brayden Hall,seed,qualifier,2026-12-19T12:30:00Z,4
+38,3,,Justin Hood,Daniel Larsson,ranked,qualifier,2026-12-15T12:30:00Z,1
+39,3,18,Gary Anderson,Jurjen van der Velde,seed,qualifier,2026-12-13T19:00:00Z,4
+40,3,,Michael Smith,Brody Klinge,ranked,qualifier,2026-12-14T19:00:00Z,4
+41,3,7,Ross Smith,Rusty-Jake Rodriguez,seed,qualifier,2026-12-14T19:00:00Z,3
+42,3,,Rob Owen,David Cameron,ranked,qualifier,2026-12-16T12:30:00Z,2
+43,3,26,Niels Zonneveld,Gary Mawson,seed,qualifier,2026-12-12T19:00:00Z,2
+44,3,,Madars Razma,Paolo Nebrida,ranked,qualifier,2026-12-13T19:00:00Z,1
+45,3,10,Stephen Bunting,Motomu Sakai,seed,qualifier,2026-12-17T12:30:00Z,4
+46,3,,Lukas Wenig,Vicky Pruim,ranked,qualifier,2026-12-13T19:00:00Z,2
+47,3,23,Dirk van Duijvenbode,Rudie van Staden,seed,qualifier,2026-12-17T12:30:00Z,3
+48,3,,Raymond van Barneveld,Gemma Hayter,ranked,qualifier,2026-12-16T19:00:00Z,2
+49,4,3,Gerwyn Price,Raymond Smith,seed,qualifier,2026-12-17T19:00:00Z,3
+50,4,,Alan Soutar,Alexander Merkx,ranked,qualifier,2026-12-15T12:30:00Z,3
+51,4,30,Niko Springer,Tom Bissell,seed,qualifier,2026-12-16T19:00:00Z,4
+52,4,,Brendan Dolan,Ryuta Arihara,ranked,qualifier,2026-12-18T12:30:00Z,1
+53,4,14,Ryan Searle,Tom Sykes,seed,qualifier,2026-12-15T12:30:00Z,4
+54,4,,Mickey Mansell,Cam Crabtree,ranked,qualifier,2026-12-18T19:00:00Z,1
+55,4,19,Luke Woodhouse,Ben Robb,seed,qualifier,2026-12-19T19:00:00Z,4
+56,4,,Richard Veenstra,Man Lok Leung,ranked,qualifier,2026-12-19T12:30:00Z,1
+57,4,6,Michael van Gerwen,Jose Marques,seed,qualifier,2026-12-18T19:00:00Z,3
+58,4,,Keane Barry,Fallon Sherrock,ranked,qualifier,2026-12-18T19:00:00Z,2
+59,4,27,Ryan Joyce,Leon Weber,seed,qualifier,2026-12-18T12:30:00Z,2
+60,4,,Mike De Decker,Nitin Kumar,ranked,qualifier,2026-12-19T19:00:00Z,1
+61,4,11,Wessel Nijman,Jamai van den Herik,seed,qualifier,2026-12-12T12:30:00Z,4
+62,4,,Max Hopp,Greg Ritchie,ranked,qualifier,2026-12-11T19:00:00Z,2
+63,4,22,Damon Heta,Anton Ostlund,seed,qualifier,2026-12-15T19:00:00Z,4
+64,4,,Dave Chisnall,Lisa Ashton,ranked,qualifier,2026-12-19T12:30:00Z,2

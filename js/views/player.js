@@ -1,4 +1,4 @@
-import { esc, pct, fmt, flag, signed, pname, matchCard } from '../ui.js';
+import { esc, pct, fmt, flag, signed, pname, matchCard, initials } from '../ui.js';
 import { ROUND_ORDER } from '../model.js';
 
 const COMP_LABELS = {
@@ -68,7 +68,7 @@ export default async function player(el, ctx, [id]) {
   const form = (p.form?.last10 || []).map((r) => `<span class="tag ${r === 'W' ? 'played' : 'warn'}">${r === 'W' ? 'G' : 'P'}</span>`).join(' ');
 
   el.innerHTML = `<p class="muted"><a href="#/jugadores">Jugadores</a></p>
-    <h1>${flag(p.country)} ${esc(p.name)}</h1>
+    <div class="player-head"><div class="avatar" aria-hidden="true">${esc(initials(p.name))}</div><h1 style="margin:0">${flag(p.country)} ${esc(p.name)}</h1></div>
     ${ctx.noData(id) ? `<p class="lede">${p.seed ? `Cabeza de serie ${p.seed}` : p.category === 'ranked' ? 'Sin cabeza de serie (ranking 33-64)' : 'Clasificado'}. Sin datos.</p>` : `<p class="lede">${[p.nickname ? `«${esc(p.nickname)}»` : '', p.seed ? `Cabeza de serie ${p.seed}` : p.category === 'ranked' ? 'Sin cabeza de serie (ranking 33-64)' : 'Clasificado', p.oom_rank ? `número ${p.oom_rank} del Order of Merit` : ''].filter(Boolean).join(', ')}. Nivel que usa el modelo: <b>${fmt(prof.avg, 1)}</b> de media${p.form?.trend_avg_3m != null ? `, tendencia ${signed(p.form.trend_avg_3m)} en los últimos 3 meses` : ''}.</p>`}
     ${form ? `<p>Forma reciente: ${form}</p>` : ''}
     ${statsGrid}
