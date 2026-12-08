@@ -1,4 +1,4 @@
-import { esc, pct, odds, fmt, flag, matchCard, when, madridDate, pname, boardGauge } from '../ui.js';
+import { esc, pct, odds, fmt, flag, matchCard, when, madridDate, pname, boardGauge, ring, chartTheme } from '../ui.js';
 import { outrightRows, marketRows } from '../markets.js';
 import { ROUND_ORDER } from '../model.js';
 
@@ -89,11 +89,59 @@ export default function home(el, ctx) {
   valueRows.sort((x, y) => y.r.ev - x.r.ev);
   const nodata = ctx.players.filter((p) => ctx.noData(p.id)).length;
 
+  // ---------- Sorpresas e igualados ----------
+  const withPred = pending.filter((m) => ctx.hasData(m)).map((m) => {
+    const p = ctx.matchPred(m.id);
+    const favSide = p.winner.a >= p.winner.b ? 'a' : 'b';
+    const dog = favSide === 'a' ? 'b' : 'a';
+    return { m, p, fav: m[favSide], dog: m[dog], pDog: p.winner[dog], pa: p.winner.a };
+  });
+  const upsets = withPred.filter((x) => ctx.byId[x.fav]?.seed && !ctx.byId[x.dog]?.seed).sort((x, y) => y.pDog - x.pDog).slice(0, 6);
+  const upsetIds = new Set(upsets.map((x) => x.m.id));
+  const close = withPred.filter((x) => !upsetIds.has(x.m.id)).sort((x, y) => Math.abs(x.pa - 0.5) - Math.abs(y.pa - 0.5)).slice(0, 6);
+  const upsetRow = (x, dogFirst) => `<a class="upset" href="#/partido/${esc(x.m.id)}">
+      <span class="who">${flag(ctx.byId[dogFirst ? x.dog : x.m.a]?.country)} ${esc(pname(ctx, dogFirst ? x.dog : x.m.a))}</span>
+      <span class="p ${dogFirst ? (x.dog === x.m.a ? 'pa' : 'pb') : 'pa'}">${pct(dogFirst ? x.pDog : x.pa)}</span>
+      <span class="vs">contra ${ctx.byId[dogFirst ? x.fav : x.m.b]?.seed ? `(${ctx.byId[dogFirst ? x.fav : x.m.b].seed}) ` : ''}${esc(pname(ctx, dogFirst ? x.fav : x.m.b))}, ${esc(x.m.scheduled_utc ? when(x.m.scheduled_utc).replace(' (hora de España)', '') : '')}</span>
+      ${ring(x.pa)}</a>`;
+
+  // ---------- Cuartos del cuadro ----------
+  const quarters = [1, 2, 3, 4].map((q) => {
+    const ids = new Set(Object.values(ctx.bracket).filter((m) => m.round === 'R1' && m.quarter === q).flatMap((m) => [m.a, m.b]));
+    const list = [...ids].filter((id) => !ctx.noData(id)).map((id) => ({ id, p: t.players[id]?.SF || 0, w: t.players[id]?.W || 0 })).sort((x, y) => y.p - x.p);
+    const top = list.slice(0, 4);
+    const rest = Math.max(0, 1 - top.reduce((a, x) => a + x.p, 0));
+    return { q, top, rest, champ: list.reduce((a, x) => a + x.w, 0) };
+  });
+  const th = typeof document !== 'undefined' ? chartTheme() : { series: [] };
+  const quartersHtml = quarters.map(({ q, top, rest, champ }) => `<div class="quarter">
+      <h3>Cuarto ${q}</h3><small class="muted">${pct(champ)} de que salga de aquí el campeón</small>
+      <div class="stack" role="img" aria-label="Probabilidad de ganar el cuarto ${q}">${top.map((x, i) => `<i style="width:${(100 * x.p).toFixed(1)}%;background:${th.series[i]}"></i>`).join('')}<i style="width:${(100 * rest).toFixed(1)}%;background:var(--line)"></i></div>
+      <ul class="legend">${top.map((x, i) => `<li><span class="sw" style="background:${th.series[i]}"></span><a href="#/jugador/${esc(x.id)}">${esc(pname(ctx, x.id))}</a><span class="v">${pct(x.p)}</span></li>`).join('')}
+        <li><span class="sw" style="background:var(--line)"></span><span class="muted">Resto</span><span class="v muted">${pct(rest)}</span></li></ul>
+    </div>`).join('');
+  const race = out.slice(0, 6);
+
   el.innerHTML = `
     ${stage}
     <h2 style="margin-top:0">${todays.length ? 'Hoy' : 'Próximas sesiones'}</h2>
     ${sessionsHtml || '<p class="muted">No hay partidos pendientes con horario.</p>'}
     <p style="margin-top:1rem"><a href="#/primera-ronda">Ver los 64 partidos de primera ronda</a></p>
+    <section class="panel" style="margin-top:2rem">
+      <h2>Carrera por el título</h2>
+      <p class="muted" style="font-size:.9rem">Probabilidad de seguir vivo en cada ronda para los seis favoritos.</p>
+      <div class="chart-lg"><canvas id="race-chart" aria-label="Probabilidad de llegar a cada ronda de los seis favoritos"></canvas></div>
+      <p id="race-note" class="muted" style="font-size:.85rem"></p>
+    </section>
+    <div class="panels">
+      <section class="panel"><h2>Sorpresas en el radar</h2><p class="muted" style="font-size:.9rem">Cabezas de serie con más riesgo: la probabilidad es la del jugador sin cabeza de serie.</p>
+        ${upsets.length ? upsets.map((x) => upsetRow(x, true)).join('') : '<p class="muted">No hay cruces de este tipo con datos.</p>'}</section>
+      <section class="panel"><h2>Los más igualados</h2><p class="muted" style="font-size:.9rem">Partidos con datos donde ninguno pasa del 60%.</p>
+        ${close.filter((x) => Math.max(x.pa, 1 - x.pa) <= 0.6).map((x) => upsetRow(x, false)).join('') || '<p class="muted">Ningún partido tan igualado.</p>'}</section>
+    </div>
+    <h2>Los cuatro cuartos del cuadro</h2>
+    <p class="muted" style="font-size:.9rem;margin-top:-.3rem">Quién tiene más opciones de ganar cada sección y llegar a semifinales.</p>
+    <div class="quarters">${quartersHtml}</div>
     <div class="two-col">
       <section><h2>Favoritos al título</h2>
         <p class="muted" style="font-size:.9rem">Probabilidad de ganar el Mundial tras ${t.n.toLocaleString('es-ES')} simulaciones del cuadro${ctx.pressure ? ', con el factor presión activado' : ''}.</p>
@@ -106,4 +154,34 @@ export default function home(el, ctx) {
       </section>
     </div>
     ${nodata ? `<p class="muted" style="font-size:.85rem;margin-top:2rem">${nodata} jugadores no tienen datos en las fuentes; sus partidos aparecen como «sin datos», sin predicción.</p>` : ''}`;
+
+  const charts = [];
+  const canvas = el.querySelector('#race-chart');
+  if (canvas && window.Chart && race.length) {
+    const c = chartTheme();
+    const keys = ['R2', 'R3', 'R4', 'QF', 'SF', 'F', 'W'];
+    charts.push(new window.Chart(canvas, {
+      type: 'line',
+      data: {
+        labels: ['2R', '3R', '4R', 'Cuartos', 'Semis', 'Final', 'Campeón'],
+        datasets: race.map((r, i) => ({
+          label: pname(ctx, r.id), data: keys.map((k) => +(100 * (t.players[r.id]?.[k] || 0)).toFixed(1)),
+          borderColor: c.series[i], backgroundColor: c.series[i], tension: 0.3, pointRadius: 3, borderWidth: i === 0 ? 3.5 : 2,
+        })),
+      },
+      options: {
+        maintainAspectRatio: false, interaction: { mode: 'index', intersect: false },
+        plugins: { legend: { position: 'bottom', labels: { color: c.ink, boxWidth: 12, usePointStyle: true } },
+          tooltip: { callbacks: { label: (it) => `${it.dataset.label}: ${it.parsed.y}%` } } },
+        scales: {
+          x: { ticks: { color: c.muted }, grid: { display: false } },
+          y: { min: 0, max: 100, ticks: { color: c.muted, callback: (v) => v + '%' }, grid: { color: c.line } },
+        },
+      },
+    }));
+  } else if (canvas) {
+    canvas.parentElement.style.display = 'none';
+    el.querySelector('#race-note').textContent = 'No se ha podido cargar la librería de gráficas.';
+  }
+  return { destroy() { charts.forEach((ch) => ch.destroy()); } };
 }

@@ -184,3 +184,53 @@ export function boardGauge(pa, { favName = '', label = '' } = {}) {
 
 /** Iniciales para el avatar de un jugador. */
 export const initials = (name = '') => name.split(/\s+/).filter(Boolean).map((w) => w[0]).filter((c) => /[A-ZÀ-Ý]/.test(c)).slice(0, 2).join('') || '·';
+
+// ---------------------------------------------------------------------------
+// Visuales compartidos
+// ---------------------------------------------------------------------------
+/** Paleta para gráficas, leída de las variables CSS (respeta el modo oscuro). */
+export function chartTheme() {
+  const css = getComputedStyle(document.documentElement);
+  const v = (k) => css.getPropertyValue(k).trim();
+  return {
+    ink: v('--ink'), muted: v('--muted'), line: v('--line'), green: v('--green'), red: v('--red'), brass: v('--brass'),
+    series: [v('--green'), v('--red'), v('--brass'), '#4f7cac', '#8a63b8', '#2a9d8f', '#c97b3a', '#7a8c3c'],
+  };
+}
+
+/** Comparativa en espejo A | B. rows: [{label, a, b, d, better}] (better = 1 más es mejor, −1 menos es mejor). */
+export function butterfly(rows) {
+  const body = rows.filter((r) => r.a != null || r.b != null).map((r) => {
+    const max = r.max ?? Math.max(Math.abs(r.a ?? 0), Math.abs(r.b ?? 0), 1e-9);
+    const min = r.min ?? 0;
+    const w = (x) => (x == null ? 0 : Math.max(3, 100 * (x - min) / ((max - min) || 1)));
+    const winA = r.a != null && r.b != null && (r.a - r.b) * (r.better ?? 1) > 0;
+    const winB = r.a != null && r.b != null && (r.b - r.a) * (r.better ?? 1) > 0;
+    const f = r.fmt || ((x) => fmt(x, r.d ?? 1));
+    return `<div class="bf-row">
+      <span class="bf-v ${winA ? 'win pa' : ''}">${r.a == null ? '—' : f(r.a)}</span>
+      <span class="bf-bar a"><i style="width:${w(r.a).toFixed(1)}%"></i></span>
+      <span class="bf-l">${esc(r.label)}</span>
+      <span class="bf-bar b"><i style="width:${w(r.b).toFixed(1)}%"></i></span>
+      <span class="bf-v ${winB ? 'win pb' : ''}">${r.b == null ? '—' : f(r.b)}</span></div>`;
+  }).join('');
+  return `<div class="butterfly">${body}</div>`;
+}
+
+/** Barras verticales: items [{label, p, side}] (side 'a' verde, 'b' rojo, otro neutro). */
+export function columnBars(items, { highlightMax = true } = {}) {
+  const max = Math.max(...items.map((i) => i.p), 1e-9);
+  const top = Math.max(...items.map((i) => i.p));
+  return `<div class="cols" style="--n:${items.length}">${items.map((i) => `
+    <div class="col-item ${i.side || ''} ${highlightMax && i.p === top ? 'top' : ''}" title="${esc(i.title || i.label)}: ${pct(i.p, 1)}">
+      <span class="col-v">${pct(i.p, i.p < 0.1 ? 1 : 0)}</span>
+      <span class="col-bar"><i style="height:${(100 * i.p / max).toFixed(1)}%"></i></span>
+      <span class="col-l">${esc(i.label)}</span></div>`).join('')}</div>`;
+}
+
+/** Percentil (0-100) de x dentro de una lista. */
+export function percentile(list, x) {
+  const v = list.filter((y) => y != null);
+  if (x == null || !v.length) return null;
+  return Math.round(100 * v.filter((y) => y < x).length / v.length);
+}

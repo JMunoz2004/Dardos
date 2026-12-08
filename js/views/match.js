@@ -1,4 +1,4 @@
-import { esc, pct, odds, fmt, ring, flag, marketsBlock, when, pname, candidates, boardGauge } from '../ui.js';
+import { esc, pct, odds, fmt, ring, flag, marketsBlock, when, pname, candidates, boardGauge, butterfly, columnBars, signed } from '../ui.js';
 
 export default function match(el, ctx, [mid]) {
   const m = ctx.bracket[mid];
@@ -61,7 +61,56 @@ export default function match(el, ctx, [mid]) {
       </div></div>
     </div></section>
     ${resultBlock}
+    ${visuals(ctx, m, pred)}
     <p style="margin-top:1rem"><a href="#/cara-a-cara/${esc(m.a)}/${esc(m.b)}/${m.round}">Comparar estadísticas cara a cara</a></p>
     ${marketsBlock(ctx, pred, m.a, m.b, ctx.oddsFor(mid))}
     <p class="muted" style="font-size:.85rem;margin-top:1rem">Cuota justa = 1 / probabilidad, sin margen de casa. Son estimaciones, no garantías.</p>`;
+}
+
+function visuals(ctx, m, pred) {
+  const A = ctx.byId[m.a], B = ctx.byId[m.b];
+  const sa = A?.stats?.avg || {}, sb = B?.stats?.avg || {};
+  const t = ctx.tournament();
+  const rows = [
+    { label: 'Nivel del modelo', a: ctx.prof(m.a).avg, b: ctx.prof(m.b).avg, min: 80, max: 105 },
+    { label: 'Media 3 meses', a: sa.m3, b: sb.m3, min: 80, max: 105, d: 1 },
+    { label: 'Media 12 meses', a: sa.m12, b: sb.m12, min: 80, max: 105, d: 1 },
+    { label: 'Media en el Mundial', a: sa.worlds, b: sb.worlds, min: 80, max: 105, d: 1 },
+    { label: 'Partidos analizados', a: A?.stats?.matches, b: B?.stats?.matches, d: 0 },
+    { label: 'Índice de presión', a: 100 * (A?.pressure?.index ?? 0), b: 100 * (B?.pressure?.index ?? 0), min: -5, max: 5, fmt: (x) => signed(x, 1) },
+    { label: 'Prob. de título', a: t.players[m.a]?.W, b: t.players[m.b]?.W, fmt: (x) => pct(x, 1) },
+  ];
+  const S = (ctx.cfg.rounds.find((r) => r.id === m.round).best_of_sets + 1) / 2;
+  const scores = [];
+  for (let x = 0; x < S; x++) scores.push({ label: `${S}-${x}`, p: pred.correct_score[`${S}-${x}`] || 0, side: 'a' });
+  for (let x = S - 1; x >= 0; x--) scores.push({ label: `${x}-${S}`, p: pred.correct_score[`${x}-${S}`] || 0, side: 'b' });
+
+  let legs = Object.entries(pred.dist?.legs || {}).map(([k, v]) => [+k, v]).filter(([, v]) => v >= 0.004).sort((x, y) => x[0] - y[0]);
+  if (legs.length > 12) { // agrupar de dos en dos
+    const g = [];
+    for (let i = 0; i < legs.length; i += 2) g.push([legs[i][0], legs[i][1] + (legs[i + 1]?.[1] || 0), legs[i + 1]?.[0]]);
+    legs = g;
+  }
+  const legItems = legs.map(([k, v, k2]) => ({ label: String(k), p: v, title: k2 ? `${k}-${k2} legs` : `${k} legs` }));
+
+  // siguiente ronda: el otro lado del cuadro
+  const nextM = Object.values(ctx.bracket).find((x) => x.from && x.from.includes(m.id));
+  let nextHtml = '<p class="muted">Es la final: el ganador es campeón del mundo.</p>';
+  if (nextM) {
+    const other = nextM.from[0] === m.id ? nextM.from[1] : nextM.from[0];
+    const sub = ctx.subtree(other);
+    const occ = Object.entries(t.matches[nextM.id] || {}).filter(([id]) => sub.has(id));
+    const tot = occ.reduce((a, [, v]) => a + v, 0) || 1;
+    const list = occ.map(([id, v]) => [id, v / tot]).slice(0, 4);
+    const rname = ctx.cfg.rounds.find((r) => r.id === nextM.round).name.toLowerCase();
+    nextHtml = `<p class="muted" style="font-size:.9rem;margin-top:-.2rem">Rival más probable en ${esc(rname)}${nextM.scheduled_utc ? `, ${esc(when(nextM.scheduled_utc))}` : ''}.</p>
+      <ul class="legend">${list.map(([id, p]) => `<li><a href="#/jugador/${esc(id)}">${esc(pname(ctx, id))}</a><span class="v">${ctx.noData(id) ? '<span class="tag warn">sin datos</span>' : pct(p)}</span></li>`).join('')}</ul>
+      <p style="margin:.6rem 0 0"><a href="#/partido/${esc(nextM.id)}">Ver ese cruce</a></p>`;
+  }
+  return `<div class="panels">
+    <section class="panel" style="grid-column:1/-1"><h3>Cara a cara en números</h3>${butterfly(rows)}</section>
+    <section class="panel"><h3>Resultado exacto</h3><p class="muted" style="font-size:.88rem;margin-top:-.2rem">Verde gana ${esc(A?.name)}, rojo gana ${esc(B?.name)}.</p>${columnBars(scores)}</section>
+    <section class="panel"><h3>¿Cuántos legs?</h3><p class="muted" style="font-size:.88rem;margin-top:-.2rem">Legs totales del partido; de media ${fmt(pred.total_legs.mean)}.</p>${columnBars(legItems)}</section>
+    <section class="panel"><h3>Lo que viene</h3>${nextHtml}</section>
+  </div>`;
 }

@@ -1,4 +1,4 @@
-import { esc, pct, fmt, flag, signed, pname, matchCard, initials } from '../ui.js';
+import { esc, pct, fmt, flag, signed, pname, matchCard, initials, percentile } from '../ui.js';
 import { ROUND_ORDER } from '../model.js';
 
 const COMP_LABELS = {
@@ -71,7 +71,9 @@ export default async function player(el, ctx, [id]) {
     <div class="player-head"><div class="avatar" aria-hidden="true">${esc(initials(p.name))}</div><h1 style="margin:0">${flag(p.country)} ${esc(p.name)}</h1></div>
     ${ctx.noData(id) ? `<p class="lede">${p.seed ? `Cabeza de serie ${p.seed}` : p.category === 'ranked' ? 'Sin cabeza de serie (ranking 33-64)' : 'Clasificado'}. Sin datos.</p>` : `<p class="lede">${[p.nickname ? `«${esc(p.nickname)}»` : '', p.seed ? `Cabeza de serie ${p.seed}` : p.category === 'ranked' ? 'Sin cabeza de serie (ranking 33-64)' : 'Clasificado', p.oom_rank ? `número ${p.oom_rank} del Order of Merit` : ''].filter(Boolean).join(', ')}. Nivel que usa el modelo: <b>${fmt(prof.avg, 1)}</b> de media${p.form?.trend_avg_3m != null ? `, tendencia ${signed(p.form.trend_avg_3m)} en los últimos 3 meses` : ''}.</p>`}
     ${form ? `<p>Forma reciente: ${form}</p>` : ''}
+    ${ctx.noData(id) ? '' : pctlChips(ctx, id, tp)}
     ${statsGrid}
+    ${ctx.noData(id) || out ? '' : pathBlock(ctx, id, tp)}
     <div class="two-col">${tournBlock}${ctx.noData(id) ? '' : pressureBlock}</div>
     <section><h2>Evolución</h2><div class="chart-box"><canvas id="chart" aria-label="Media y checkout por mes"></canvas></div><p id="chart-note" class="muted" style="font-size:.85rem"></p></section>
     ${histBlock}
@@ -124,4 +126,46 @@ function drawChart(el, p) {
       },
     },
   });
+}
+
+function pctlChips(ctx, id, tp) {
+  const pool = ctx.players.filter((p) => !ctx.noData(p.id));
+  const t = ctx.tournament();
+  const p = ctx.byId[id];
+  const chips = [
+    ['Nivel', percentile(pool.map((x) => ctx.prof(x.id).avg), ctx.prof(id).avg)],
+    ['Media en el Mundial', percentile(pool.map((x) => x.stats?.avg?.worlds), p.stats?.avg?.worlds)],
+    ['Presión', percentile(pool.map((x) => x.pressure?.index ?? 0), p.pressure?.index ?? 0)],
+    ['Opciones de título', percentile(pool.map((x) => t.players[x.id]?.W ?? 0), tp.W ?? 0)],
+  ].filter(([, v]) => v != null);
+  return `<div class="pctl" aria-label="Posición frente a los jugadores con datos">${chips.map(([k, v]) =>
+    `<span>${k}: mejor que el <b>${v}%</b></span>`).join('')}</div>`;
+}
+
+function pathBlock(ctx, id, tp) {
+  const t = ctx.tournament();
+  const RN = { R1: '1.ª ronda', R2: '2.ª ronda', R3: '3.ª ronda', R4: '4.ª ronda', QF: 'Cuartos', SF: 'Semifinal', F: 'Final' };
+  let cur = Object.values(ctx.bracket).find((m) => m.round === 'R1' && (m.a === id || m.b === id));
+  if (!cur) return '';
+  const steps = [];
+  const opp0 = cur.a === id ? cur.b : cur.a;
+  steps.push({ r: 'R1', opp: [[opp0, 1]], reach: 1, mid: cur.id });
+  for (;;) {
+    const nxt = Object.values(ctx.bracket).find((x) => x.from && x.from.includes(cur.id));
+    if (!nxt) break;
+    const other = nxt.from[0] === cur.id ? nxt.from[1] : nxt.from[0];
+    const sub = ctx.subtree(other);
+    const occ = Object.entries(t.matches[nxt.id] || {}).filter(([o]) => sub.has(o));
+    const tot = occ.reduce((a, [, v]) => a + v, 0) || 1;
+    steps.push({ r: nxt.round, opp: occ.map(([o, v]) => [o, v / tot]).slice(0, 2), reach: tp[nxt.round] || 0, mid: nxt.id });
+    cur = nxt;
+  }
+  return `<section class="panel" style="margin-top:1.5rem"><h2>Camino al título</h2>
+    <p class="muted" style="font-size:.9rem;margin-top:-.2rem">Rival más probable en cada ronda y probabilidad de llegar a ella.</p>
+    <div class="path">${steps.map((st) => `<a class="path-step" href="#/partido/${esc(st.mid)}" style="text-decoration:none">
+      <span class="r">${RN[st.r]}</span>
+      <span class="who">${st.opp.length ? `${esc(pname(ctx, st.opp[0][0]))}${st.r !== 'R1' && !ctx.noData(st.opp[0][0]) ? ` <small>${pct(st.opp[0][1])} de que sea él${st.opp[1] ? `; si no, ${esc(pname(ctx, st.opp[1][0]))}` : ''}</small>` : ''}` : 'Por decidir'}</span>
+      <span class="p">${pct(st.reach)}</span></a>`).join('')}
+      <div class="path-step"><span class="r" style="color:var(--brass)">Campeón</span><span class="who"></span><span class="p" style="color:var(--brass)">${pct(tp.W || 0, 1)}</span></div>
+    </div></section>`;
 }
