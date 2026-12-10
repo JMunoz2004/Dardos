@@ -2496,6 +2496,49 @@
       }
     ]
   },
+  "archie-self|derek-coulson": {
+    "w": [
+      0,
+      2
+    ],
+    "last": [
+      {
+        "date": "2026-11-14",
+        "event": "MODUS Super Series",
+        "score": [
+          1,
+          4
+        ],
+        "winner": "derek-coulson"
+      },
+      {
+        "date": "2026-11-11",
+        "event": "MODUS Super Series",
+        "score": [
+          0,
+          3
+        ],
+        "winner": "derek-coulson"
+      }
+    ]
+  },
+  "archie-self|jack-drayton": {
+    "w": [
+      0,
+      1
+    ],
+    "last": [
+      {
+        "date": "2026-11-14",
+        "event": "MODUS Super Series",
+        "score": [
+          2,
+          4
+        ],
+        "winner": "jack-drayton"
+      }
+    ]
+  },
   "beau-greaves|christian-kist": {
     "w": [
       1,
@@ -3912,6 +3955,23 @@
           4
         ],
         "winner": "jonny-clayton"
+      }
+    ]
+  },
+  "brendan-dolan|jose-marques": {
+    "w": [
+      1,
+      0
+    ],
+    "last": [
+      {
+        "date": "2021-09-11",
+        "event": "Fase Final Copa del Mundo (Individuales)",
+        "score": [
+          4,
+          0
+        ],
+        "winner": "brendan-dolan"
       }
     ]
   },
@@ -6809,6 +6869,23 @@
           6
         ],
         "winner": "wessel-nijman"
+      }
+    ]
+  },
+  "carl-wilson|jamai-van-den-herik": {
+    "w": [
+      0,
+      1
+    ],
+    "last": [
+      {
+        "date": "2026-11-05",
+        "event": "ADC Global Championship",
+        "score": [
+          4,
+          5
+        ],
+        "winner": "jamai-van-den-herik"
       }
     ]
   },
@@ -18913,6 +18990,66 @@
       }
     ]
   },
+  "david-munyua|derek-coulson": {
+    "w": [
+      1,
+      0
+    ],
+    "last": [
+      {
+        "date": "2026-09-09",
+        "event": "MODUS Super Series",
+        "score": [
+          4,
+          3
+        ],
+        "winner": "david-munyua"
+      }
+    ]
+  },
+  "david-munyua|gary-mawson": {
+    "w": [
+      1,
+      1
+    ],
+    "last": [
+      {
+        "date": "2026-09-11",
+        "event": "MODUS Super Series",
+        "score": [
+          4,
+          3
+        ],
+        "winner": "david-munyua"
+      },
+      {
+        "date": "2026-09-10",
+        "event": "MODUS Super Series",
+        "score": [
+          2,
+          4
+        ],
+        "winner": "gary-mawson"
+      }
+    ]
+  },
+  "david-munyua|jamai-van-den-herik": {
+    "w": [
+      0,
+      1
+    ],
+    "last": [
+      {
+        "date": "2026-09-12",
+        "event": "MODUS Super Series",
+        "score": [
+          2,
+          4
+        ],
+        "winner": "jamai-van-den-herik"
+      }
+    ]
+  },
   "david-munyua|kevin-doets": {
     "w": [
       0,
@@ -18944,6 +19081,23 @@
           2
         ],
         "winner": "david-munyua"
+      }
+    ]
+  },
+  "derek-coulson|jack-drayton": {
+    "w": [
+      0,
+      1
+    ],
+    "last": [
+      {
+        "date": "2026-11-14",
+        "event": "MODUS Super Series",
+        "score": [
+          3,
+          4
+        ],
+        "winner": "jack-drayton"
       }
     ]
   },
@@ -20519,6 +20673,32 @@
       }
     ]
   },
+  "fallon-sherrock|gemma-hayter": {
+    "w": [
+      2,
+      0
+    ],
+    "last": [
+      {
+        "date": "2026-11-21",
+        "event": "MODUS Super Series",
+        "score": [
+          4,
+          2
+        ],
+        "winner": "fallon-sherrock"
+      },
+      {
+        "date": "2026-11-18",
+        "event": "MODUS Super Series",
+        "score": [
+          3,
+          2
+        ],
+        "winner": "fallon-sherrock"
+      }
+    ]
+  },
   "fallon-sherrock|gerwyn-price": {
     "w": [
       0,
@@ -20652,6 +20832,23 @@
           3
         ],
         "winner": "ricky-evans"
+      }
+    ]
+  },
+  "fallon-sherrock|vicky-pruim": {
+    "w": [
+      1,
+      0
+    ],
+    "last": [
+      {
+        "date": "2026-11-21",
+        "event": "MODUS Super Series",
+        "score": [
+          4,
+          0
+        ],
+        "winner": "fallon-sherrock"
       }
     ]
   },
@@ -22713,6 +22910,41 @@
           3
         ],
         "winner": "josh-rock"
+      }
+    ]
+  },
+  "gemma-hayter|vicky-pruim": {
+    "w": [
+      2,
+      1
+    ],
+    "last": [
+      {
+        "date": "2026-11-21",
+        "event": "MODUS Super Series",
+        "score": [
+          2,
+          4
+        ],
+        "winner": "vicky-pruim"
+      },
+      {
+        "date": "2026-11-18",
+        "event": "MODUS Super Series",
+        "score": [
+          3,
+          1
+        ],
+        "winner": "gemma-hayter"
+      },
+      {
+        "date": "2026-11-17",
+        "event": "MODUS Super Series",
+        "score": [
+          3,
+          2
+        ],
+        "winner": "gemma-hayter"
       }
     ]
   },
@@ -36004,6 +36236,23 @@
       }
     ]
   },
+  "keane-barry|stef-kosters": {
+    "w": [
+      1,
+      0
+    ],
+    "last": [
+      {
+        "date": "2026-09-22",
+        "event": "Players Championship 29",
+        "score": [
+          6,
+          4
+        ],
+        "winner": "keane-barry"
+      }
+    ]
+  },
   "kevin-doets|krzysztof-ratajski": {
     "w": [
       2,
@@ -42855,6 +43104,23 @@
           6
         ],
         "winner": "tom-sykes"
+      }
+    ]
+  },
+  "martin-schindler|tommy-morris": {
+    "w": [
+      1,
+      0
+    ],
+    "last": [
+      {
+        "date": "2026-11-29",
+        "event": "Players Championship Finals",
+        "score": [
+          11,
+          8
+        ],
+        "winner": "martin-schindler"
       }
     ]
   },
