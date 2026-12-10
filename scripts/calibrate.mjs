@@ -12,6 +12,7 @@ const arg = (k, d) => { const i = process.argv.indexOf(k); return i > 0 ? proces
 const FROM = +arg('--from', 2016);
 const TAG = arg('--tag', '');
 const cfg0 = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/config.json'), 'utf8'));
+if (process.env.PVOL) cfg0.model.player_volatility = process.env.PVOL === '1';
 const matches = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/matches.json'), 'utf8')).matches
   .filter((m) => m.tier === 'worlds' && m.winner && m.format?.type === 'sets' && m.format.best_of <= 13);
 const edition = (d) => (+d.slice(5, 7) >= 11 ? +d.slice(0, 4) + 1 : +d.slice(0, 4));

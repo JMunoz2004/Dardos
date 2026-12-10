@@ -33,7 +33,8 @@ export default function match(el, ctx, [mid]) {
         <div class="side b"><div class="name"><a href="#/jugador/${esc(m.b)}">${esc(B?.name)}</a></div><div class="meta">${ctx.noData(m.b) ? 'sin datos' : ''} ${flag(B?.country)}</div></div>
       </div></section>
       ${res ? `<section><h2>Resultado</h2><p class="num" style="font-size:2.4rem;margin:0"><span class="pa">${res.score[0]}</span> – <span class="pb">${res.score[1]}</span></p>${s.a?.avg || s.b?.avg ? `<p>Medias: ${fmt(s.a?.avg, 2)} / ${fmt(s.b?.avg, 2)}</p>` : ''}</section>` : ''}
-      <div class="notice">No hay datos de ${who} en las fuentes, así que no se da ninguna predicción para este partido.</div>`;
+      ${pickBlock(ctx, m, res)}
+      <div class="notice">No hay datos de ${who} en las fuentes, así que este partido no tiene probabilidades ni mercados.</div>`;
     return;
   }
   const pred = ctx.matchPred(mid) || ctx.simulate(m.a, m.b, m.round);
@@ -113,4 +114,18 @@ function visuals(ctx, m, pred) {
     <section class="panel"><h3>¿Cuántos legs?</h3><p class="muted" style="font-size:.88rem;margin-top:-.2rem">Legs totales del partido; de media ${fmt(pred.total_legs.mean)}.</p>${columnBars(legItems)}</section>
     <section class="panel"><h3>Lo que viene</h3>${nextHtml}</section>
   </div>`;
+}
+
+/** Partido con un jugador sin datos: se da como ganador al que sí tiene datos (sin porcentaje). */
+function pickBlock(ctx, m, res) {
+  const aNo = ctx.noData(m.a), bNo = ctx.noData(m.b);
+  if (aNo && bNo) return '<section class="panel" style="margin-top:1rem"><h2 style="margin:0">Sin pronóstico</h2><p class="muted" style="margin:.3rem 0 0">No hay datos de ninguno de los dos jugadores.</p></section>';
+  const pick = aNo ? m.b : m.a, other = aNo ? m.a : m.b;
+  const P = ctx.byId[pick];
+  const hit = res && m.winner ? (m.winner === pick ? '<span class="tag played">Acertado</span>' : '<span class="tag warn">Fallado</span>') : '';
+  return `<section class="panel" style="margin-top:1rem">
+    <p class="muted" style="margin:0">Pronóstico</p>
+    <h2 style="margin:.1rem 0 .3rem">Gana ${esc(P?.name)} ${hit}</h2>
+    <p style="margin:0">${esc(P?.name)} tiene datos (nivel ${fmt(ctx.prof(pick).avg, 1)} de media${P?.seed ? `, cabeza de serie ${P.seed}` : ''}) y de ${esc(pname(ctx, other))} no hay ninguno, así que se le da como ganador. Es un criterio simple, sin probabilidad calculada.</p>
+  </section>`;
 }

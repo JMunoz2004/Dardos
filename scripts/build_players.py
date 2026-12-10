@@ -157,7 +157,7 @@ def player_stats(pid, ms, ref: date, hist_cfg, prior: float | None = None) -> di
         st = (m.get("stats") or {}).get(s) or {}
         rows.append((m, s, st))
     with_avg = [(m, s, st) for m, s, st in rows if st.get("avg")]
-    if len(with_avg) < 5:
+    if len(with_avg) < hist_cfg.get("min_avg_matches", 5):
         return None
 
     hl, floor = hist_cfg["recency_half_life_days"], hist_cfg["recency_floor_weight"]
@@ -207,9 +207,25 @@ def player_stats(pid, ms, ref: date, hist_cfg, prior: float | None = None) -> di
         "hold_pct": r1(100 * lwt / lt) if lwt is not None and lt else None,
         "break_pct": r1(100 * lwb / opp_throw) if lwb is not None and opp_throw else None,
         "legs_12_or_less": tot("legs_12"), "nine_darters": tot("nine"),
-        "legs_played": legs_played, "legs_won": legs_won, "matches": len(ms),
-        "source": "histórico",
+        "avg_vol_raw": ewma_vol(with_avg),
+        "legs_played": legs_played, "legs_won": legs_won, "matches": len(ms), "matches_with_avg": len(with_avg),
+        "source": "histórico" if len(with_avg) >= 5 else "pocos datos",
     }
+
+
+def ewma_vol(with_avg, lam=0.94):
+    """Volatilidad tipo RiskMetrics (EWMA, caso particular de GARCH) de las medias del jugador:
+    residuo = media del partido − media de sus 15 partidos anteriores; varianza exponencial."""
+    vals = [st["avg"] for m, s, st in sorted(with_avg, key=lambda x: x[0]["date"])]
+    if len(vals) < 6:
+        return None
+    var, n = None, 0
+    for i in range(5, len(vals)):
+        prev = vals[max(0, i - 15):i]
+        r = vals[i] - sum(prev) / len(prev)
+        var = r * r if var is None else lam * var + (1 - lam) * r * r
+        n += 1
+    return {"sd": round(math.sqrt(var), 3), "n": n}
 
 
 def manual_stats(row: dict) -> dict:
@@ -472,11 +488,24 @@ def main():
                        "stats": (m.get("stats") or {}).get(side(m, pid)) or {}} for m in ms[-250:]][::-1]
             write_json(DATA / "player_matches" / f"{pid}.json", {"id": pid, "matches": recent}, compact=True)
 
+    # Volatilidad: encoger cada jugador hacia la media de la población según su nº de residuos
+    vols = [p["stats"]["avg_vol_raw"] for p in out_players if p.get("stats") and p["stats"].get("avg_vol_raw")]
+    pop_vol = math.sqrt(sum(v["sd"] ** 2 * v["n"] for v in vols) / sum(v["n"] for v in vols)) if vols else None
+    for pl in out_players:
+        st = pl.get("stats")
+        if not st:
+            continue
+        raw = st.pop("avg_vol_raw", None)
+        if pop_vol and raw:
+            k = 20
+            st["avg_vol"] = round(math.sqrt((raw["n"] * raw["sd"] ** 2 + k * pop_vol ** 2) / (raw["n"] + k)), 3)
+            st["avg_vol_n"] = raw["n"]
+
     if args.cutoff and not out_players:
         log(f"snapshot {args.cutoff}: no hay partidos anteriores, se omite")
         return
     out_players.sort(key=lambda p: (p["seed"] or 999, p["oom_rank"] or 999, p["name"]))
-    payload = {"generated_utc": now_utc(), "reference_date": ref.isoformat(),
+    payload = {"generated_utc": now_utc(), "reference_date": ref.isoformat(), "avg_vol_pop": round(pop_vol, 3) if pop_vol else None,
                "n_matches_history": len(matches), "players": out_players}
     changed = write_json(__import__("pathlib").Path(args.out), payload, schema="players")
     if not args.cutoff:

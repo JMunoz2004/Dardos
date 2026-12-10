@@ -29,7 +29,7 @@ export default async function player(el, ctx, [id]) {
       ${stat('Checkout', s.checkout_pct, 1, '%')}${stat('Dobles', s.doubles_pct, 1, '%')}${stat('180s por leg', s.per_leg?.s180, 2)}${stat('140+ por leg', s.per_leg?.s140, 2)}
       ${stat('100+ por leg', s.per_leg?.s100, 2)}${stat('Cierre más alto', s.highest_co, 0)}${stat('Checkouts de 100+', s.co_100plus, 0)}${stat('Checkouts de 170', s.co_170, 0)}
       ${stat('Cierres en bull', s.bull_finishes, 0)}${stat('Legs ganados con su saque', s.hold_pct, 1, '%')}${stat('Legs ganados al saque rival', s.break_pct, 1, '%')}${stat('Legs de 12 dardos o menos', s.legs_12_or_less, 0)}
-      ${stat('Nueve dardos', s.nine_darters, 0)}${stat('Partidos', s.matches, 0)}${stat('Legs jugados', s.legs_played, 0)}${stat('Fuente', p.data_quality)}
+      ${stat('Nueve dardos', s.nine_darters, 0)}${stat('Partidos', s.matches, 0)}${stat('Variabilidad de su media (±)', s.avg_vol, 1)}${stat('Legs jugados', s.legs_played, 0)}${stat('Fuente', p.data_quality)}
     </div>${s.checkout_pct == null ? '<p class="muted" style="font-size:.85rem">Checkout, 180s y hold/break no están en las fuentes públicas usadas; el modelo emplea valores medios del circuito ajustados por nivel. Puedes añadirlos con <code>manual/player_stats.csv</code>.</p>' : ''}` : `<div class="notice">No hay datos de ${esc(p.name)} en las fuentes (no ha jugado torneos con cuadro y medias publicadas), así que no se dan predicciones de sus partidos.</div>`;
 
   const pi = pr.index || 0;

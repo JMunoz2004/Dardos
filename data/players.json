@@ -1,6 +1,7 @@
 {
-  "generated_utc": "2026-12-08T01:10:17Z",
-  "reference_date": "2026-12-08",
+  "generated_utc": "2026-12-10T17:21:41Z",
+  "reference_date": "2026-12-10",
+  "avg_vol_pop": 6.274,
   "n_matches_history": 9935,
   "players": [
     {
@@ -15,7 +16,7 @@
       "stats": {
         "avg": {
           "weighted": 100.66,
-          "recent_weight": 97.99,
+          "recent_weight": 97.74,
           "all": 100.8,
           "m3": 95.2,
           "m6": 101.8,
@@ -42,7 +43,10 @@
         "legs_played": null,
         "legs_won": null,
         "matches": 205,
-        "source": "histórico"
+        "matches_with_avg": 205,
+        "source": "histórico",
+        "avg_vol": 7.065,
+        "avg_vol_n": 200
       },
       "form": {
         "last10": [
@@ -514,7 +518,7 @@
       "stats": {
         "avg": {
           "weighted": 96.9,
-          "recent_weight": 100.68,
+          "recent_weight": 100.42,
           "all": 97.0,
           "m3": 95.4,
           "m6": 96.0,
@@ -541,7 +545,10 @@
         "legs_played": null,
         "legs_won": null,
         "matches": 183,
-        "source": "histórico"
+        "matches_with_avg": 183,
+        "source": "histórico",
+        "avg_vol": 7.494,
+        "avg_vol_n": 178
       },
       "form": {
         "last10": [
@@ -945,7 +952,7 @@
       "stats": {
         "avg": {
           "weighted": 97.88,
-          "recent_weight": 128.79,
+          "recent_weight": 128.47,
           "all": 96.6,
           "m3": 95.9,
           "m6": 97.1,
@@ -972,7 +979,10 @@
         "legs_played": null,
         "legs_won": null,
         "matches": 444,
-        "source": "histórico"
+        "matches_with_avg": 443,
+        "source": "histórico",
+        "avg_vol": 5.016,
+        "avg_vol_n": 438
       },
       "form": {
         "last10": [
@@ -1660,7 +1670,7 @@
       "stats": {
         "avg": {
           "weighted": 99.22,
-          "recent_weight": 130.04,
+          "recent_weight": 129.71,
           "all": 98.7,
           "m3": 98.1,
           "m6": 99.4,
@@ -1687,7 +1697,10 @@
         "legs_played": null,
         "legs_won": null,
         "matches": 356,
-        "source": "histórico"
+        "matches_with_avg": 356,
+        "source": "histórico",
+        "avg_vol": 8.522,
+        "avg_vol_n": 351
       },
       "form": {
         "last10": [
@@ -2341,7 +2354,7 @@
       "stats": {
         "avg": {
           "weighted": 95.66,
-          "recent_weight": 113.7,
+          "recent_weight": 113.41,
           "all": 94.8,
           "m3": 96.9,
           "m6": 95.6,
@@ -2368,7 +2381,10 @@
         "legs_played": null,
         "legs_won": null,
         "matches": 363,
-        "source": "histórico"
+        "matches_with_avg": 363,
+        "source": "histórico",
+        "avg_vol": 6.786,
+        "avg_vol_n": 358
       },
       "form": {
         "last10": [
@@ -2964,7 +2980,7 @@
       "stats": {
         "avg": {
           "weighted": 96.91,
-          "recent_weight": 120.12,
+          "recent_weight": 119.83,
           "all": 98.1,
           "m3": 92.4,
           "m6": 93.5,
@@ -2991,7 +3007,10 @@
         "legs_played": null,
         "legs_won": null,
         "matches": 488,
-        "source": "histórico"
+        "matches_with_avg": 487,
+        "source": "histórico",
+        "avg_vol": 5.831,
+        "avg_vol_n": 482
       },
       "form": {
         "last10": [
@@ -4011,7 +4030,7 @@
       "stats": {
         "avg": {
           "weighted": 95.53,
-          "recent_weight": 83.56,
+          "recent_weight": 83.35,
           "all": 94.9,
           "m3": 95.5,
           "m6": 95.9,
@@ -4038,7 +4057,10 @@
         "legs_played": null,
         "legs_won": null,
         "matches": 220,
-        "source": "histórico"
+        "matches_with_avg": 220,
+        "source": "histórico",
+        "avg_vol": 5.027,
+        "avg_vol_n": 215
       },
       "form": {
         "last10": [
@@ -4538,7 +4560,7 @@
       "stats": {
         "avg": {
           "weighted": 94.39,
-          "recent_weight": 82.71,
+          "recent_weight": 82.51,
           "all": 93.4,
           "m3": 95.4,
           "m6": 95.7,
@@ -4565,7 +4587,10 @@
         "legs_played": null,
         "legs_won": null,
         "matches": 322,
-        "source": "histórico"
+        "matches_with_avg": 321,
+        "source": "histórico",
+        "avg_vol": 6.281,
+        "avg_vol_n": 316
       },
       "form": {
         "last10": [
@@ -5355,7 +5380,7 @@
       "stats": {
         "avg": {
           "weighted": 96.09,
-          "recent_weight": 101.33,
+          "recent_weight": 101.08,
           "all": 95.4,
           "m3": 96.0,
           "m6": 97.2,
@@ -5382,7 +5407,10 @@
         "legs_played": null,
         "legs_won": null,
         "matches": 329,
-        "source": "histórico"
+        "matches_with_avg": 329,
+        "source": "histórico",
+        "avg_vol": 6.331,
+        "avg_vol_n": 324
       },
       "form": {
         "last10": [
@@ -5976,7 +6004,7 @@
       "stats": {
         "avg": {
           "weighted": 95.69,
-          "recent_weight": 108.98,
+          "recent_weight": 108.71,
           "all": 94.8,
           "m3": 92.9,
           "m6": 93.9,
@@ -6003,7 +6031,10 @@
         "legs_played": null,
         "legs_won": null,
         "matches": 334,
-        "source": "histórico"
+        "matches_with_avg": 334,
+        "source": "histórico",
+        "avg_vol": 6.172,
+        "avg_vol_n": 329
       },
       "form": {
         "last10": [
@@ -6671,7 +6702,7 @@
       "stats": {
         "avg": {
           "weighted": 96.02,
-          "recent_weight": 66.3,
+          "recent_weight": 66.13,
           "all": 95.6,
           "m3": 94.8,
           "m6": 96.1,
@@ -6698,7 +6729,10 @@
         "legs_played": null,
         "legs_won": null,
         "matches": 112,
-        "source": "histórico"
+        "matches_with_avg": 112,
+        "source": "histórico",
+        "avg_vol": 7.009,
+        "avg_vol_n": 107
       },
       "form": {
         "last10": [
@@ -7032,7 +7066,7 @@
       "stats": {
         "avg": {
           "weighted": 94.54,
-          "recent_weight": 71.62,
+          "recent_weight": 71.45,
           "all": 93.6,
           "m3": 94.6,
           "m6": 93.2,
@@ -7059,7 +7093,10 @@
         "legs_played": null,
         "legs_won": null,
         "matches": 225,
-        "source": "histórico"
+        "matches_with_avg": 225,
+        "source": "histórico",
+        "avg_vol": 6.244,
+        "avg_vol_n": 220
       },
       "form": {
         "last10": [
@@ -7507,7 +7544,7 @@
       "stats": {
         "avg": {
           "weighted": 95.65,
-          "recent_weight": 82.66,
+          "recent_weight": 82.45,
           "all": 96.0,
           "m3": 94.9,
           "m6": 92.9,
@@ -7534,7 +7571,10 @@
         "legs_played": null,
         "legs_won": null,
         "matches": 185,
-        "source": "histórico"
+        "matches_with_avg": 185,
+        "source": "histórico",
+        "avg_vol": 6.017,
+        "avg_vol_n": 180
       },
       "form": {
         "last10": [
@@ -7964,7 +8004,7 @@
       "stats": {
         "avg": {
           "weighted": 94.69,
-          "recent_weight": 70.64,
+          "recent_weight": 70.47,
           "all": 94.1,
           "m3": 94.4,
           "m6": 94.6,
@@ -7991,7 +8031,10 @@
         "legs_played": null,
         "legs_won": null,
         "matches": 203,
-        "source": "histórico"
+        "matches_with_avg": 203,
+        "source": "histórico",
+        "avg_vol": 5.675,
+        "avg_vol_n": 198
       },
       "form": {
         "last10": [
@@ -8595,7 +8638,7 @@
       "stats": {
         "avg": {
           "weighted": 95.17,
-          "recent_weight": 88.07,
+          "recent_weight": 87.85,
           "all": 94.8,
           "m3": 96.7,
           "m6": 95.3,
@@ -8622,7 +8665,10 @@
         "legs_played": null,
         "legs_won": null,
         "matches": 260,
-        "source": "histórico"
+        "matches_with_avg": 260,
+        "source": "histórico",
+        "avg_vol": 6.798,
+        "avg_vol_n": 255
       },
       "form": {
         "last10": [
@@ -9106,7 +9152,7 @@
       "stats": {
         "avg": {
           "weighted": 95.13,
-          "recent_weight": 85.91,
+          "recent_weight": 85.7,
           "all": 94.5,
           "m3": 90.4,
           "m6": 92.9,
@@ -9133,7 +9179,10 @@
         "legs_played": null,
         "legs_won": null,
         "matches": 272,
-        "source": "histórico"
+        "matches_with_avg": 272,
+        "source": "histórico",
+        "avg_vol": 6.791,
+        "avg_vol_n": 267
       },
       "form": {
         "last10": [
@@ -9769,7 +9818,7 @@
       "stats": {
         "avg": {
           "weighted": 95.2,
-          "recent_weight": 53.13,
+          "recent_weight": 52.99,
           "all": 94.2,
           "m3": 99.6,
           "m6": 96.6,
@@ -9796,7 +9845,10 @@
         "legs_played": null,
         "legs_won": null,
         "matches": 91,
-        "source": "histórico"
+        "matches_with_avg": 91,
+        "source": "histórico",
+        "avg_vol": 6.911,
+        "avg_vol_n": 86
       },
       "form": {
         "last10": [
@@ -10174,7 +10226,7 @@
       "stats": {
         "avg": {
           "weighted": 95.68,
-          "recent_weight": 40.02,
+          "recent_weight": 39.93,
           "all": 95.7,
           "m3": 87.9,
           "m6": 93.7,
@@ -10201,7 +10253,10 @@
         "legs_played": null,
         "legs_won": null,
         "matches": 193,
-        "source": "histórico"
+        "matches_with_avg": 192,
+        "source": "histórico",
+        "avg_vol": 7.01,
+        "avg_vol_n": 187
       },
       "form": {
         "last10": [
@@ -11139,7 +11194,7 @@
       "stats": {
         "avg": {
           "weighted": 94.03,
-          "recent_weight": 70.47,
+          "recent_weight": 70.29,
           "all": 93.0,
           "m3": 95.2,
           "m6": 96.7,
@@ -11166,7 +11221,10 @@
         "legs_played": null,
         "legs_won": null,
         "matches": 163,
-        "source": "histórico"
+        "matches_with_avg": 163,
+        "source": "histórico",
+        "avg_vol": 6.532,
+        "avg_vol_n": 158
       },
       "form": {
         "last10": [
@@ -11674,7 +11732,7 @@
       "stats": {
         "avg": {
           "weighted": 93.94,
-          "recent_weight": 69.56,
+          "recent_weight": 69.39,
           "all": 92.6,
           "m3": 92.2,
           "m6": 91.7,
@@ -11701,7 +11759,10 @@
         "legs_played": null,
         "legs_won": null,
         "matches": 211,
-        "source": "histórico"
+        "matches_with_avg": 211,
+        "source": "histórico",
+        "avg_vol": 5.314,
+        "avg_vol_n": 206
       },
       "form": {
         "last10": [
@@ -12243,7 +12304,7 @@
       "stats": {
         "avg": {
           "weighted": 93.83,
-          "recent_weight": 73.74,
+          "recent_weight": 73.56,
           "all": 93.6,
           "m3": 91.7,
           "m6": 93.3,
@@ -12270,7 +12331,10 @@
         "legs_played": null,
         "legs_won": null,
         "matches": 234,
-        "source": "histórico"
+        "matches_with_avg": 234,
+        "source": "histórico",
+        "avg_vol": 5.71,
+        "avg_vol_n": 229
       },
       "form": {
         "last10": [
@@ -12820,7 +12884,7 @@
       "stats": {
         "avg": {
           "weighted": 94.18,
-          "recent_weight": 89.17,
+          "recent_weight": 88.94,
           "all": 94.0,
           "m3": 95.0,
           "m6": 94.5,
@@ -12847,7 +12911,10 @@
         "legs_played": null,
         "legs_won": null,
         "matches": 240,
-        "source": "histórico"
+        "matches_with_avg": 240,
+        "source": "histórico",
+        "avg_vol": 5.337,
+        "avg_vol_n": 235
       },
       "form": {
         "last10": [
@@ -13335,7 +13402,7 @@
       "stats": {
         "avg": {
           "weighted": 93.85,
-          "recent_weight": 77.58,
+          "recent_weight": 77.38,
           "all": 93.5,
           "m3": 90.6,
           "m6": 91.1,
@@ -13362,7 +13429,10 @@
         "legs_played": null,
         "legs_won": null,
         "matches": 231,
-        "source": "histórico"
+        "matches_with_avg": 231,
+        "source": "histórico",
+        "avg_vol": 5.631,
+        "avg_vol_n": 226
       },
       "form": {
         "last10": [
@@ -13860,7 +13930,7 @@
       "stats": {
         "avg": {
           "weighted": 95.72,
-          "recent_weight": 93.62,
+          "recent_weight": 93.39,
           "all": 95.7,
           "m3": 96.2,
           "m6": 96.1,
@@ -13887,7 +13957,10 @@
         "legs_played": null,
         "legs_won": null,
         "matches": 327,
-        "source": "histórico"
+        "matches_with_avg": 327,
+        "source": "histórico",
+        "avg_vol": 6.88,
+        "avg_vol_n": 322
       },
       "form": {
         "last10": [
@@ -14487,7 +14560,7 @@
       "stats": {
         "avg": {
           "weighted": 92.7,
-          "recent_weight": 59.06,
+          "recent_weight": 58.91,
           "all": 92.6,
           "m3": 92.6,
           "m6": 93.0,
@@ -14514,7 +14587,10 @@
         "legs_played": null,
         "legs_won": null,
         "matches": 122,
-        "source": "histórico"
+        "matches_with_avg": 122,
+        "source": "histórico",
+        "avg_vol": 7.815,
+        "avg_vol_n": 117
       },
       "form": {
         "last10": [
@@ -14894,7 +14970,7 @@
       "stats": {
         "avg": {
           "weighted": 93.92,
-          "recent_weight": 53.66,
+          "recent_weight": 53.52,
           "all": 93.5,
           "m3": 92.8,
           "m6": 92.8,
@@ -14921,7 +14997,10 @@
         "legs_played": null,
         "legs_won": null,
         "matches": 98,
-        "source": "histórico"
+        "matches_with_avg": 98,
+        "source": "histórico",
+        "avg_vol": 5.554,
+        "avg_vol_n": 93
       },
       "form": {
         "last10": [
@@ -15327,7 +15406,7 @@
       "stats": {
         "avg": {
           "weighted": 91.92,
-          "recent_weight": 65.1,
+          "recent_weight": 64.93,
           "all": 92.2,
           "m3": 89.4,
           "m6": 89.6,
@@ -15354,7 +15433,10 @@
         "legs_played": null,
         "legs_won": null,
         "matches": 154,
-        "source": "histórico"
+        "matches_with_avg": 154,
+        "source": "histórico",
+        "avg_vol": 5.463,
+        "avg_vol_n": 149
       },
       "form": {
         "last10": [
@@ -15888,7 +15970,7 @@
       "stats": {
         "avg": {
           "weighted": 92.23,
-          "recent_weight": 59.05,
+          "recent_weight": 58.9,
           "all": 91.9,
           "m3": 87.7,
           "m6": 90.8,
@@ -15915,7 +15997,10 @@
         "legs_played": null,
         "legs_won": null,
         "matches": 158,
-        "source": "histórico"
+        "matches_with_avg": 158,
+        "source": "histórico",
+        "avg_vol": 5.902,
+        "avg_vol_n": 153
       },
       "form": {
         "last10": [
@@ -16363,7 +16448,7 @@
       "stats": {
         "avg": {
           "weighted": 92.95,
-          "recent_weight": 45.9,
+          "recent_weight": 45.79,
           "all": 92.2,
           "m3": 95.1,
           "m6": 93.1,
@@ -16390,7 +16475,10 @@
         "legs_played": null,
         "legs_won": null,
         "matches": 137,
-        "source": "histórico"
+        "matches_with_avg": 137,
+        "source": "histórico",
+        "avg_vol": 5.272,
+        "avg_vol_n": 132
       },
       "form": {
         "last10": [
@@ -16920,7 +17008,7 @@
       "stats": {
         "avg": {
           "weighted": 94.07,
-          "recent_weight": 40.82,
+          "recent_weight": 40.72,
           "all": 94.3,
           "m3": 90.9,
           "m6": 93.8,
@@ -16947,7 +17035,10 @@
         "legs_played": null,
         "legs_won": null,
         "matches": 69,
-        "source": "histórico"
+        "matches_with_avg": 69,
+        "source": "histórico",
+        "avg_vol": 5.802,
+        "avg_vol_n": 64
       },
       "form": {
         "last10": [
@@ -17203,7 +17294,7 @@
       "stats": {
         "avg": {
           "weighted": 93.13,
-          "recent_weight": 64.36,
+          "recent_weight": 64.21,
           "all": 93.5,
           "m3": 88.6,
           "m6": 89.8,
@@ -17230,7 +17321,10 @@
         "legs_played": null,
         "legs_won": null,
         "matches": 273,
-        "source": "histórico"
+        "matches_with_avg": 273,
+        "source": "histórico",
+        "avg_vol": 6.424,
+        "avg_vol_n": 268
       },
       "form": {
         "last10": [
@@ -17844,7 +17938,7 @@
       "stats": {
         "avg": {
           "weighted": 91.84,
-          "recent_weight": 66.72,
+          "recent_weight": 66.56,
           "all": 92.9,
           "m3": 91.5,
           "m6": 92.8,
@@ -17871,7 +17965,10 @@
         "legs_played": null,
         "legs_won": null,
         "matches": 291,
-        "source": "histórico"
+        "matches_with_avg": 289,
+        "source": "histórico",
+        "avg_vol": 6.977,
+        "avg_vol_n": 284
       },
       "form": {
         "last10": [
@@ -18513,7 +18610,7 @@
       "stats": {
         "avg": {
           "weighted": 87.79,
-          "recent_weight": 6.86,
+          "recent_weight": 6.84,
           "all": 89.1,
           "m3": null,
           "m6": 88.2,
@@ -18540,7 +18637,10 @@
         "legs_played": null,
         "legs_won": null,
         "matches": 26,
-        "source": "histórico"
+        "matches_with_avg": 26,
+        "source": "histórico",
+        "avg_vol": 6.259,
+        "avg_vol_n": 21
       },
       "form": {
         "last10": [
@@ -18745,8 +18845,8 @@
       "data_quality": "histórico",
       "stats": {
         "avg": {
-          "weighted": 84.57,
-          "recent_weight": 2.85,
+          "weighted": 84.58,
+          "recent_weight": 2.84,
           "all": 81.7,
           "m3": null,
           "m6": null,
@@ -18773,6 +18873,7 @@
         "legs_played": null,
         "legs_won": null,
         "matches": 5,
+        "matches_with_avg": 5,
         "source": "histórico"
       },
       "form": {
@@ -18879,7 +18980,7 @@
       "stats": {
         "avg": {
           "weighted": 90.22,
-          "recent_weight": 17.38,
+          "recent_weight": 17.33,
           "all": 89.0,
           "m3": 89.1,
           "m6": 94.1,
@@ -18906,7 +19007,10 @@
         "legs_played": null,
         "legs_won": null,
         "matches": 51,
-        "source": "histórico"
+        "matches_with_avg": 51,
+        "source": "histórico",
+        "avg_vol": 5.832,
+        "avg_vol_n": 46
       },
       "form": {
         "last10": [
@@ -19272,8 +19376,40 @@
       "oom_rank": null,
       "seed": null,
       "category": "qualifier",
-      "data_quality": "sin datos",
-      "stats": null,
+      "data_quality": "pocos datos",
+      "stats": {
+        "avg": {
+          "weighted": 87.47,
+          "recent_weight": 1.81,
+          "all": 83.7,
+          "m3": 88.8,
+          "m6": 88.8,
+          "m12": 88.8,
+          "worlds": 84.5,
+          "sets": 84.5
+        },
+        "first9": null,
+        "checkout_pct": null,
+        "doubles_pct": null,
+        "per_leg": {
+          "s180": null,
+          "s140": null,
+          "s100": null
+        },
+        "highest_co": null,
+        "co_100plus": null,
+        "co_170": null,
+        "bull_finishes": null,
+        "hold_pct": null,
+        "break_pct": null,
+        "legs_12_or_less": null,
+        "nine_darters": null,
+        "legs_played": null,
+        "legs_won": null,
+        "matches": 4,
+        "matches_with_avg": 4,
+        "source": "pocos datos"
+      },
       "form": {
         "last10": [
           "L",
@@ -19281,7 +19417,7 @@
           "L",
           "L"
         ],
-        "trend_avg_3m": null
+        "trend_avg_3m": 0.0
       },
       "series": [
         {
@@ -19367,8 +19503,40 @@
       "oom_rank": null,
       "seed": null,
       "category": "qualifier",
-      "data_quality": "sin datos",
-      "stats": null,
+      "data_quality": "pocos datos",
+      "stats": {
+        "avg": {
+          "weighted": 86.55,
+          "recent_weight": 2.04,
+          "all": 83.8,
+          "m3": null,
+          "m6": 80.5,
+          "m12": 80.5,
+          "worlds": null,
+          "sets": null
+        },
+        "first9": null,
+        "checkout_pct": null,
+        "doubles_pct": null,
+        "per_leg": {
+          "s180": null,
+          "s140": null,
+          "s100": null
+        },
+        "highest_co": null,
+        "co_100plus": null,
+        "co_170": null,
+        "bull_finishes": null,
+        "hold_pct": null,
+        "break_pct": null,
+        "legs_12_or_less": null,
+        "nine_darters": null,
+        "legs_played": null,
+        "legs_won": null,
+        "matches": 4,
+        "matches_with_avg": 4,
+        "source": "pocos datos"
+      },
       "form": {
         "last10": [
           "L",
@@ -19453,7 +19621,10 @@
         "legs_played": null,
         "legs_won": null,
         "matches": 6,
-        "source": "histórico"
+        "matches_with_avg": 6,
+        "source": "histórico",
+        "avg_vol": 6.127,
+        "avg_vol_n": 1
       },
       "form": {
         "last10": [
@@ -19552,7 +19723,7 @@
       "stats": {
         "avg": {
           "weighted": 92.17,
-          "recent_weight": 7.94,
+          "recent_weight": 7.92,
           "all": 93.3,
           "m3": 90.4,
           "m6": 94.2,
@@ -19579,7 +19750,10 @@
         "legs_played": null,
         "legs_won": null,
         "matches": 10,
-        "source": "histórico"
+        "matches_with_avg": 10,
+        "source": "histórico",
+        "avg_vol": 5.995,
+        "avg_vol_n": 5
       },
       "form": {
         "last10": [
@@ -19727,7 +19901,7 @@
       "stats": {
         "avg": {
           "weighted": 88.21,
-          "recent_weight": 4.9,
+          "recent_weight": 4.89,
           "all": 88.8,
           "m3": 93.2,
           "m6": 88.6,
@@ -19754,7 +19928,10 @@
         "legs_played": null,
         "legs_won": null,
         "matches": 15,
-        "source": "histórico"
+        "matches_with_avg": 15,
+        "source": "histórico",
+        "avg_vol": 5.866,
+        "avg_vol_n": 10
       },
       "form": {
         "last10": [
@@ -19991,7 +20168,7 @@
       "stats": {
         "avg": {
           "weighted": 91.43,
-          "recent_weight": 18.78,
+          "recent_weight": 18.73,
           "all": 90.6,
           "m3": 92.0,
           "m6": 92.6,
@@ -20018,7 +20195,10 @@
         "legs_played": null,
         "legs_won": null,
         "matches": 41,
-        "source": "histórico"
+        "matches_with_avg": 41,
+        "source": "histórico",
+        "avg_vol": 6.108,
+        "avg_vol_n": 36
       },
       "form": {
         "last10": [
@@ -20306,7 +20486,7 @@
       "stats": {
         "avg": {
           "weighted": 89.79,
-          "recent_weight": 27.07,
+          "recent_weight": 27.0,
           "all": 90.4,
           "m3": 89.8,
           "m6": 89.4,
@@ -20333,7 +20513,10 @@
         "legs_played": null,
         "legs_won": null,
         "matches": 150,
-        "source": "histórico"
+        "matches_with_avg": 150,
+        "source": "histórico",
+        "avg_vol": 6.516,
+        "avg_vol_n": 145
       },
       "form": {
         "last10": [
@@ -21037,7 +21220,7 @@
       "stats": {
         "avg": {
           "weighted": 93.55,
-          "recent_weight": 4.05,
+          "recent_weight": 4.04,
           "all": 97.5,
           "m3": 96.8,
           "m6": 98.1,
@@ -21064,6 +21247,7 @@
         "legs_played": null,
         "legs_won": null,
         "matches": 5,
+        "matches_with_avg": 5,
         "source": "histórico"
       },
       "form": {
@@ -21125,7 +21309,7 @@
       "stats": {
         "avg": {
           "weighted": 92.07,
-          "recent_weight": 26.94,
+          "recent_weight": 26.88,
           "all": 91.2,
           "m3": 91.4,
           "m6": 91.9,
@@ -21152,7 +21336,10 @@
         "legs_played": null,
         "legs_won": null,
         "matches": 89,
-        "source": "histórico"
+        "matches_with_avg": 89,
+        "source": "histórico",
+        "avg_vol": 6.979,
+        "avg_vol_n": 84
       },
       "form": {
         "last10": [
@@ -21680,7 +21867,7 @@
       "stats": {
         "avg": {
           "weighted": 89.3,
-          "recent_weight": 6.97,
+          "recent_weight": 6.96,
           "all": 89.9,
           "m3": null,
           "m6": 88.6,
@@ -21707,7 +21894,10 @@
         "legs_played": null,
         "legs_won": null,
         "matches": 12,
-        "source": "histórico"
+        "matches_with_avg": 12,
+        "source": "histórico",
+        "avg_vol": 5.608,
+        "avg_vol_n": 7
       },
       "form": {
         "last10": [
@@ -21876,7 +22066,7 @@
       "stats": {
         "avg": {
           "weighted": 91.81,
-          "recent_weight": 6.73,
+          "recent_weight": 6.71,
           "all": 93.2,
           "m3": 96.8,
           "m6": 95.5,
@@ -21903,7 +22093,10 @@
         "legs_played": null,
         "legs_won": null,
         "matches": 9,
-        "source": "histórico"
+        "matches_with_avg": 9,
+        "source": "histórico",
+        "avg_vol": 5.893,
+        "avg_vol_n": 4
       },
       "form": {
         "last10": [
@@ -22052,7 +22245,7 @@
       "stats": {
         "avg": {
           "weighted": 87.42,
-          "recent_weight": 9.16,
+          "recent_weight": 9.15,
           "all": 87.6,
           "m3": 86.4,
           "m6": 83.2,
@@ -22079,7 +22272,10 @@
         "legs_played": null,
         "legs_won": null,
         "matches": 53,
-        "source": "histórico"
+        "matches_with_avg": 53,
+        "source": "histórico",
+        "avg_vol": 7.767,
+        "avg_vol_n": 48
       },
       "form": {
         "last10": [
@@ -22455,8 +22651,40 @@
       "oom_rank": null,
       "seed": null,
       "category": "qualifier",
-      "data_quality": "sin datos",
-      "stats": null,
+      "data_quality": "pocos datos",
+      "stats": {
+        "avg": {
+          "weighted": 88.45,
+          "recent_weight": 0.74,
+          "all": 89.6,
+          "m3": null,
+          "m6": null,
+          "m12": null,
+          "worlds": 85.8,
+          "sets": 85.8
+        },
+        "first9": null,
+        "checkout_pct": null,
+        "doubles_pct": null,
+        "per_leg": {
+          "s180": null,
+          "s140": null,
+          "s100": null
+        },
+        "highest_co": null,
+        "co_100plus": null,
+        "co_170": null,
+        "bull_finishes": null,
+        "hold_pct": null,
+        "break_pct": null,
+        "legs_12_or_less": null,
+        "nine_darters": null,
+        "legs_played": null,
+        "legs_won": null,
+        "matches": 3,
+        "matches_with_avg": 3,
+        "source": "pocos datos"
+      },
       "form": {
         "last10": [
           "L",
@@ -22544,7 +22772,7 @@
       "stats": {
         "avg": {
           "weighted": 91.92,
-          "recent_weight": 15.21,
+          "recent_weight": 15.18,
           "all": 91.4,
           "m3": 86.2,
           "m6": 91.9,
@@ -22571,7 +22799,10 @@
         "legs_played": null,
         "legs_won": null,
         "matches": 29,
-        "source": "histórico"
+        "matches_with_avg": 29,
+        "source": "histórico",
+        "avg_vol": 6.44,
+        "avg_vol_n": 24
       },
       "form": {
         "last10": [
@@ -22837,7 +23068,7 @@
       "stats": {
         "avg": {
           "weighted": 88.79,
-          "recent_weight": 8.41,
+          "recent_weight": 8.39,
           "all": 89.1,
           "m3": null,
           "m6": 98.0,
@@ -22864,7 +23095,10 @@
         "legs_played": null,
         "legs_won": null,
         "matches": 16,
-        "source": "histórico"
+        "matches_with_avg": 16,
+        "source": "histórico",
+        "avg_vol": 5.962,
+        "avg_vol_n": 11
       },
       "form": {
         "last10": [
@@ -23007,8 +23241,8 @@
       "data_quality": "histórico",
       "stats": {
         "avg": {
-          "weighted": 93.9,
-          "recent_weight": 25.32,
+          "weighted": 93.89,
+          "recent_weight": 25.26,
           "all": 91.9,
           "m3": 97.3,
           "m6": 95.9,
@@ -23035,7 +23269,10 @@
         "legs_played": null,
         "legs_won": null,
         "matches": 92,
-        "source": "histórico"
+        "matches_with_avg": 92,
+        "source": "histórico",
+        "avg_vol": 6.371,
+        "avg_vol_n": 87
       },
       "form": {
         "last10": [
@@ -23463,7 +23700,7 @@
       "stats": {
         "avg": {
           "weighted": 89.58,
-          "recent_weight": 5.16,
+          "recent_weight": 5.15,
           "all": 90.3,
           "m3": null,
           "m6": 98.8,
@@ -23490,7 +23727,10 @@
         "legs_played": null,
         "legs_won": null,
         "matches": 14,
-        "source": "histórico"
+        "matches_with_avg": 14,
+        "source": "histórico",
+        "avg_vol": 5.664,
+        "avg_vol_n": 9
       },
       "form": {
         "last10": [
@@ -23628,7 +23868,7 @@
       "data_quality": "histórico",
       "stats": {
         "avg": {
-          "weighted": 86.92,
+          "weighted": 86.93,
           "recent_weight": 3.4,
           "all": 86.4,
           "m3": null,
@@ -23656,7 +23896,10 @@
         "legs_played": null,
         "legs_won": null,
         "matches": 26,
-        "source": "histórico"
+        "matches_with_avg": 26,
+        "source": "histórico",
+        "avg_vol": 5.74,
+        "avg_vol_n": 21
       },
       "form": {
         "last10": [
@@ -23923,8 +24166,8 @@
       "data_quality": "histórico",
       "stats": {
         "avg": {
-          "weighted": 91.4,
-          "recent_weight": 14.46,
+          "weighted": 91.39,
+          "recent_weight": 14.43,
           "all": 91.6,
           "m3": 94.2,
           "m6": 90.5,
@@ -23951,7 +24194,10 @@
         "legs_played": null,
         "legs_won": null,
         "matches": 67,
-        "source": "histórico"
+        "matches_with_avg": 67,
+        "source": "histórico",
+        "avg_vol": 6.814,
+        "avg_vol_n": 62
       },
       "form": {
         "last10": [
@@ -24439,7 +24685,7 @@
       "stats": {
         "avg": {
           "weighted": 90.12,
-          "recent_weight": 4.43,
+          "recent_weight": 4.42,
           "all": 92.4,
           "m3": 87.2,
           "m6": 87.2,
@@ -24466,7 +24712,10 @@
         "legs_played": null,
         "legs_won": null,
         "matches": 9,
-        "source": "histórico"
+        "matches_with_avg": 9,
+        "source": "histórico",
+        "avg_vol": 5.915,
+        "avg_vol_n": 4
       },
       "form": {
         "last10": [
@@ -24574,7 +24823,7 @@
       "stats": {
         "avg": {
           "weighted": 93.07,
-          "recent_weight": 67.36,
+          "recent_weight": 67.2,
           "all": 95.3,
           "m3": 86.7,
           "m6": 88.9,
@@ -24601,7 +24850,10 @@
         "legs_played": null,
         "legs_won": null,
         "matches": 287,
-        "source": "histórico"
+        "matches_with_avg": 287,
+        "source": "histórico",
+        "avg_vol": 5.75,
+        "avg_vol_n": 282
       },
       "form": {
         "last10": [
@@ -25304,7 +25556,10 @@
         "legs_played": null,
         "legs_won": null,
         "matches": 12,
-        "source": "histórico"
+        "matches_with_avg": 12,
+        "source": "histórico",
+        "avg_vol": 6.728,
+        "avg_vol_n": 7
       },
       "form": {
         "last10": [
@@ -25621,7 +25876,7 @@
       "stats": {
         "avg": {
           "weighted": 85.81,
-          "recent_weight": 2.92,
+          "recent_weight": 2.91,
           "all": 84.1,
           "m3": null,
           "m6": null,
@@ -25648,7 +25903,10 @@
         "legs_played": null,
         "legs_won": null,
         "matches": 19,
-        "source": "histórico"
+        "matches_with_avg": 19,
+        "source": "histórico",
+        "avg_vol": 5.846,
+        "avg_vol_n": 14
       },
       "form": {
         "last10": [
@@ -25943,7 +26201,7 @@
       "stats": {
         "avg": {
           "weighted": 93.21,
-          "recent_weight": 34.24,
+          "recent_weight": 34.16,
           "all": 92.9,
           "m3": 95.1,
           "m6": 95.0,
@@ -25970,7 +26228,10 @@
         "legs_played": null,
         "legs_won": null,
         "matches": 154,
-        "source": "histórico"
+        "matches_with_avg": 154,
+        "source": "histórico",
+        "avg_vol": 5.763,
+        "avg_vol_n": 149
       },
       "form": {
         "last10": [
@@ -26531,7 +26792,10 @@
         "legs_played": null,
         "legs_won": null,
         "matches": 7,
-        "source": "histórico"
+        "matches_with_avg": 7,
+        "source": "histórico",
+        "avg_vol": 6.317,
+        "avg_vol_n": 2
       },
       "form": {
         "last10": [
@@ -26754,7 +27018,10 @@
         "legs_played": null,
         "legs_won": null,
         "matches": 6,
-        "source": "histórico"
+        "matches_with_avg": 6,
+        "source": "histórico",
+        "avg_vol": 6.211,
+        "avg_vol_n": 1
       },
       "form": {
         "last10": [
@@ -26905,7 +27172,7 @@
       "stats": {
         "avg": {
           "weighted": 91.28,
-          "recent_weight": 4.01,
+          "recent_weight": 4.0,
           "all": 93.3,
           "m3": 94.6,
           "m6": 94.2,
@@ -26932,6 +27199,7 @@
         "legs_played": null,
         "legs_won": null,
         "matches": 5,
+        "matches_with_avg": 5,
         "source": "histórico"
       },
       "form": {
@@ -26999,7 +27267,7 @@
       "stats": {
         "avg": {
           "weighted": 89.78,
-          "recent_weight": 21.65,
+          "recent_weight": 21.6,
           "all": 92.1,
           "m3": null,
           "m6": 81.6,
@@ -27026,7 +27294,10 @@
         "legs_played": null,
         "legs_won": null,
         "matches": 153,
-        "source": "histórico"
+        "matches_with_avg": 153,
+        "source": "histórico",
+        "avg_vol": 6.69,
+        "avg_vol_n": 148
       },
       "form": {
         "last10": [
@@ -27662,7 +27933,7 @@
       "stats": {
         "avg": {
           "weighted": 92.34,
-          "recent_weight": 16.78,
+          "recent_weight": 16.74,
           "all": 92.3,
           "m3": 87.7,
           "m6": 94.4,
@@ -27689,7 +27960,10 @@
         "legs_played": null,
         "legs_won": null,
         "matches": 24,
-        "source": "histórico"
+        "matches_with_avg": 24,
+        "source": "histórico",
+        "avg_vol": 7.501,
+        "avg_vol_n": 19
       },
       "form": {
         "last10": [
@@ -27919,7 +28193,7 @@
       "stats": {
         "avg": {
           "weighted": 92.05,
-          "recent_weight": 25.88,
+          "recent_weight": 25.81,
           "all": 90.8,
           "m3": 91.2,
           "m6": 92.9,
@@ -27946,7 +28220,10 @@
         "legs_played": null,
         "legs_won": null,
         "matches": 63,
-        "source": "histórico"
+        "matches_with_avg": 63,
+        "source": "histórico",
+        "avg_vol": 6.121,
+        "avg_vol_n": 58
       },
       "form": {
         "last10": [
@@ -28366,7 +28643,7 @@
       "stats": {
         "avg": {
           "weighted": 89.38,
-          "recent_weight": 11.55,
+          "recent_weight": 11.52,
           "all": 90.4,
           "m3": null,
           "m6": 89.3,
@@ -28393,7 +28670,10 @@
         "legs_played": null,
         "legs_won": null,
         "matches": 84,
-        "source": "histórico"
+        "matches_with_avg": 84,
+        "source": "histórico",
+        "avg_vol": 5.41,
+        "avg_vol_n": 79
       },
       "form": {
         "last10": [
@@ -28870,7 +29150,7 @@
       "stats": {
         "avg": {
           "weighted": 88.9,
-          "recent_weight": 8.87,
+          "recent_weight": 8.85,
           "all": 87.2,
           "m3": 92.3,
           "m6": 92.1,
@@ -28897,7 +29177,10 @@
         "legs_played": null,
         "legs_won": null,
         "matches": 21,
-        "source": "histórico"
+        "matches_with_avg": 21,
+        "source": "histórico",
+        "avg_vol": 6.569,
+        "avg_vol_n": 16
       },
       "form": {
         "last10": [
@@ -29073,7 +29356,7 @@
       "stats": {
         "avg": {
           "weighted": 91.08,
-          "recent_weight": 9.14,
+          "recent_weight": 9.12,
           "all": 92.2,
           "m3": 90.5,
           "m6": 92.5,
@@ -29100,7 +29383,10 @@
         "legs_played": null,
         "legs_won": null,
         "matches": 12,
-        "source": "histórico"
+        "matches_with_avg": 12,
+        "source": "histórico",
+        "avg_vol": 5.582,
+        "avg_vol_n": 7
       },
       "form": {
         "last10": [
@@ -29252,8 +29538,40 @@
       "oom_rank": null,
       "seed": null,
       "category": "qualifier",
-      "data_quality": "sin datos",
-      "stats": null,
+      "data_quality": "pocos datos",
+      "stats": {
+        "avg": {
+          "weighted": 87.61,
+          "recent_weight": 1.55,
+          "all": 85.9,
+          "m3": null,
+          "m6": null,
+          "m12": 87.5,
+          "worlds": 89.3,
+          "sets": 89.3
+        },
+        "first9": null,
+        "checkout_pct": null,
+        "doubles_pct": null,
+        "per_leg": {
+          "s180": null,
+          "s140": null,
+          "s100": null
+        },
+        "highest_co": null,
+        "co_100plus": null,
+        "co_170": null,
+        "bull_finishes": null,
+        "hold_pct": null,
+        "break_pct": null,
+        "legs_12_or_less": null,
+        "nine_darters": null,
+        "legs_played": null,
+        "legs_won": null,
+        "matches": 3,
+        "matches_with_avg": 3,
+        "source": "pocos datos"
+      },
       "form": {
         "last10": [
           "L",
@@ -29347,7 +29665,7 @@
       "stats": {
         "avg": {
           "weighted": 94.95,
-          "recent_weight": 12.78,
+          "recent_weight": 12.75,
           "all": 96.0,
           "m3": 92.6,
           "m6": 93.2,
@@ -29374,7 +29692,10 @@
         "legs_played": null,
         "legs_won": null,
         "matches": 18,
-        "source": "histórico"
+        "matches_with_avg": 18,
+        "source": "histórico",
+        "avg_vol": 6.73,
+        "avg_vol_n": 13
       },
       "form": {
         "last10": [
@@ -29589,7 +29910,7 @@
       "stats": {
         "avg": {
           "weighted": 91.89,
-          "recent_weight": 35.55,
+          "recent_weight": 35.46,
           "all": 91.4,
           "m3": 93.5,
           "m6": 93.3,
@@ -29616,7 +29937,10 @@
         "legs_played": null,
         "legs_won": null,
         "matches": 81,
-        "source": "histórico"
+        "matches_with_avg": 81,
+        "source": "histórico",
+        "avg_vol": 4.905,
+        "avg_vol_n": 76
       },
       "form": {
         "last10": [
@@ -30027,7 +30351,7 @@
       "stats": {
         "avg": {
           "weighted": 91.66,
-          "recent_weight": 23.17,
+          "recent_weight": 23.11,
           "all": 91.7,
           "m3": 92.8,
           "m6": 91.9,
@@ -30054,7 +30378,10 @@
         "legs_played": null,
         "legs_won": null,
         "matches": 66,
-        "source": "histórico"
+        "matches_with_avg": 66,
+        "source": "histórico",
+        "avg_vol": 5.198,
+        "avg_vol_n": 61
       },
       "form": {
         "last10": [
@@ -30490,7 +30817,7 @@
       "stats": {
         "avg": {
           "weighted": 92.76,
-          "recent_weight": 41.16,
+          "recent_weight": 41.06,
           "all": 92.9,
           "m3": 96.2,
           "m6": 92.6,
@@ -30517,7 +30844,10 @@
         "legs_played": null,
         "legs_won": null,
         "matches": 171,
-        "source": "histórico"
+        "matches_with_avg": 171,
+        "source": "histórico",
+        "avg_vol": 6.487,
+        "avg_vol_n": 166
       },
       "form": {
         "last10": [
@@ -31153,7 +31483,7 @@
       "stats": {
         "avg": {
           "weighted": 88.03,
-          "recent_weight": 3.08,
+          "recent_weight": 3.07,
           "all": 88.5,
           "m3": null,
           "m6": null,
@@ -31180,7 +31510,10 @@
         "legs_played": null,
         "legs_won": null,
         "matches": 6,
-        "source": "histórico"
+        "matches_with_avg": 6,
+        "source": "histórico",
+        "avg_vol": 6.537,
+        "avg_vol_n": 1
       },
       "form": {
         "last10": [
@@ -31285,7 +31618,7 @@
       "data_quality": "histórico",
       "stats": {
         "avg": {
-          "weighted": 85.84,
+          "weighted": 85.85,
           "recent_weight": 0.99,
           "all": 83.0,
           "m3": null,
@@ -31313,6 +31646,7 @@
         "legs_played": null,
         "legs_won": null,
         "matches": 5,
+        "matches_with_avg": 5,
         "source": "histórico"
       },
       "form": {
@@ -31528,8 +31862,8 @@
       "data_quality": "histórico",
       "stats": {
         "avg": {
-          "weighted": 89.21,
-          "recent_weight": 11.46,
+          "weighted": 89.22,
+          "recent_weight": 11.43,
           "all": 88.4,
           "m3": null,
           "m6": 85.8,
@@ -31556,7 +31890,10 @@
         "legs_played": null,
         "legs_won": null,
         "matches": 31,
-        "source": "histórico"
+        "matches_with_avg": 31,
+        "source": "histórico",
+        "avg_vol": 5.055,
+        "avg_vol_n": 26
       },
       "form": {
         "last10": [
@@ -31766,7 +32103,7 @@
       "stats": {
         "avg": {
           "weighted": 90.02,
-          "recent_weight": 32.57,
+          "recent_weight": 32.49,
           "all": 90.0,
           "m3": null,
           "m6": 88.8,
@@ -31793,7 +32130,10 @@
         "legs_played": null,
         "legs_won": null,
         "matches": 114,
-        "source": "histórico"
+        "matches_with_avg": 114,
+        "source": "histórico",
+        "avg_vol": 5.516,
+        "avg_vol_n": 109
       },
       "form": {
         "last10": [
@@ -32271,7 +32611,7 @@
       "stats": {
         "avg": {
           "weighted": 89.52,
-          "recent_weight": 13.86,
+          "recent_weight": 13.82,
           "all": 88.1,
           "m3": 89.7,
           "m6": 90.2,
@@ -32298,7 +32638,10 @@
         "legs_played": null,
         "legs_won": null,
         "matches": 40,
-        "source": "histórico"
+        "matches_with_avg": 40,
+        "source": "histórico",
+        "avg_vol": 5.612,
+        "avg_vol_n": 35
       },
       "form": {
         "last10": [
@@ -32597,6 +32940,7 @@
         "legs_played": null,
         "legs_won": null,
         "matches": 5,
+        "matches_with_avg": 5,
         "source": "histórico"
       },
       "form": {
@@ -32732,6 +33076,7 @@
         "legs_played": null,
         "legs_won": null,
         "matches": 5,
+        "matches_with_avg": 5,
         "source": "histórico"
       },
       "form": {
@@ -32854,7 +33199,7 @@
       "stats": {
         "avg": {
           "weighted": 90.17,
-          "recent_weight": 14.38,
+          "recent_weight": 14.34,
           "all": 90.8,
           "m3": 100.8,
           "m6": 88.9,
@@ -32881,7 +33226,10 @@
         "legs_played": null,
         "legs_won": null,
         "matches": 33,
-        "source": "histórico"
+        "matches_with_avg": 33,
+        "source": "histórico",
+        "avg_vol": 6.591,
+        "avg_vol_n": 28
       },
       "form": {
         "last10": [
@@ -33107,7 +33455,7 @@
       "stats": {
         "avg": {
           "weighted": 89.78,
-          "recent_weight": 13.7,
+          "recent_weight": 13.67,
           "all": 89.9,
           "m3": 85.2,
           "m6": 89.9,
@@ -33134,7 +33482,10 @@
         "legs_played": null,
         "legs_won": null,
         "matches": 102,
-        "source": "histórico"
+        "matches_with_avg": 102,
+        "source": "histórico",
+        "avg_vol": 5.404,
+        "avg_vol_n": 97
       },
       "form": {
         "last10": [
@@ -33614,7 +33965,7 @@
       "stats": {
         "avg": {
           "weighted": 93.21,
-          "recent_weight": 27.11,
+          "recent_weight": 27.05,
           "all": 93.4,
           "m3": 96.3,
           "m6": 96.6,
@@ -33641,7 +33992,10 @@
         "legs_played": null,
         "legs_won": null,
         "matches": 165,
-        "source": "histórico"
+        "matches_with_avg": 165,
+        "source": "histórico",
+        "avg_vol": 6.4,
+        "avg_vol_n": 160
       },
       "form": {
         "last10": [
@@ -34249,7 +34603,7 @@
       "stats": {
         "avg": {
           "weighted": 94.13,
-          "recent_weight": 66.36,
+          "recent_weight": 66.2,
           "all": 94.8,
           "m3": 93.5,
           "m6": 92.8,
@@ -34276,7 +34630,10 @@
         "legs_played": null,
         "legs_won": null,
         "matches": 332,
-        "source": "histórico"
+        "matches_with_avg": 332,
+        "source": "histórico",
+        "avg_vol": 5.381,
+        "avg_vol_n": 327
       },
       "form": {
         "last10": [
@@ -35002,7 +35359,7 @@
       "stats": {
         "avg": {
           "weighted": 91.21,
-          "recent_weight": 23.77,
+          "recent_weight": 23.71,
           "all": 90.2,
           "m3": 92.9,
           "m6": 91.8,
@@ -35029,7 +35386,10 @@
         "legs_played": null,
         "legs_won": null,
         "matches": 88,
-        "source": "histórico"
+        "matches_with_avg": 88,
+        "source": "histórico",
+        "avg_vol": 5.617,
+        "avg_vol_n": 83
       },
       "form": {
         "last10": [
@@ -35509,7 +35869,7 @@
       "stats": {
         "avg": {
           "weighted": 92.43,
-          "recent_weight": 48.62,
+          "recent_weight": 48.5,
           "all": 92.1,
           "m3": 92.4,
           "m6": 93.2,
@@ -35536,7 +35896,10 @@
         "legs_played": null,
         "legs_won": null,
         "matches": 131,
-        "source": "histórico"
+        "matches_with_avg": 131,
+        "source": "histórico",
+        "avg_vol": 7.12,
+        "avg_vol_n": 126
       },
       "form": {
         "last10": [
@@ -35954,8 +36317,40 @@
       "oom_rank": null,
       "seed": null,
       "category": "qualifier",
-      "data_quality": "sin datos",
-      "stats": null,
+      "data_quality": "pocos datos",
+      "stats": {
+        "avg": {
+          "weighted": 89.05,
+          "recent_weight": 2.82,
+          "all": 89.4,
+          "m3": 97.4,
+          "m6": 97.4,
+          "m12": 89.4,
+          "worlds": 87.8,
+          "sets": 87.8
+        },
+        "first9": null,
+        "checkout_pct": null,
+        "doubles_pct": null,
+        "per_leg": {
+          "s180": null,
+          "s140": null,
+          "s100": null
+        },
+        "highest_co": null,
+        "co_100plus": null,
+        "co_170": null,
+        "bull_finishes": null,
+        "hold_pct": null,
+        "break_pct": null,
+        "legs_12_or_less": null,
+        "nine_darters": null,
+        "legs_played": null,
+        "legs_won": null,
+        "matches": 4,
+        "matches_with_avg": 4,
+        "source": "pocos datos"
+      },
       "form": {
         "last10": [
           "W",
@@ -35963,7 +36358,7 @@
           "W",
           "L"
         ],
-        "trend_avg_3m": null
+        "trend_avg_3m": 8.0
       },
       "series": [
         {
@@ -36086,7 +36481,10 @@
         "legs_played": null,
         "legs_won": null,
         "matches": 7,
-        "source": "histórico"
+        "matches_with_avg": 7,
+        "source": "histórico",
+        "avg_vol": 6.636,
+        "avg_vol_n": 2
       },
       "form": {
         "last10": [
@@ -36276,7 +36674,7 @@
       "stats": {
         "avg": {
           "weighted": 87.18,
-          "recent_weight": 7.24,
+          "recent_weight": 7.22,
           "all": 87.2,
           "m3": 80.5,
           "m6": 87.1,
@@ -36303,7 +36701,10 @@
         "legs_played": null,
         "legs_won": null,
         "matches": 14,
-        "source": "histórico"
+        "matches_with_avg": 14,
+        "source": "histórico",
+        "avg_vol": 5.836,
+        "avg_vol_n": 9
       },
       "form": {
         "last10": [
@@ -36481,7 +36882,7 @@
       "stats": {
         "avg": {
           "weighted": 88.62,
-          "recent_weight": 2.23,
+          "recent_weight": 2.22,
           "all": 88.2,
           "m3": null,
           "m6": null,
@@ -36508,7 +36909,10 @@
         "legs_played": null,
         "legs_won": null,
         "matches": 6,
-        "source": "histórico"
+        "matches_with_avg": 6,
+        "source": "histórico",
+        "avg_vol": 6.426,
+        "avg_vol_n": 1
       },
       "form": {
         "last10": [
@@ -36667,7 +37071,7 @@
       "stats": {
         "avg": {
           "weighted": 87.81,
-          "recent_weight": 4.59,
+          "recent_weight": 4.58,
           "all": 88.5,
           "m3": null,
           "m6": null,
@@ -36694,7 +37098,10 @@
         "legs_played": null,
         "legs_won": null,
         "matches": 7,
-        "source": "histórico"
+        "matches_with_avg": 7,
+        "source": "histórico",
+        "avg_vol": 6.202,
+        "avg_vol_n": 2
       },
       "form": {
         "last10": [
@@ -36775,7 +37182,7 @@
       "stats": {
         "avg": {
           "weighted": 93.11,
-          "recent_weight": 66.58,
+          "recent_weight": 66.43,
           "all": 94.7,
           "m3": null,
           "m6": 92.4,
@@ -36802,7 +37209,10 @@
         "legs_played": null,
         "legs_won": null,
         "matches": 359,
-        "source": "histórico"
+        "matches_with_avg": 359,
+        "source": "histórico",
+        "avg_vol": 6.715,
+        "avg_vol_n": 354
       },
       "form": {
         "last10": [
@@ -37600,7 +38010,7 @@
       "stats": {
         "avg": {
           "weighted": 91.61,
-          "recent_weight": 5.06,
+          "recent_weight": 5.04,
           "all": 92.2,
           "m3": 89.9,
           "m6": 94.3,
@@ -37627,7 +38037,10 @@
         "legs_played": null,
         "legs_won": null,
         "matches": 15,
-        "source": "histórico"
+        "matches_with_avg": 15,
+        "source": "histórico",
+        "avg_vol": 5.54,
+        "avg_vol_n": 10
       },
       "form": {
         "last10": [
@@ -37819,8 +38232,8 @@
       "data_quality": "histórico",
       "stats": {
         "avg": {
-          "weighted": 92.11,
-          "recent_weight": 45.43,
+          "weighted": 92.12,
+          "recent_weight": 45.32,
           "all": 93.5,
           "m3": 84.7,
           "m6": 84.7,
@@ -37847,7 +38260,10 @@
         "legs_played": null,
         "legs_won": null,
         "matches": 198,
-        "source": "histórico"
+        "matches_with_avg": 198,
+        "source": "histórico",
+        "avg_vol": 6.639,
+        "avg_vol_n": 193
       },
       "form": {
         "last10": [
@@ -38621,7 +39037,7 @@
       "stats": {
         "avg": {
           "weighted": 91.02,
-          "recent_weight": 38.78,
+          "recent_weight": 38.68,
           "all": 91.2,
           "m3": null,
           "m6": 83.4,
@@ -38648,7 +39064,10 @@
         "legs_played": null,
         "legs_won": null,
         "matches": 102,
-        "source": "histórico"
+        "matches_with_avg": 102,
+        "source": "histórico",
+        "avg_vol": 5.737,
+        "avg_vol_n": 97
       },
       "form": {
         "last10": [
@@ -39044,7 +39463,7 @@
       "stats": {
         "avg": {
           "weighted": 90.45,
-          "recent_weight": 21.69,
+          "recent_weight": 21.63,
           "all": 90.2,
           "m3": 87.9,
           "m6": 92.7,
@@ -39071,7 +39490,10 @@
         "legs_played": null,
         "legs_won": null,
         "matches": 50,
-        "source": "histórico"
+        "matches_with_avg": 50,
+        "source": "histórico",
+        "avg_vol": 5.97,
+        "avg_vol_n": 45
       },
       "form": {
         "last10": [
@@ -39363,7 +39785,7 @@
       "stats": {
         "avg": {
           "weighted": 91.49,
-          "recent_weight": 24.06,
+          "recent_weight": 24.01,
           "all": 92.0,
           "m3": null,
           "m6": 92.2,
@@ -39390,7 +39812,10 @@
         "legs_played": null,
         "legs_won": null,
         "matches": 106,
-        "source": "histórico"
+        "matches_with_avg": 106,
+        "source": "histórico",
+        "avg_vol": 4.976,
+        "avg_vol_n": 101
       },
       "form": {
         "last10": [
@@ -39961,8 +40386,8 @@
       "data_quality": "histórico",
       "stats": {
         "avg": {
-          "weighted": 91.99,
-          "recent_weight": 31.46,
+          "weighted": 91.98,
+          "recent_weight": 31.38,
           "all": 91.6,
           "m3": 99.2,
           "m6": 90.1,
@@ -39989,7 +40414,10 @@
         "legs_played": null,
         "legs_won": null,
         "matches": 107,
-        "source": "histórico"
+        "matches_with_avg": 107,
+        "source": "histórico",
+        "avg_vol": 6.537,
+        "avg_vol_n": 102
       },
       "form": {
         "last10": [
@@ -40401,7 +40829,7 @@
       "stats": {
         "avg": {
           "weighted": 91.55,
-          "recent_weight": 7.05,
+          "recent_weight": 7.03,
           "all": 91.3,
           "m3": 88.0,
           "m6": 89.9,
@@ -40428,7 +40856,10 @@
         "legs_played": null,
         "legs_won": null,
         "matches": 10,
-        "source": "histórico"
+        "matches_with_avg": 10,
+        "source": "histórico",
+        "avg_vol": 5.945,
+        "avg_vol_n": 5
       },
       "form": {
         "last10": [
@@ -40568,7 +40999,7 @@
       "stats": {
         "avg": {
           "weighted": 88.08,
-          "recent_weight": 2.03,
+          "recent_weight": 2.02,
           "all": 88.8,
           "m3": null,
           "m6": null,
@@ -40595,7 +41026,10 @@
         "legs_played": null,
         "legs_won": null,
         "matches": 18,
-        "source": "histórico"
+        "matches_with_avg": 18,
+        "source": "histórico",
+        "avg_vol": 6.026,
+        "avg_vol_n": 13
       },
       "form": {
         "last10": [
@@ -40790,7 +41224,7 @@
       "stats": {
         "avg": {
           "weighted": 91.93,
-          "recent_weight": 18.85,
+          "recent_weight": 18.8,
           "all": 92.4,
           "m3": 90.9,
           "m6": 89.8,
@@ -40817,7 +41251,10 @@
         "legs_played": null,
         "legs_won": null,
         "matches": 51,
-        "source": "histórico"
+        "matches_with_avg": 51,
+        "source": "histórico",
+        "avg_vol": 5.36,
+        "avg_vol_n": 46
       },
       "form": {
         "last10": [
@@ -41189,7 +41626,7 @@
       "stats": {
         "avg": {
           "weighted": 92.44,
-          "recent_weight": 23.16,
+          "recent_weight": 23.1,
           "all": 91.4,
           "m3": 91.4,
           "m6": 93.7,
@@ -41216,7 +41653,10 @@
         "legs_played": null,
         "legs_won": null,
         "matches": 38,
-        "source": "histórico"
+        "matches_with_avg": 38,
+        "source": "histórico",
+        "avg_vol": 6.093,
+        "avg_vol_n": 33
       },
       "form": {
         "last10": [
@@ -41455,7 +41895,7 @@
       "stats": {
         "avg": {
           "weighted": 88.53,
-          "recent_weight": 7.13,
+          "recent_weight": 7.11,
           "all": 88.1,
           "m3": 89.8,
           "m6": 89.8,
@@ -41482,7 +41922,10 @@
         "legs_played": null,
         "legs_won": null,
         "matches": 10,
-        "source": "histórico"
+        "matches_with_avg": 10,
+        "source": "histórico",
+        "avg_vol": 5.859,
+        "avg_vol_n": 5
       },
       "form": {
         "last10": [
@@ -41596,8 +42039,8 @@
       "data_quality": "histórico",
       "stats": {
         "avg": {
-          "weighted": 92.52,
-          "recent_weight": 6.75,
+          "weighted": 92.51,
+          "recent_weight": 6.73,
           "all": 94.6,
           "m3": 90.8,
           "m6": 94.6,
@@ -41624,7 +42067,10 @@
         "legs_played": null,
         "legs_won": null,
         "matches": 8,
-        "source": "histórico"
+        "matches_with_avg": 8,
+        "source": "histórico",
+        "avg_vol": 6.287,
+        "avg_vol_n": 3
       },
       "form": {
         "last10": [

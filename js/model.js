@@ -39,7 +39,7 @@ export function priorAvg(p, cfg) {
   return pr.qualifier_avg;
 }
 
-export function buildProfile(p, cfg) {
+export function buildProfile(p, cfg, popVol = null) {
   const m = cfg.model;
   const s = p.stats || null;
   const a = (s && s.avg) || {};
@@ -62,8 +62,11 @@ export function buildProfile(p, cfg) {
   const nineK = 4000;
   const nine = ((num(s && s.nine_darters) ?? 0) + nine0 * nineK) / ((legs ?? 0) + nineK);
   const pl = (s && s.per_leg) || {};
+  // volatilidad relativa del jugador (EWMA de sus medias / media de la población)
+  const vol = num(s && s.avg_vol);
+  const volRel = vol && popVol ? clamp(vol / popVol, 0.6, 1.6) : 1;
   return {
-    id: p.id, name: p.name, seed: p.seed ?? null, hasData,
+    id: p.id, name: p.name, seed: p.seed ?? null, hasData, volRel,
     avg,
     co,
     rating: avg + m.checkout_weight * (co - m.checkout_ref),
@@ -78,7 +81,7 @@ export function buildProfile(p, cfg) {
 
 export function buildProfiles(playersJson, cfg) {
   const map = {};
-  for (const p of playersJson.players) map[p.id] = buildProfile(p, cfg);
+  for (const p of playersJson.players) map[p.id] = buildProfile(p, cfg, playersJson.avg_vol_pop ?? null);
   return map;
 }
 
@@ -120,7 +123,11 @@ export function legTable(A, B, cfg, roundId, pressure, delta = 0) {
 // Cuadratura de Gauss-Hermite (7 puntos) para integrar la forma del día ~ N(0, σ)
 const GH_X = [-2.6519613568352334, -1.6735516287674714, -0.8162878828589647, 0, 0.8162878828589647, 1.6735516287674714, 2.6519613568352334];
 const GH_W = [0.0009717812450995192, 0.05451558281912703, 0.4256072526101278, 0.8102646175568073, 0.4256072526101278, 0.05451558281912703, 0.0009717812450995192];
-const dayDiffSd = (cfg) => (cfg.model.day_sd ?? 0) * Math.SQRT2;
+const dayDiffSd = (cfg, A, B) => {
+  const base = cfg.model.day_sd ?? 0;
+  if (!cfg.model.player_volatility || !A || !B) return base * Math.SQRT2;
+  return base * Math.sqrt((A.volRel ?? 1) ** 2 + (B.volRel ?? 1) ** 2);
+};
 
 // -----------------------------------------------------------------------------
 // Reglas de un set (compartidas por la DP y el Monte Carlo)
@@ -156,7 +163,7 @@ function setWinProb(T, cfg, aStarts, deciding) {
 }
 
 export function matchWinProbExact(A, B, cfg, roundId, pressure = true) {
-  const sd = dayDiffSd(cfg);
+  const sd = dayDiffSd(cfg, A, B);
   if (!sd) return matchWinProbGiven(A, B, cfg, roundId, pressure, 0);
   let acc = 0;
   for (let k = 0; k < GH_X.length; k++) {
@@ -199,7 +206,7 @@ export function simulateMatch(A, B, cfg, roundId, opts = {}) {
   const rng = makeRng(opts.seed ?? cfg.model.seed);
   const pressure = opts.pressure ?? true;
   const T0 = legTable(A, B, cfg, roundId, pressure);
-  const daySd = dayDiffSd(cfg);
+  const daySd = dayDiffSd(cfg, A, B);
   const { setsToWin: S } = roundFormat(cfg, roundId);
   const rules = [setRules(cfg, false), setRules(cfg, true)];
   const r180 = cfg.model.s180_dispersion;

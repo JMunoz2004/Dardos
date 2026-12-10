@@ -126,7 +126,8 @@
     "worlds_from_year": 2008,
     "recency_half_life_days": 540,
     "recency_floor_weight": 0.05,
-    "prior_matches": 3
+    "prior_matches": 3,
+    "min_avg_matches": 3
   },
   "model": {
     "simulations": 10000,
@@ -179,8 +180,11 @@
         "La recencia óptima es una vida media de unos 540 días (antes 180).",
         "La forma de los últimos 3 meses no aporta: su peso óptimo es 0.",
         "El índice de presión no mejora las predicciones con ninguna intensidad; queda con efecto suave y desactivado por defecto.",
-        "Un peso mayor por punto de media acierta algo más el ganador pero predice partidos demasiado cortos (4,1 sets frente a 4,7 reales); se mantiene 0,09, que reproduce bien la duración real."
+        "Un peso mayor por punto de media acierta algo más el ganador pero predice partidos demasiado cortos (4,1 sets frente a 4,7 reales); se mantiene 0,09, que reproduce bien la duración real.",
+        "Una volatilidad propia de cada jugador (EWMA tipo RiskMetrics, caso particular de GARCH) no mejora el backtest (log-loss 0,5825 frente a 0,5824): se calcula y se muestra, pero el modelo no la usa.",
+        "Mínimo de partidos con media para tener datos: 3 (log-loss 0,5842 → 0,5824 frente al mínimo anterior de 5; con 1 o 2 empeora)."
       ]
-    }
+    },
+    "player_volatility": false
   }
 }
