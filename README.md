@@ -121,6 +121,9 @@ Abrir `index.html` con doble clic no funciona: el navegador bloquea la lectura d
 | `manual/matches/*.csv` | Cualquier partido con todas sus estadísticas (checkout %, 180s, dardos de partido…) | Siempre activa; la más completa si la rellenas |
 | dartsdatabase.co.uk | — | **Desactivada**: responde 403 a las descargas automáticas (comprobado el 01/12/2026). No se intenta saltar el bloqueo |
 
+### Jugadores sin datos: búsqueda en Flashscore
+En *Actions → Actualizar datos y publicar → Run workflow*, marca «Buscar en Flashscore partidos de los jugadores sin datos». El script (`scripts/fetch_flashscore_players.py`) busca la página de cada jugador sin datos, recorre sus últimos partidos (máx. 10, con 3 s de pausa y 40 minutos como máximo) y los guarda en `manual/matches/flashscore_jugadores.csv`. Resultado de la primera pasada (10/12/2026): 95 partidos de 19 jugadores, pero solo 4 con media, porque Flashscore no publica estadísticas de la MODUS Super Series ni de la mayoría de torneos menores. Hacen falta al menos 3 partidos con media para que un jugador tenga predicción.
+
 ### Resultados diarios: orden de fuentes
 Se configura en `data/config.json → results_sources` y se prueban en orden: **Flashscore → Wikipedia → CSV manual**. La primera que responda manda. Si la principal falla, el workflow deja una nota; si **todas** fallan, `results.json` no se toca y el workflow muestra un aviso (triángulo amarillo en la pestaña Actions). Todo es gratuito: Playwright y Chromium se instalan en cada ejecución de GitHub Actions.
 

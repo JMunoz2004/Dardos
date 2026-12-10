@@ -76,6 +76,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--max-matches", type=int, default=12)
     ap.add_argument("--debug", action="store_true")
+    ap.add_argument("--deadline-min", type=float, default=40, help="tiempo máximo; guarda lo que haya")
     args = ap.parse_args()
     from playwright.sync_api import sync_playwright
 
@@ -108,6 +109,15 @@ def main():
         existing = list(csv.DictReader(OUT.open(encoding="utf-8")))
     seen = {r["source_id"] for r in existing}
     new_rows = []
+    t0 = time.time()
+
+    def save():
+        if new_rows:
+            OUT.parent.mkdir(parents=True, exist_ok=True)
+            with OUT.open("w", encoding="utf-8", newline="") as fh:
+                w = csv.DictWriter(fh, fieldnames=FIELDS)
+                w.writeheader()
+                w.writerows(existing + new_rows)
 
     with sync_playwright() as p:
         browser = p.chromium.launch(headless=True)
@@ -115,7 +125,7 @@ def main():
 
         def goto(url, wait_sel=None, timeout=30000):
             time.sleep(3)
-            page.goto(url, wait_until="domcontentloaded", timeout=45000)
+            page.goto(url, wait_until="domcontentloaded", timeout=25000)
             for sel in ("#onetrust-reject-all-handler", "#onetrust-accept-btn-handler"):
                 try:
                     if page.locator(sel).count():
@@ -150,6 +160,9 @@ def main():
 
         # 2) resultados de cada jugador + ficha de estadísticas de cada partido
         for pid, url in player_url.items():
+            if time.time() - t0 > args.deadline_min * 60:
+                log("flashscore jugadores: tiempo máximo alcanzado; se guarda lo descargado")
+                break
             name = targets[pid]
             res_url = url.rstrip("/") + "/resultados/"
             if not f.allowed(res_url):
@@ -179,7 +192,7 @@ def main():
                     goto(f"{BASE}/partido/{r['id']}/#/resumen-del-partido/estadisticas-del-partido/0")
                     date = parse_date(page.evaluate(DATE_JS))
                     try:
-                        page.wait_for_selector('[data-testid="wcl-statistics"], .stat__row', timeout=12000)
+                        page.wait_for_selector('[data-testid="wcl-statistics"], .stat__row', timeout=8000)
                         st = parse_stats(page.evaluate(EXTRACT_STATS_JS))
                     except Exception:  # noqa: BLE001
                         st = {"a": {}, "b": {}}
@@ -205,14 +218,10 @@ def main():
                 seen.add(r["id"])
                 done += 1
             log(f"  {name}: {done} partidos nuevos")
+            save()
         browser.close()
 
-    if new_rows:
-        OUT.parent.mkdir(parents=True, exist_ok=True)
-        with OUT.open("w", encoding="utf-8", newline="") as fh:
-            w = csv.DictWriter(fh, fieldnames=FIELDS)
-            w.writeheader()
-            w.writerows(existing + new_rows)
+    save()
     log(f"flashscore jugadores: {len(new_rows)} partidos nuevos en {OUT.name}")
 
 

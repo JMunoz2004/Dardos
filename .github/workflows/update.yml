@@ -100,7 +100,7 @@ jobs:
         if: inputs.flash_players == true
         working-directory: scripts
         run: |
-          python -u fetch_flashscore_players.py --max-matches 12 || echo "::warning::La descarga de jugadores desde Flashscore falló; se conservan los datos anteriores"
+          python -u fetch_flashscore_players.py --max-matches 10 --deadline-min 40 || echo "::warning::La descarga de jugadores desde Flashscore falló; se conservan los datos anteriores"
           python fetch_history.py --only csv
 
       - name: Resultados del Mundial
