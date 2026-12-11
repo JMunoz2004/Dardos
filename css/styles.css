@@ -383,3 +383,7 @@ body::after {
 .panel, .match, .quarter, .mkt, .table-wrap, .stat-grid { box-shadow: 0 1px 0 rgba(0,0,0,.02), 0 8px 24px -18px rgba(0,0,0,.35); }
 .top { background: color-mix(in srgb, var(--bg) 78%, transparent); }
 footer { border-top-color: color-mix(in srgb, var(--line) 70%, transparent); }
+.day-picker { flex-wrap: nowrap; }
+.day-picker select { flex: 1 1 auto; min-width: 0; font-weight: 600; }
+.day-picker .btn { font-size: 1.3rem; line-height: 1; padding: .35rem .8rem; }
+.day-picker .btn:disabled { opacity: .35; cursor: default; }

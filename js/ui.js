@@ -117,7 +117,8 @@ export function marketsBlock(ctx, pred, aId, bId, oddsEntry = {}) {
   const rows = marketRows(pred, names, oddsEntry, ctx.cfg);
   const groups = new Map();
   for (const r of rows) {
-    const key = r.market.startsWith('180s de') ? '180s por jugador' : r.market.startsWith('Media de') ? 'Media de cada jugador' : r.market;
+    // cada mercado en su tabla: 180s del partido, 180s de A, 180s de B y quién hace más van por separado
+    const key = r.market.startsWith('Media de') ? 'Media de cada jugador' : r.market;
     if (!groups.has(key)) groups.set(key, []);
     groups.get(key).push(r);
   }
@@ -129,7 +130,9 @@ export function marketsBlock(ctx, pred, aId, bId, oddsEntry = {}) {
       <td>${odds(r.fair)}</td>${hasOdds ? `<td>${r.odds ? odds(r.odds) : ''}</td><td class="${r.ev > 0 ? 'ev-pos' : 'ev-neg'}">${r.ev != null ? signed(100 * r.ev, 0) + '%' : ''}</td>` : ''}</tr>`).join('')}
     </tbody></table></section>`;
   const notes = {
-    '180s del partido': `<p class="muted" style="font-size:.82rem;margin:0 0 .3rem">Esperados: ${fmt(pred.s180.total.mean)} (${esc(names.a)} ${fmt(pred.s180.a.mean)}, ${esc(names.b)} ${fmt(pred.s180.b.mean)}).</p>`,
+    '180s del partido': `<p class="muted" style="font-size:.82rem;margin:0 0 .3rem">Esperados entre los dos: ${fmt(pred.s180.total.mean)}.</p>`,
+    [`180s de ${names.a}`]: `<p class="muted" style="font-size:.82rem;margin:0 0 .3rem">Esperados: ${fmt(pred.s180.a.mean)}.</p>`,
+    [`180s de ${names.b}`]: `<p class="muted" style="font-size:.82rem;margin:0 0 .3rem">Esperados: ${fmt(pred.s180.b.mean)}.</p>`,
     'Total de legs': `<p class="muted" style="font-size:.82rem;margin:0 0 .3rem">Legs esperados: ${fmt(pred.total_legs.mean)}.</p>`,
   };
   return `<div class="markets">${[...groups.entries()].map(([t, l]) => block(t, l, notes[t] || '')).join('')}</div>`;

@@ -72,9 +72,9 @@ export function marketRows(pred, names, odds = {}, cfg) {
   s180Lines('total', '180s del partido', 'total_180s', '');
   s180Lines('a', `180s de ${A}`, 'a_180s', '');
   s180Lines('b', `180s de ${B}`, 'b_180s', '');
-  rows.push(row('Más 180s', A, pred.s180.most.a, odds.most_180s?.a, thr));
-  rows.push(row('Más 180s', B, pred.s180.most.b, odds.most_180s?.b, thr));
-  rows.push(row('Más 180s', 'Empate', pred.s180.most.tie, odds.most_180s?.tie, thr));
+  rows.push(row('Quién hace más 180s', A, pred.s180.most.a, odds.most_180s?.a, thr));
+  rows.push(row('Quién hace más 180s', B, pred.s180.most.b, odds.most_180s?.b, thr));
+  rows.push(row('Quién hace más 180s', 'Empate', pred.s180.most.tie, odds.most_180s?.tie, thr));
 
   rows.push(row('Checkout 100+', 'Sí (cualquiera)', pred.co_100plus.any, odds.co_100plus?.yes, thr));
   rows.push(row('Checkout 170', 'Sí (cualquiera)', pred.co_170.any, odds.co_170?.yes, thr));
