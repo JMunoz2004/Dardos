@@ -9271,9 +9271,18 @@
   "christian-kist|luke-littler": {
     "w": [
       0,
-      1
+      2
     ],
     "last": [
+      {
+        "date": "2026-12-11",
+        "event": "Mundial 2026/27",
+        "score": [
+          0,
+          3
+        ],
+        "winner": "luke-littler"
+      },
       {
         "date": "2023-12-16",
         "event": "Mundial 2024",
@@ -26423,6 +26432,23 @@
       }
     ]
   },
+  "greg-ritchie|max-hopp": {
+    "w": [
+      0,
+      1
+    ],
+    "last": [
+      {
+        "date": "2026-12-11",
+        "event": "Mundial 2026/27",
+        "score": [
+          2,
+          3
+        ],
+        "winner": "max-hopp"
+      }
+    ]
+  },
   "haruki-muramatsu|peter-wright": {
     "w": [
       0,
@@ -32749,6 +32775,23 @@
           6
         ],
         "winner": "tom-bissell"
+      }
+    ]
+  },
+  "joe-cullen|tommy-morris": {
+    "w": [
+      1,
+      0
+    ],
+    "last": [
+      {
+        "date": "2026-12-11",
+        "event": "Mundial 2026/27",
+        "score": [
+          3,
+          1
+        ],
+        "winner": "joe-cullen"
       }
     ]
   },
