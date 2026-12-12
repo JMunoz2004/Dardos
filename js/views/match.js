@@ -34,7 +34,8 @@ export default function match(el, ctx, [mid]) {
       </div></section>
       ${res ? `<section><h2>Resultado</h2><p class="num" style="font-size:2.4rem;margin:0"><span class="pa">${res.score[0]}</span> – <span class="pb">${res.score[1]}</span></p>${s.a?.avg || s.b?.avg ? `<p>Medias: ${fmt(s.a?.avg, 2)} / ${fmt(s.b?.avg, 2)}</p>` : ''}</section>` : ''}
       ${pickBlock(ctx, m, res)}
-      <div class="notice">No hay datos de ${who} en las fuentes, así que este partido no tiene probabilidades ni mercados.</div>`;
+      <div class="notice">No hay datos de ${who} en las fuentes, así que no se calculan el ganador ni los mercados del partido en conjunto.</div>
+      ${playerOnlyMarkets(ctx, m)}`;
     return;
   }
   const pred = ctx.matchPred(mid) || ctx.simulate(m.a, m.b, m.round);
@@ -128,4 +129,17 @@ function pickBlock(ctx, m, res) {
     <h2 style="margin:.1rem 0 .3rem">Gana ${esc(P?.name)} ${hit}</h2>
     <p style="margin:0">${esc(P?.name)} tiene datos (nivel ${fmt(ctx.prof(pick).avg, 1)} de media${P?.seed ? `, cabeza de serie ${P.seed}` : ''}) y de ${esc(pname(ctx, other))} no hay ninguno, así que se le da como ganador. Es un criterio simple, sin probabilidad calculada.</p>
   </section>`;
+}
+
+/** Mercados solo del jugador con datos (sus 180s, checkouts y media). */
+function playerOnlyMarkets(ctx, m) {
+  const aNo = ctx.noData(m.a), bNo = ctx.noData(m.b);
+  if (aNo === bNo) return '';
+  const side = aNo ? 'b' : 'a';
+  const me = m[side], other = m[aNo ? 'a' : 'b'];
+  const cat = ctx.byId[other]?.category === 'ranked' ? 'un jugador del ranking 33-64' : 'un clasificado';
+  const pred = ctx.simulate(m.a, m.b, m.round);
+  return `<h2>Mercados de ${esc(pname(ctx, me))}</h2>
+    <p class="muted" style="font-size:.9rem;margin-top:-.2rem">Solo los suyos. Para saber cuántos legs dura el partido se supone que ${esc(pname(ctx, other))} juega al nivel típico de ${cat} (${fmt(ctx.prof(other).avg, 1)} de media), así que son estimaciones algo menos fiables que en un partido con datos de los dos. Esperados: ${fmt(pred.s180[side].mean)} 180s en unos ${fmt(pred.total_legs.mean)} legs.</p>
+    ${marketsBlock(ctx, pred, m.a, m.b, ctx.oddsFor(m.id), side)}`;
 }

@@ -217,6 +217,8 @@ Edita `data/odds.json` con cuotas **decimales**. `a` y `b` son los jugadores del
 }
 ```
 
+En los partidos en los que un jugador no tiene datos solo se calculan los mercados del otro: sus 180s (`a_180s` o `b_180s`), su media (`avg_a` o `avg_b`) y sus checkouts, con las claves `co_100plus_a`, `co_170_a` y `bull_finish_a` (o `_b`), por ejemplo `"co_170_a": { "yes": 12 }`.
+
 Pon solo los mercados que tengas. En el handicap, `line: 1.5` significa «−1.5 sets» para el lado que elijas. La web calcula la probabilidad implícita, el valor esperado (`probabilidad × cuota − 1`) y marca en latón lo que supere el umbral `value_threshold_ev` de `config.json` (5% por defecto). El archivo trae unas cuotas de **ejemplo**: bórralas al meter las tuyas.
 
 ---

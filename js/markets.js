@@ -31,7 +31,8 @@ const lineRow = (rows, market, pOver, o, thr, label = '') => {
  * Lista de filas {market, selection, p, fair, odds?, implied?, ev?, value?}
  * con TODOS los mercados del partido; si hay cuota en odds.json se añade la comparación.
  */
-export function marketRows(pred, names, odds = {}, cfg) {
+export function marketRows(pred, names, odds = {}, cfg, only = null) {
+  if (only) return playerOnlyRows(pred, names, odds, cfg, only);
   const thr = cfg?.model?.value_threshold_ev ?? 0.05;
   const A = names.a, B = names.b;
   const rows = [];
@@ -100,4 +101,31 @@ export function outrightRows(tourn, players, odds = {}, cfg) {
   return Object.entries(tourn.players)
     .map(([id, r]) => ({ ...row('Campeón', players[id]?.name || id, r.W, odds[id], thr), id }))
     .sort((x, y) => y.p - x.p);
+}
+
+/** Mercados de un solo jugador (partidos en los que el rival no tiene datos). */
+function playerOnlyRows(pred, names, odds, cfg, side) {
+  const thr = cfg?.model?.value_threshold_ev ?? 0.05;
+  const nm = names[side];
+  const key = side === 'a' ? 'a' : 'b';
+  const rows = [];
+  const lines = new Set(pred.s180[key].lines.map((l) => l.line));
+  const ok = odds[`${key}_180s`];
+  if (ok?.line) lines.add(ok.line);
+  for (const line of [...lines].sort((x, y) => x - y)) {
+    const o = ok?.line === line ? ok : { line };
+    lineRow(rows, `180s de ${nm}`, overFromDist(pred.dist[`s180_${key}`], line), o, thr);
+  }
+  rows.push(row(`Checkouts de ${nm}`, 'Algún checkout de 100+', pred.co_100plus[key], odds[`co_100plus_${key}`]?.yes, thr));
+  rows.push(row(`Checkouts de ${nm}`, 'Algún 170', pred.co_170[key], odds[`co_170_${key}`]?.yes, thr));
+  rows.push(row(`Checkouts de ${nm}`, 'Algún cierre en bull', pred.bull_finish[key], odds[`bull_finish_${key}`]?.yes, thr));
+  const av = pred.average[key];
+  const al = new Set(av.lines.map((l) => l.line));
+  const oa = odds[`avg_${key}`];
+  if (oa?.line) al.add(oa.line);
+  for (const line of [...al].sort((x, y) => x - y)) {
+    const o = oa?.line === line ? oa : { line };
+    lineRow(rows, `Media de ${nm}`, 1 - normCdf((line - av.mean) / pred.average.sd), o, thr);
+  }
+  return rows;
 }

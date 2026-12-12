@@ -112,13 +112,13 @@ export function candidates(ctx, m, side) {
 }
 
 /** Bloque completo de mercados de un partido. */
-export function marketsBlock(ctx, pred, aId, bId, oddsEntry = {}) {
+export function marketsBlock(ctx, pred, aId, bId, oddsEntry = {}, only = null) {
   const names = { a: pname(ctx, aId), b: pname(ctx, bId) };
-  const rows = marketRows(pred, names, oddsEntry, ctx.cfg);
+  const rows = marketRows(pred, names, oddsEntry, ctx.cfg, only);
   const groups = new Map();
   for (const r of rows) {
     // cada mercado en su tabla: 180s del partido, 180s de A, 180s de B y quién hace más van por separado
-    const key = r.market.startsWith('Media de') ? 'Media de cada jugador' : r.market;
+    const key = !only && r.market.startsWith('Media de') ? 'Media de cada jugador' : r.market;
     if (!groups.has(key)) groups.set(key, []);
     groups.get(key).push(r);
   }
