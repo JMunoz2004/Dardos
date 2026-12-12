@@ -60,6 +60,7 @@ export default function match(el, ctx, [mid]) {
         <div class="fact"><b>${odds(1 / pred.winner.a)} / ${odds(1 / pred.winner.b)}</b><span>Cuota justa</span></div>
         <div class="fact"><b>${pct(pred.exact, 1)}</b><span>Cálculo exacto (Monte Carlo ${pct(pred.winner.a, 1)})</span></div>
         <div class="fact"><b>${ctx.pressure ? 'Activado' : 'Desactivado'}</b><span>Factor presión</span></div>
+        ${sessionFact(ctx, m)}
       </div></div>
     </div></section>
     ${resultBlock}
@@ -142,4 +143,12 @@ function playerOnlyMarkets(ctx, m) {
   return `<h2>Mercados de ${esc(pname(ctx, me))}</h2>
     <p class="muted" style="font-size:.9rem;margin-top:-.2rem">Solo los suyos. Para saber cuántos legs dura el partido se supone que ${esc(pname(ctx, other))} juega al nivel típico de ${cat} (${fmt(ctx.prof(other).avg, 1)} de media), así que son estimaciones algo menos fiables que en un partido con datos de los dos. Esperados: ${fmt(pred.s180[side].mean)} 180s en unos ${fmt(pred.total_legs.mean)} legs.</p>
     ${marketsBlock(ctx, pred, m.a, m.b, ctx.oddsFor(m.id), side)}`;
+}
+
+function sessionFact(ctx, m) {
+  const ses = ctx.sessionOf(m.scheduled_utc);
+  if (!ses) return '';
+  const ea = ctx.byId[m.a]?.stats?.session?.[ses]?.effect || 0, eb = ctx.byId[m.b]?.stats?.session?.[ses]?.effect || 0;
+  const on = ctx.cfg.model.session_factor;
+  return `<div class="fact"><b>${ses === 'tarde' ? 'Tarde' : 'Noche'}${on && (ea || eb) ? ` <span class="pa">${signed(ea, 1)}</span> / <span class="pb">${signed(eb, 1)}</span>` : ''}</b><span>${on ? (ea || eb ? 'Ajuste horario de nivel' : 'Sin ajuste horario aún') : 'Factor horario apagado'}</span></div>`;
 }

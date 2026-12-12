@@ -75,6 +75,7 @@ export default async function player(el, ctx, [id]) {
     ${statsGrid}
     ${ctx.noData(id) || out ? '' : pathBlock(ctx, id, tp)}
     <div class="two-col">${tournBlock}${ctx.noData(id) ? '' : pressureBlock}</div>
+    ${sessionBlock(ctx, p)}
     <section><h2>Evolución</h2><div class="chart-box"><canvas id="chart" aria-label="Media y checkout por mes"></canvas></div><p id="chart-note" class="muted" style="font-size:.85rem"></p></section>
     ${histBlock}
     <section><h2>Últimos partidos</h2><div id="recent"><p class="muted">Cargando…</p></div></section>
@@ -168,4 +169,18 @@ function pathBlock(ctx, id, tp) {
       <span class="p">${pct(st.reach)}</span></a>`).join('')}
       <div class="path-step"><span class="r" style="color:var(--brass)">Campeón</span><span class="who"></span><span class="p" style="color:var(--brass)">${pct(tp.W || 0, 1)}</span></div>
     </div></section>`;
+}
+
+function sessionBlock(ctx, p) {
+  const ses = p.stats?.session;
+  if (!ses) return '';
+  const cell = (k, lbl) => `<div><b>${ses[k]?.avg != null ? fmt(ses[k].avg, 2) : '—'}</b><span>${lbl}, ${ses[k]?.n || 0} partido${ses[k]?.n === 1 ? '' : 's'}</span></div>`;
+  const e = ses.tarde?.effect || 0;
+  const txt = !(ses.tarde?.n && ses.noche?.n)
+    ? 'Solo ha jugado en una de las dos sesiones, así que todavía no se le aplica ningún ajuste.'
+    : Math.abs(e) < 0.05 ? 'Rinde prácticamente igual por la tarde que por la noche.'
+      : `Rinde mejor por la ${e > 0 ? 'tarde' : 'noche'}: el modelo le suma ${fmt(Math.abs(e), 2)} puntos de nivel en esa sesión y se los resta en la otra (peso ${pct(ses.weight || 0)} por los pocos partidos).`;
+  return `<section class="panel" style="margin-top:1.5rem"><h2>Rendimiento por horario en este Mundial</h2>
+    <div class="stat-grid" style="margin:.4rem 0 .6rem">${cell('tarde', 'Media por la tarde (12:30 en Londres)')}${cell('noche', 'Media por la noche (19:00 en Londres)')}</div>
+    <p style="margin:0">${txt}${ctx.cfg.model.session_factor ? '' : ' El interruptor «Horario» está apagado, así que ahora mismo no se usa.'}</p></section>`;
 }

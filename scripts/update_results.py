@@ -149,6 +149,8 @@ def main():
                 continue
             entry = dict(cur or {})
             entry.update({"score": score, "source": m.get("_src", used)})
+            if m.get("start_utc"):
+                entry["start_utc"] = m["start_utc"]
             stats = entry.get("stats") or {"a": {}, "b": {}}
             if avg[0]:
                 stats.setdefault("a", {})["avg"] = avg[0]
@@ -165,6 +167,28 @@ def main():
         added += new_this_pass
         if not new_this_pass:
             break
+
+    # Horario de los próximos partidos (Flashscore) → data/schedule.json
+    fs_src = next((x for x in sources if x["name"] == "flashscore" and x.get("fixtures_url")), None)
+    if fs_src and f.allowed(fs_src["fixtures_url"]):
+        from sources import flashscore as fsmod
+        fx = fsmod.fetch_fixtures(fs_src["fixtures_url"], log=log)
+        if fx:
+            sched = read_json(DATA / "schedule.json", {"matches": {}}) or {"matches": {}}
+            pairs = bp.resolve_bracket(draw, results)
+            idx = {frozenset(x["key_pair"]): x["start_utc"] for x in fx}
+            n_new = 0
+            for mid, (a, b) in pairs.items():
+                if not a or not b or mid in results["results"]:
+                    continue
+                t = idx.get(frozenset((name_key(names.get(a, a)), name_key(names.get(b, b)))))
+                if t and sched["matches"].get(mid) != t:
+                    sched["matches"][mid] = t
+                    n_new += 1
+            if n_new:
+                sched["updated_utc"] = now_utc()
+                write_json(DATA / "schedule.json", sched)
+            log(f"horario: {n_new} partidos con hora nueva")
 
     order = ["R1", "R2", "R3", "R4", "QF", "SF", "F"]
     results["results"] = dict(sorted(results["results"].items(),

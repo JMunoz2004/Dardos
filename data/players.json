@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-12T08:27:57Z",
+  "generated_utc": "2026-12-12T16:40:48Z",
   "reference_date": "2026-12-12",
   "avg_vol_pop": 6.265,
   "n_matches_history": 10028,
@@ -45,6 +45,18 @@
         "matches": 206,
         "matches_with_avg": 206,
         "source": "histórico",
+        "session": {
+          "tarde": {
+            "n": 0,
+            "avg": null,
+            "effect": 0.0
+          },
+          "noche": {
+            "n": 1,
+            "avg": 102.1,
+            "effect": 0.0
+          }
+        },
         "avg_vol": 6.873,
         "avg_vol_n": 201
       },
@@ -17989,6 +18001,18 @@
         "matches": 292,
         "matches_with_avg": 290,
         "source": "histórico",
+        "session": {
+          "tarde": {
+            "n": 0,
+            "avg": null,
+            "effect": 0.0
+          },
+          "noche": {
+            "n": 1,
+            "avg": 96.96,
+            "effect": 0.0
+          }
+        },
         "avg_vol": 6.846,
         "avg_vol_n": 285
       },
@@ -22334,6 +22358,18 @@
         "matches": 54,
         "matches_with_avg": 54,
         "source": "histórico",
+        "session": {
+          "tarde": {
+            "n": 0,
+            "avg": null,
+            "effect": 0.0
+          },
+          "noche": {
+            "n": 1,
+            "avg": 91.75,
+            "effect": 0.0
+          }
+        },
         "avg_vol": 7.625,
         "avg_vol_n": 49
       },
@@ -28416,6 +28452,18 @@
         "matches": 64,
         "matches_with_avg": 64,
         "source": "histórico",
+        "session": {
+          "tarde": {
+            "n": 0,
+            "avg": null,
+            "effect": 0.0
+          },
+          "noche": {
+            "n": 1,
+            "avg": 94.98,
+            "effect": 0.0
+          }
+        },
         "avg_vol": 5.994,
         "avg_vol_n": 59
       },
@@ -33739,6 +33787,18 @@
         "matches": 103,
         "matches_with_avg": 103,
         "source": "histórico",
+        "session": {
+          "tarde": {
+            "n": 0,
+            "avg": null,
+            "effect": 0.0
+          },
+          "noche": {
+            "n": 1,
+            "avg": 97.73,
+            "effect": 0.0
+          }
+        },
         "avg_vol": 5.67,
         "avg_vol_n": 98
       },
@@ -42463,7 +42523,19 @@
         "legs_won": null,
         "matches": 4,
         "matches_with_avg": 4,
-        "source": "pocos datos"
+        "source": "pocos datos",
+        "session": {
+          "tarde": {
+            "n": 0,
+            "avg": null,
+            "effect": 0.0
+          },
+          "noche": {
+            "n": 1,
+            "avg": 91.54,
+            "effect": 0.0
+          }
+        }
       },
       "form": {
         "last10": [

@@ -4,7 +4,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { buildProfiles, resolveBracket, simulateMatch, simulateTournament, unknownProfile } from '../js/model.js';
+import { buildProfiles, resolveBracket, simulateMatch, simulateTournament, unknownProfile, sessionOf } from '../js/model.js';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const read = (f, d) => (fs.existsSync(path.join(ROOT, 'data', f)) ? JSON.parse(fs.readFileSync(path.join(ROOT, 'data', f), 'utf8')) : d);
@@ -14,6 +14,9 @@ const cfg = read('config.json');
 const players = read('players.json');
 const draw = read('draw.json');
 const results = read('results.json', { results: {} });
+// horario de rondas posteriores (Flashscore) → hora del partido
+const schedule = read('schedule.json', { matches: {} }).matches || {};
+for (const m of draw.matches) if (!m.scheduled_utc && schedule[m.id]) m.scheduled_utc = schedule[m.id];
 if (fast) { cfg.model.simulations = 2000; cfg.model.tournament_simulations = 4000; }
 
 const profiles = buildProfiles(players, cfg);
@@ -34,8 +37,9 @@ for (const m of Object.values(bracket)) {
   const A = prof(m.a), B = prof(m.b), seed = seedOf(m.id);
   matches[m.id] = {
     a: m.a, b: m.b, round: m.round,
-    with: round(simulateMatch(A, B, cfg, m.round, { pressure: true, seed })),
-    without: round(simulateMatch(A, B, cfg, m.round, { pressure: false, seed })),
+    session: sessionOf(m.scheduled_utc),
+    with: round(simulateMatch(A, B, cfg, m.round, { pressure: true, seed, session: sessionOf(m.scheduled_utc) })),
+    without: round(simulateMatch(A, B, cfg, m.round, { pressure: false, seed, session: sessionOf(m.scheduled_utc) })),
   };
   n++;
 }
@@ -45,7 +49,7 @@ const tournament = {
 };
 
 const resultsKey = Object.entries(results.results || {}).map(([k, r]) => `${k}:${(r.score || []).join('-')}`).sort().join(',');
-const out = { generated_utc: new Date().toISOString().replace(/\.\d+Z$/, 'Z'), results_key: resultsKey, simulations: cfg.model.simulations,
+const out = { generated_utc: new Date().toISOString().replace(/\.\d+Z$/, 'Z'), results_key: resultsKey, session_factor: !!cfg.model.session_factor, simulations: cfg.model.simulations,
   tournament_simulations: cfg.model.tournament_simulations, matches, tournament };
 const file = path.join(ROOT, 'data', 'predictions.json');
 const body = (o) => JSON.stringify({ ...o, generated_utc: null });

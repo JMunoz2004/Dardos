@@ -3,6 +3,8 @@
 import { normCdf } from './model.js';
 
 export const fair = (p) => (p > 0 ? 1 / p : Infinity);
+const CO_ORDER = ['<100', '100-129', '130-149', '150-169', '170'];
+const ordered = (obj) => CO_ORDER.filter((k) => obj && k in obj).map((k) => [k, obj[k]]);
 
 /** P(X > line) a partir de una distribución discreta {valor: prob}. */
 export function overFromDist(dist, line) {
@@ -77,10 +79,17 @@ export function marketRows(pred, names, odds = {}, cfg, only = null) {
   rows.push(row('Quién hace más 180s', B, pred.s180.most.b, odds.most_180s?.b, thr));
   rows.push(row('Quién hace más 180s', 'Empate', pred.s180.most.tie, odds.most_180s?.tie, thr));
 
-  rows.push(row('Checkout 100+', 'Sí (cualquiera)', pred.co_100plus.any, odds.co_100plus?.yes, thr));
+  rows.push(row('Checkout 100+ en el partido', 'Sí (cualquiera)', pred.co_100plus.any, odds.co_100plus?.yes, thr));
   rows.push(row('Checkout 170', 'Sí (cualquiera)', pred.co_170.any, odds.co_170?.yes, thr));
   rows.push(row('Cierre en bull', 'Sí (cualquiera)', pred.bull_finish.any, odds.bull_finish?.yes, thr));
-  for (const [k, p] of Object.entries(pred.highest_co)) rows.push(row('Checkout más alto', k, p, odds.highest_co?.[k], thr));
+  for (const [k, p] of ordered(pred.highest_co)) rows.push(row('Checkout más alto del partido', k, p, odds.highest_co?.[k], thr));
+  // Por jugador: salida de 100+ y salida más alta
+  for (const [side, nm] of [['a', A], ['b', B]]) {
+    rows.push(row(`Salida de 100+ de ${nm}`, 'Sí', pred.co_100plus[side], odds[`co_100plus_${side}`]?.yes, thr));
+    rows.push(row(`Salida de 100+ de ${nm}`, 'No', 1 - pred.co_100plus[side], odds[`co_100plus_${side}`]?.no, thr));
+    const hb = pred[`highest_co_${side}`];
+    if (hb) for (const [k, p] of ordered(hb)) rows.push(row(`Salida más alta de ${nm}`, k, p, odds[`highest_co_${side}`]?.[k], thr));
+  }
   rows.push(row('Nueve dardos', 'Sí', pred.nine_darter, odds.nine_darter?.yes, thr));
 
   for (const [side, nm, key] of [['a', A, 'avg_a'], ['b', B, 'avg_b']]) {
@@ -116,7 +125,10 @@ function playerOnlyRows(pred, names, odds, cfg, side) {
     const o = ok?.line === line ? ok : { line };
     lineRow(rows, `180s de ${nm}`, overFromDist(pred.dist[`s180_${key}`], line), o, thr);
   }
-  rows.push(row(`Checkouts de ${nm}`, 'Algún checkout de 100+', pred.co_100plus[key], odds[`co_100plus_${key}`]?.yes, thr));
+  rows.push(row(`Salida de 100+ de ${nm}`, 'Sí', pred.co_100plus[key], odds[`co_100plus_${key}`]?.yes, thr));
+  rows.push(row(`Salida de 100+ de ${nm}`, 'No', 1 - pred.co_100plus[key], odds[`co_100plus_${key}`]?.no, thr));
+  const hb = pred[`highest_co_${key}`];
+  if (hb) for (const [k, p] of ordered(hb)) rows.push(row(`Salida más alta de ${nm}`, k, p, odds[`highest_co_${key}`]?.[k], thr));
   rows.push(row(`Checkouts de ${nm}`, 'Algún 170', pred.co_170[key], odds[`co_170_${key}`]?.yes, thr));
   rows.push(row(`Checkouts de ${nm}`, 'Algún cierre en bull', pred.bull_finish[key], odds[`bull_finish_${key}`]?.yes, thr));
   const av = pred.average[key];

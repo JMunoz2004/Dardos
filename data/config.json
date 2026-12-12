@@ -108,7 +108,8 @@
       "url": "https://www.flashscore.es/dardos/mundial/mundial-pdc/resultados/",
       "stats": true,
       "max_stats": 24,
-      "note": "Los términos de uso de Flashscore prohíben el scraping; se usa por decisión del dueño del repo. Quítala de esta lista para desactivarla."
+      "note": "Los términos de uso de Flashscore prohíben el scraping; se usa por decisión del dueño del repo. Quítala de esta lista para desactivarla.",
+      "fixtures_url": "https://www.flashscore.es/dardos/mundial/mundial-pdc/partidos/"
     },
     {
       "name": "wikipedia"
@@ -185,6 +186,8 @@
         "Mínimo de partidos con media para tener datos: 3 (log-loss 0,5842 → 0,5824 frente al mínimo anterior de 5; con 1 o 2 empeora)."
       ]
     },
-    "player_volatility": false
+    "player_volatility": false,
+    "session_factor": true,
+    "session_shrinkage_k": 3
   }
 }

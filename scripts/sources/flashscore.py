@@ -87,6 +87,48 @@ def name_key(name: str) -> str:
     return re.sub(r"[^a-z]", "", "".join(surname).lower()) + "-" + initial.lower()
 
 
+def parse_time(txt: str | None, season_start_year: int = 2026) -> str | None:
+    """'11.12. 20:00' (página en UTC) → '2026-12-11T20:00:00Z'. Diciembre = año de inicio; enero = siguiente."""
+    m = re.search(r"(\d{1,2})\.(\d{1,2})\.(?:(\d{2,4}))?\s+(\d{1,2}):(\d{2})", txt or "")
+    if not m:
+        return None
+    d, mo, y, hh, mm = m.groups()
+    year = int(y) if y and len(y) == 4 else season_start_year + (1 if int(mo) < 7 else 0)
+    return f"{year}-{int(mo):02d}-{int(d):02d}T{int(hh):02d}:{mm}:00Z"
+
+
+def fetch_fixtures(url: str, timeout_ms: int = 45000, log=print) -> list[dict] | None:
+    """Próximos partidos con su hora (UTC): [{home, away, key_pair, start_utc}]."""
+    try:
+        from playwright.sync_api import sync_playwright
+    except ImportError:
+        return None
+    with sync_playwright() as p:
+        browser = p.chromium.launch(headless=True)
+        page = browser.new_page(locale="es-ES", timezone_id="UTC")
+        try:
+            page.goto(url, wait_until="domcontentloaded", timeout=timeout_ms)
+            for sel in ("#onetrust-reject-all-handler", "#onetrust-accept-btn-handler"):
+                if page.locator(sel).count():
+                    page.locator(sel).first.click()
+                    break
+            page.wait_for_selector('[id^="g_"]', timeout=timeout_ms)
+            raw = page.evaluate(EXTRACT_ROWS_JS)
+        except Exception as e:  # noqa: BLE001
+            log(f"flashscore horario: {type(e).__name__}")
+            browser.close()
+            return None
+        browser.close()
+    out = []
+    for r in raw:
+        t = parse_time(r.get("time"))
+        if r.get("home") and r.get("away") and t:
+            out.append({"home": r["home"], "away": r["away"], "start_utc": t,
+                        "key_pair": (name_key(r["home"]), name_key(r["away"]))})
+    log(f"flashscore horario: {len(out)} partidos programados")
+    return out
+
+
 def _num(v: str, kind):
     v = (v or "").replace(",", ".").replace("%", "").strip()
     m = re.search(r"\d+(?:\.\d+)?", v)
@@ -124,7 +166,7 @@ def fetch(url: str, want_stats: set[str] | None = None, max_stats: int = 20, tim
     rows = None
     with sync_playwright() as p:
         browser = p.chromium.launch(headless=True)
-        page = browser.new_page(locale="es-ES")
+        page = browser.new_page(locale="es-ES", timezone_id="UTC")  # horas de la página en UTC
         try:
             page.goto(url, wait_until="domcontentloaded", timeout=timeout_ms)
             for sel in ("#onetrust-reject-all-handler", "#onetrust-accept-btn-handler"):
@@ -160,6 +202,7 @@ def fetch(url: str, want_stats: set[str] | None = None, max_stats: int = 20, tim
                 continue
             mid = (r.get("id") or "").split("_")[-1]
             rows.append({"id": mid, "round": r.get("round"), "home": r["home"], "away": r["away"], "score": [sh, sa],
+                         "start_utc": parse_time(r.get("time")),
                          "key_pair": (name_key(r["home"]), name_key(r["away"])), "avg": [None, None]})
         log(f"flashscore: {len(rows)} partidos terminados en la página")
 

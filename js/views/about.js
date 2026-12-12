@@ -31,7 +31,7 @@ export default function about(el, ctx) {
     <ul>
       <li><b>Ganador, resultado exacto, total de sets, hándicap, total de legs, primer set y primer leg</b>: salen directamente de las simulaciones.</li>
       <li><b>180s</b>: en cada simulación, los 180s de cada jugador siguen una binomial negativa con media = legs jugados × sus 180s por leg (dispersión ${m.s180_dispersion}). De ahí el total, cada jugador y quién hace más.</li>
-      <li><b>Checkouts</b>: en cada leg ganado se sortea el cierre según la frecuencia del jugador de cierres de 100+, de 170 y en bull (ajustadas hacia la media del circuito si tiene pocos legs). Así salen la probabilidad de 100+, de 170, de bull y los rangos del cierre más alto.</li>
+      <li><b>Checkouts y salidas por jugador</b> (salida de 100+, salida más alta por rangos): en cada leg ganado se sortea el cierre según la frecuencia del jugador de cierres de 100+, de 170 y en bull (ajustadas hacia la media del circuito si tiene pocos legs). Así salen la probabilidad de 100+, de 170, de bull y los rangos del cierre más alto.</li>
       <li><b>Nueve dardos</b>: probabilidad por leg ajustada por nivel y por sus nueve dardos históricos, multiplicada por los legs que se juegan.</li>
       <li><b>Media de cada jugador</b>: normal centrada en su nivel, con una dispersión que baja cuantos más legs tiene el partido.</li>
     </ul>
@@ -49,6 +49,9 @@ export default function about(el, ctx) {
       <li>Remontadas y ventajas perdidas: 5%.</li>
     </ul>
     <p>Para que nadie tenga un índice extremo con pocos partidos, el valor se multiplica por n / (n + ${m.pressure_shrinkage_k}), donde n son sus partidos de presión alta, y se limita a ±5. En la simulación pesa según la ronda (de ${m.pressure_weight_by_round.R1} en primera ronda a ${m.pressure_weight_by_round.F} en la final) y se multiplica por ${m.pressure_decider_multiplier} en el set decisivo y en los legs que deciden un set. Con el interruptor de arriba puedes activarlo y ver cuánto cambian las predicciones. Viene <b>desactivado</b> porque en el backtest no mejora el modelo (ver más abajo).</p>
+
+    <h2>4 bis. Factor horario (tarde o noche)</h2>
+    <p>Algunos jugadores rinden mejor en la sesión de tarde (12:30 en Londres) y otros en la de noche (19:00). El histórico de Wikipedia no trae horas, así que el efecto se calcula solo con los partidos de este Mundial, cuya hora sí da Flashscore. Para cada jugador que haya jugado en las dos sesiones: efecto = peso × (media de tarde − media de noche) / 2, donde el peso es n / (n + ${m.session_shrinkage_k ?? 3}) con n el número efectivo de partidos, y con un tope de ±2 puntos de nivel. Se suma en una sesión y se resta en la otra, y mueve tanto la probabilidad de ganar como la media esperada. Hasta que un jugador no juega en las dos sesiones, su ajuste es 0. Como no hay histórico para validarlo con el backtest, se puede apagar con el interruptor «Horario».</p>
 
     <h2>5. El torneo completo</h2>
     <p>Se simula el cuadro ${m.tournament_simulations.toLocaleString('es-ES')} veces. Los partidos ya jugados usan el resultado real de <code>results.json</code> y solo se simula lo que falta. De ahí sale la probabilidad de cada jugador de llegar a cada ronda y de ganar el Mundial, y los rivales más probables de cada cruce aún no decidido.</p>

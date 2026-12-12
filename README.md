@@ -219,6 +219,8 @@ Edita `data/odds.json` con cuotas **decimales**. `a` y `b` son los jugadores del
 
 En los partidos en los que un jugador no tiene datos solo se calculan los mercados del otro: sus 180s (`a_180s` o `b_180s`), su media (`avg_a` o `avg_b`) y sus checkouts, con las claves `co_100plus_a`, `co_170_a` y `bull_finish_a` (o `_b`), por ejemplo `"co_170_a": { "yes": 12 }`.
 
+Salidas por jugador: `"co_100plus_a": { "yes": 1.9, "no": 1.9 }` y `"highest_co_a": { "<100": 2.2, "100-129": 3.3, "130-149": 7.5, "150-169": 12, "170": 50 }` (o `_b`).
+
 Pon solo los mercados que tengas. En el handicap, `line: 1.5` significa «−1.5 sets» para el lado que elijas. La web calcula la probabilidad implícita, el valor esperado (`probabilidad × cuota − 1`) y marca en latón lo que supere el umbral `value_threshold_ev` de `config.json` (5% por defecto). El archivo trae unas cuotas de **ejemplo**: bórralas al meter las tuyas.
 
 ---
@@ -233,6 +235,9 @@ Todos los parámetros están en `data/config.json → model` y se explican en la
 - `pressure_shrinkage_k`: cuántos partidos hacen falta para fiarse del índice.
 
 Tras cambiarlos, el backtest (lunes y jueves, o a mano) te dice si el modelo mejora: menor Brier y log-loss es mejor.
+
+### Factor horario (tarde/noche)
+`data/config.json → model.session_factor` (y el interruptor «Horario» de la web). Usa la hora real de cada partido de este Mundial (Flashscore) y el horario de los próximos, que se guarda en `data/schedule.json`. Solo ajusta a los jugadores que han jugado en las dos sesiones, con un peso n/(n+`session_shrinkage_k`) y un tope de ±2 puntos. No se puede validar con el backtest porque el histórico no tiene horas.
 
 ### Calibración automática de parámetros
 El workflow **«Calibrar el modelo (diagnóstico)»** (pestaña Actions → Run workflow) reconstruye para cada Mundial desde 2016 las estadísticas con datos anteriores a él y prueba una rejilla de parámetros. Muestra en el log qué combinación predice mejor; no cambia nada por sí solo. En local: `python scripts/calibrate.py --half-lives 365 540`.

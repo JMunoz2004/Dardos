@@ -1,5 +1,5 @@
 // Arranque: carga los JSON del repo, prepara el contexto compartido y enruta por hash.
-import { buildProfiles, resolveBracket, simulateMatch, simulateTournament, unknownProfile } from './model.js';
+import { buildProfiles, resolveBracket, simulateMatch, simulateTournament, unknownProfile, sessionOf } from './model.js';
 import { marketRows } from './markets.js';
 import { esc, setActiveTab } from './ui.js';
 import home from './views/home.js';
@@ -36,6 +36,10 @@ async function load() {
     getJSON('results.json', { results: {} }), getJSON('odds.json', { matches: {}, outright: {} }),
     getJSON('predictions.json', null), getJSON('h2h.json', {}), getJSON('backtest.json', null), getJSON('meta.json', {}),
   ]);
+  const schedule = (await getJSON('schedule.json', { matches: {} })).matches || {};
+  for (const m of draw.matches) if (!m.scheduled_utc && schedule[m.id]) m.scheduled_utc = schedule[m.id];
+  const sessionDefault = !!cfg.model.session_factor;
+  cfg.model.session_factor = store.get('oche-session', sessionDefault ? '1' : '0') === '1';
   const byId = Object.fromEntries(playersJson.players.map((p) => [p.id, p]));
   for (const [id, p] of Object.entries(draw.players)) if (!byId[id]) byId[id] = { id, name: p.name, seed: p.seed, category: p.category };
   const profiles = buildProfiles(playersJson, cfg);
@@ -43,6 +47,8 @@ async function load() {
   // Las predicciones precalculadas solo valen si se hicieron con estos mismos resultados
   const resultsKey = Object.entries(results.results || {}).map(([k, r]) => `${k}:${(r.score || []).join('-')}`).sort().join(',');
   const predFresh = !!predictions && (predictions.results_key ?? '') === resultsKey;
+  // las precalculadas valen si el interruptor de horario coincide con el del precálculo
+  const sameSession = () => !!predictions && !!predictions.session_factor === !!cfg.model.session_factor;
 
   const ctx = {
     cfg, playersJson, players: playersJson.players, byId, draw, results, odds: oddsJson, predictions, h2h: h2hJson,
@@ -54,23 +60,25 @@ async function load() {
     hasData(m) { return !!(m && m.a && m.b && !this.noData(m.a) && !this.noData(m.b)); },
     prof(id) { return profiles[id] || (profiles[id] = unknownProfile(id, cfg, byId[id]?.category)); },
     variant() { return this.pressure ? 'with' : 'without'; },
-    simulate(aId, bId, round, n) {
-      const key = `${aId}|${bId}|${round}|${this.pressure}|${n || ''}`;
+    simulate(aId, bId, round, n, session = null) {
+      const key = `${aId}|${bId}|${round}|${this.pressure}|${n || ''}|${session || ''}|${cfg.model.session_factor}`;
       if (!this._live.has(key)) {
-        this._live.set(key, simulateMatch(this.prof(aId), this.prof(bId), cfg, round, { pressure: this.pressure, n: n || cfg.model.simulations }));
+        this._live.set(key, simulateMatch(this.prof(aId), this.prof(bId), cfg, round, { pressure: this.pressure, n: n || cfg.model.simulations, session }));
       }
       return this._live.get(key);
     },
+    sessionOf,
     matchPred(mid, { liveIfMissing = true } = {}) {
       const m = br[mid];
       if (!m || !m.a || !m.b || !this.hasData(m)) return null;
       const pre = predictions?.matches?.[mid];
-      if (pre && pre.a === m.a && pre.b === m.b) return pre[this.variant()];
-      return liveIfMissing || !m.winner ? this.simulate(m.a, m.b, m.round, liveIfMissing ? undefined : 3000) : null;
+      if (pre && pre.a === m.a && pre.b === m.b && sameSession()) return pre[this.variant()];
+      return liveIfMissing || !m.winner ? this.simulate(m.a, m.b, m.round, liveIfMissing ? undefined : 3000, sessionOf(m.scheduled_utc)) : null;
     },
     tournament() {
-      const v = this.variant();
-      if (predFresh && predictions?.tournament?.[v]) return predictions.tournament[v];
+      let v = this.variant();
+      if (predFresh && sameSession() && predictions?.tournament?.[v]) return predictions.tournament[v];
+      v = `${v}|${cfg.model.session_factor}`;
       if (!this._tourn[v]) this._tourn[v] = simulateTournament(draw, results, profiles, cfg, { pressure: this.pressure, n: 6000 });
       return this._tourn[v];
     },
@@ -121,6 +129,16 @@ async function main() {
     store.set('oche-pressure', ctx.pressure ? '1' : '0');
     route(false);
   });
+  const stoggle = document.getElementById('session-toggle');
+  if (stoggle) {
+    stoggle.checked = !!ctx.cfg.model.session_factor;
+    stoggle.addEventListener('change', () => {
+      ctx.cfg.model.session_factor = stoggle.checked;
+      store.set('oche-session', stoggle.checked ? '1' : '0');
+      ctx._value.clear();
+      route(false);
+    });
+  }
   document.getElementById('theme-toggle').addEventListener('click', () => {
     const root = document.documentElement;
     const dark = root.dataset.theme ? root.dataset.theme === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches;

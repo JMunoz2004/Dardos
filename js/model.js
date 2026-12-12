@@ -65,8 +65,10 @@ export function buildProfile(p, cfg, popVol = null) {
   // volatilidad relativa del jugador (EWMA de sus medias / media de la población)
   const vol = num(s && s.avg_vol);
   const volRel = vol && popVol ? clamp(vol / popVol, 0.6, 1.6) : 1;
+  const ses = (s && s.session) || {};
   return {
     id: p.id, name: p.name, seed: p.seed ?? null, hasData, volRel,
+    session: { tarde: num(ses.tarde && ses.tarde.effect) ?? 0, noche: num(ses.noche && ses.noche.effect) ?? 0 },
     avg,
     co,
     rating: avg + m.checkout_weight * (co - m.checkout_ref),
@@ -123,6 +125,12 @@ export function legTable(A, B, cfg, roundId, pressure, delta = 0) {
 // Cuadratura de Gauss-Hermite (7 puntos) para integrar la forma del día ~ N(0, σ)
 const GH_X = [-2.6519613568352334, -1.6735516287674714, -0.8162878828589647, 0, 0.8162878828589647, 1.6735516287674714, 2.6519613568352334];
 const GH_W = [0.0009717812450995192, 0.05451558281912703, 0.4256072526101278, 0.8102646175568073, 0.4256072526101278, 0.05451558281912703, 0.0009717812450995192];
+/** Ventaja de rating de A sobre B por la sesión (tarde/noche), si el factor horario está activo. */
+export function sessionDelta(A, B, cfg, session) {
+  if (!session || !cfg.model.session_factor) return 0;
+  return (A.session?.[session] ?? 0) - (B.session?.[session] ?? 0);
+}
+
 const dayDiffSd = (cfg, A, B) => {
   const base = cfg.model.day_sd ?? 0;
   if (!cfg.model.player_volatility || !A || !B) return base * Math.SQRT2;
@@ -162,12 +170,13 @@ function setWinProb(T, cfg, aStarts, deciding) {
   return f(0, 0);
 }
 
-export function matchWinProbExact(A, B, cfg, roundId, pressure = true) {
+export function matchWinProbExact(A, B, cfg, roundId, pressure = true, session = null) {
   const sd = dayDiffSd(cfg, A, B);
-  if (!sd) return matchWinProbGiven(A, B, cfg, roundId, pressure, 0);
+  const sDelta = sessionDelta(A, B, cfg, session);
+  if (!sd) return matchWinProbGiven(A, B, cfg, roundId, pressure, sDelta);
   let acc = 0;
   for (let k = 0; k < GH_X.length; k++) {
-    acc += (GH_W[k] / Math.sqrt(Math.PI)) * matchWinProbGiven(A, B, cfg, roundId, pressure, Math.SQRT2 * GH_X[k] * sd);
+    acc += (GH_W[k] / Math.sqrt(Math.PI)) * matchWinProbGiven(A, B, cfg, roundId, pressure, sDelta + Math.SQRT2 * GH_X[k] * sd);
   }
   return acc;
 }
@@ -205,7 +214,11 @@ export function simulateMatch(A, B, cfg, roundId, opts = {}) {
   const n = opts.n ?? cfg.model.simulations;
   const rng = makeRng(opts.seed ?? cfg.model.seed);
   const pressure = opts.pressure ?? true;
-  const T0 = legTable(A, B, cfg, roundId, pressure);
+  const session = opts.session ?? null;
+  const sDelta = sessionDelta(A, B, cfg, session);
+  const sesA = session && cfg.model.session_factor ? (A.session?.[session] ?? 0) : 0;
+  const sesB = session && cfg.model.session_factor ? (B.session?.[session] ?? 0) : 0;
+  const T0 = legTable(A, B, cfg, roundId, pressure, sDelta);
   const daySd = dayDiffSd(cfg, A, B);
   const { setsToWin: S } = roundFormat(cfg, roundId);
   const rules = [setRules(cfg, false), setRules(cfg, true)];
@@ -220,7 +233,9 @@ export function simulateMatch(A, B, cfg, roundId, opts = {}) {
   let co100A = 0, co100B = 0, co100Any = 0, co170A = 0, co170B = 0, co170Any = 0;
   let bullA = 0, bullB = 0, bullAny = 0, nineAny = 0, sumLegs = 0, sumS180A = 0, sumS180B = 0;
   const hiBuckets = { '<100': 0, '100-129': 0, '130-149': 0, '150-169': 0, '170': 0 };
-  const avgLinesA = linesAround(A.avg), avgLinesB = linesAround(B.avg);
+  const hiBucketsA = { ...hiBuckets }, hiBucketsB = { ...hiBuckets };
+  const avgA = A.avg + sesA, avgB = B.avg + sesB;
+  const avgLinesA = linesAround(avgA), avgLinesB = linesAround(avgB);
   const avgOverA = avgLinesA.map(() => 0), avgOverB = avgLinesB.map(() => 0);
 
   const coDraw = (P) => { // valor de checkout de un leg ganado → [bucket, ¿100+?, ¿170?, ¿bull?]
@@ -238,7 +253,7 @@ export function simulateMatch(A, B, cfg, roundId, opts = {}) {
   for (let it = 0; it < n; it++) {
     const aStartsMatch = rng.next() < 0.5;
     const dayDelta = daySd ? rng.normal() * daySd : 0;   // forma del día (A − B)
-    const T = daySd ? legTable(A, B, cfg, roundId, pressure, dayDelta) : T0;
+    const T = daySd ? legTable(A, B, cfg, roundId, pressure, sDelta + dayDelta) : T0;
     const dayA = dayDelta / 2, dayB = -dayDelta / 2;     // reparto aproximado para la media del partido
     let sa = 0, sb = 0, legsA = 0, legsB = 0, legNo = 0;
     let hiA = 0, hiB = 0, c100a = false, c100b = false, c170a = false, c170b = false, ba = false, bb = false;
@@ -280,10 +295,11 @@ export function simulateMatch(A, B, cfg, roundId, opts = {}) {
     if (c170a) co170A++; if (c170b) co170B++; if (c170a || c170b) co170Any++;
     if (ba) bullA++; if (bb) bullB++; if (ba || bb) bullAny++;
     hiBuckets[bucketNames[Math.max(hiA, hiB)]]++;
+    hiBucketsA[bucketNames[hiA]]++; hiBucketsB[bucketNames[hiB]]++;
     nineAny += 1 - Math.pow(1 - A.nine, L) * Math.pow(1 - B.nine, L);
     const sd = sdK / Math.sqrt(Math.max(L, 3));
-    avgLinesA.forEach((ln, k) => { avgOverA[k] += 1 - normCdf((ln - A.avg - dayA) / sd); });
-    avgLinesB.forEach((ln, k) => { avgOverB[k] += 1 - normCdf((ln - B.avg - dayB) / sd); });
+    avgLinesA.forEach((ln, k) => { avgOverA[k] += 1 - normCdf((ln - avgA - dayA) / sd); });
+    avgLinesB.forEach((ln, k) => { avgOverB[k] += 1 - normCdf((ln - avgB - dayB) / sd); });
   }
 
   const P = (x) => x / n;
@@ -331,12 +347,15 @@ export function simulateMatch(A, B, cfg, roundId, opts = {}) {
     co_170: { any: P(co170Any), a: P(co170A), b: P(co170B) },
     bull_finish: { any: P(bullAny), a: P(bullA), b: P(bullB) },
     highest_co: Object.fromEntries(Object.entries(hiBuckets).map(([k, v]) => [k, P(v)])),
+    highest_co_a: Object.fromEntries(Object.entries(hiBucketsA).map(([k, v]) => [k, P(v)])),
+    highest_co_b: Object.fromEntries(Object.entries(hiBucketsB).map(([k, v]) => [k, P(v)])),
+    session,
     nine_darter: nineAny / n,
     dist: { legs: dist(legsHist), s180_total: dist(s180Tot), s180_a: dist(s180A), s180_b: dist(s180B) },
     average: {
       sd: avgSd,
-      a: { mean: A.avg, lines: avgLinesA.map((l, k) => ({ line: l, over: avgOverA[k] / n, under: 1 - avgOverA[k] / n })) },
-      b: { mean: B.avg, lines: avgLinesB.map((l, k) => ({ line: l, over: avgOverB[k] / n, under: 1 - avgOverB[k] / n })) },
+      a: { mean: avgA, lines: avgLinesA.map((l, k) => ({ line: l, over: avgOverA[k] / n, under: 1 - avgOverA[k] / n })) },
+      b: { mean: avgB, lines: avgLinesB.map((l, k) => ({ line: l, over: avgOverB[k] / n, under: 1 - avgOverB[k] / n })) },
     },
   };
 }
@@ -391,10 +410,10 @@ export function simulateTournament(draw, results, profiles, cfg, opts = {}) {
   const order = Object.values(bracket).sort((x, y) => ROUND_ORDER.indexOf(x.round) - ROUND_ORDER.indexOf(y.round) || x.id.localeCompare(y.id));
   const cache = new Map();
   const prof = (id) => profiles[id] || (profiles[id] = unknownProfile(id, cfg));
-  const pWin = (a, b, round) => {
-    const key = `${a}|${b}|${round}`;
+  const pWin = (a, b, round, session) => {
+    const key = `${a}|${b}|${round}|${session || ''}`;
     let v = cache.get(key);
-    if (v === undefined) { v = matchWinProbExact(prof(a), prof(b), cfg, round, pressure); cache.set(key, v); }
+    if (v === undefined) { v = matchWinProbExact(prof(a), prof(b), cfg, round, pressure, session); cache.set(key, v); }
     return v;
   };
 
@@ -410,7 +429,7 @@ export function simulateTournament(draw, results, profiles, cfg, opts = {}) {
       bump(occ, m.id, a); bump(occ, m.id, b);
       let w;
       if (m.winner && m.a === a && m.b === b) w = m.winner;
-      else w = rng.next() < pWin(a, b, m.round) ? a : b;
+      else w = rng.next() < pWin(a, b, m.round, sessionOf(m.scheduled_utc)) ? a : b;
       winnerOf[m.id] = w;
       if (m.round === 'F') bump(reach, w, 'W');
     }
@@ -425,4 +444,11 @@ export function simulateTournament(draw, results, profiles, cfg, opts = {}) {
       .filter(([, v]) => v >= 0.001).sort((x, y) => y[1] - x[1]).slice(0, 16));
   }
   return { n, pressure, players, matches };
+}
+
+/** 'tarde' (sesión de las 12:30 UTC) o 'noche' (19:00 UTC) a partir de la hora UTC del partido. */
+export function sessionOf(utc) {
+  if (!utc) return null;
+  const h = new Date(utc).getUTCHours();
+  return h < 18 ? 'tarde' : 'noche';
 }

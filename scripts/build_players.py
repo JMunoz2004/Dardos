@@ -102,9 +102,17 @@ def resolve_bracket(draw: dict, results: dict) -> dict:
     return {mid: players(mid) for mid in by_id}
 
 
+def session_of(utc: str | None) -> str | None:
+    """Sesión del Mundial a partir de la hora UTC: tarde (12:30) o noche (19:00)."""
+    if not utc or len(utc) < 13:
+        return None
+    return "tarde" if int(utc[11:13]) < 18 else "noche"
+
+
 def current_worlds_matches(draw, results, config) -> list[dict]:
     if not draw:
         return []
+    schedule = (read_json(DATA / "schedule.json", {"matches": {}}) or {}).get("matches", {})
     pairs = resolve_bracket(draw, results)
     by_id = {m["id"]: m for m in draw["matches"]}
     rounds = {r["id"]: r for r in config["rounds"]}
@@ -114,7 +122,8 @@ def current_worlds_matches(draw, results, config) -> list[dict]:
         if not a or not b or r.get("walkover"):
             continue
         m = by_id[mid]
-        date_s = (m.get("scheduled_utc") or rounds[m["round"]]["dates"][0])[:10]
+        start = r.get("start_utc") or m.get("scheduled_utc") or schedule.get(mid)
+        date_s = (start or rounds[m["round"]]["dates"][0])[:10]
         st = r.get("stats", {})
         sa, sb = r["score"]
         out.append({
@@ -124,6 +133,7 @@ def current_worlds_matches(draw, results, config) -> list[dict]:
             "p1": a, "p2": b, "score": [sa, sb], "winner": a if sa > sb else b,
             "stats": {"p1": st.get("a", {}), "p2": st.get("b", {})},
             "pressure": {"decider": max(sa, sb) == min(sa, sb) + 1 and max(sa, sb) * 2 - 1 == rounds[m["round"]]["best_of_sets"]},
+            "session": session_of(start),
             "source": r.get("source", "results.json"),
         })
     return out
@@ -226,6 +236,28 @@ def ewma_vol(with_avg, lam=0.94):
         var = r * r if var is None else lam * var + (1 - lam) * r * r
         n += 1
     return {"sd": round(math.sqrt(var), 3), "n": n}
+
+
+def session_stats(pid, ms, k=3, cap=2.0):
+    """Media por sesión (tarde/noche) y efecto encogido: solo cuenta si ha jugado en las dos.
+    efecto_tarde = peso · (media_tarde − media_noche) / 2, con peso = n_ef / (n_ef + k)."""
+    by = {"tarde": [], "noche": []}
+    for m in ms:
+        ses = m.get("session")
+        st = (m.get("stats") or {}).get(side(m, pid)) or {}
+        if ses in by and st.get("avg"):
+            by[ses].append(st["avg"])
+    if not by["tarde"] and not by["noche"]:
+        return None
+    out = {s_: {"n": len(v), "avg": r1(mean(v), 2) if v else None, "effect": 0.0} for s_, v in by.items()}
+    nt, nn = len(by["tarde"]), len(by["noche"])
+    if nt and nn:
+        n_ef = nt * nn / (nt + nn)
+        w = n_ef / (n_ef + k)
+        e = max(-cap, min(cap, w * (mean(by["tarde"]) - mean(by["noche"])) / 2))
+        out["tarde"]["effect"], out["noche"]["effect"] = round(e, 3), round(-e, 3)
+        out["weight"] = round(w, 3)
+    return out
 
 
 def manual_stats(row: dict) -> dict:
@@ -422,6 +454,10 @@ def main():
             mstats = manual_stats(man)
             stats = merge(stats, mstats, override=(man.get("source") == "override"))
 
+        if stats:
+            sess = session_stats(pid, ms, config["model"].get("session_shrinkage_k", 3))
+            if sess:
+                stats["session"] = sess
         pressure = pressure_for(pid, ms, baselines, top16, k)
         if man and man.get("pressure_raw") and not pressure["components"]:
             raw, n = float(man["pressure_raw"]), int(man.get("pressure_n") or 0)
