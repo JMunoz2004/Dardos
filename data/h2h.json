@@ -5055,6 +5055,23 @@
       }
     ]
   },
+  "callan-rydz|kaya-baysal": {
+    "w": [
+      1,
+      0
+    ],
+    "last": [
+      {
+        "date": "2026-12-12",
+        "event": "Mundial 2026/27",
+        "score": [
+          3,
+          0
+        ],
+        "winner": "callan-rydz"
+      }
+    ]
+  },
   "callan-rydz|kevin-doets": {
     "w": [
       1,
@@ -6026,6 +6043,23 @@
           6
         ],
         "winner": "ian-white"
+      }
+    ]
+  },
+  "cameron-menzies|jack-drayton": {
+    "w": [
+      0,
+      1
+    ],
+    "last": [
+      {
+        "date": "2026-12-12",
+        "event": "Mundial 2026/27",
+        "score": [
+          0,
+          3
+        ],
+        "winner": "jack-drayton"
       }
     ]
   },
@@ -27287,6 +27321,23 @@
       }
     ]
   },
+  "jamai-van-den-herik|wessel-nijman": {
+    "w": [
+      0,
+      1
+    ],
+    "last": [
+      {
+        "date": "2026-12-12",
+        "event": "Mundial 2026/27",
+        "score": [
+          2,
+          3
+        ],
+        "winner": "wessel-nijman"
+      }
+    ]
+  },
   "james-hurrell|jim-long": {
     "w": [
       1,
@@ -30018,6 +30069,23 @@
           3
         ],
         "winner": "ryan-searle"
+      }
+    ]
+  },
+  "jeffrey-de-zwaan|scott-williams": {
+    "w": [
+      0,
+      1
+    ],
+    "last": [
+      {
+        "date": "2026-12-12",
+        "event": "Mundial 2026/27",
+        "score": [
+          0,
+          3
+        ],
+        "winner": "scott-williams"
       }
     ]
   },

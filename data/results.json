@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-12T08:27:51Z",
+  "updated_utc": "2026-12-12T16:43:46Z",
   "comment": "Resultados del Mundial 2026/27. Clave = id del partido de draw.json. score = [sets de a, sets de b]. En R2 en adelante, 'a' es el ganador del primer partido de 'from'. Pon \"locked\": true si lo corriges a mano y no quieres que el script lo pise.",
   "results": {
     "R1-01": {
@@ -36,6 +36,40 @@
         }
       }
     },
+    "R1-04": {
+      "score": [
+        3,
+        0
+      ],
+      "source": "flashscore",
+      "stats": {
+        "a": {
+          "avg": 93.59,
+          "s180": 4
+        },
+        "b": {
+          "avg": 85.27,
+          "s180": 1
+        }
+      }
+    },
+    "R1-11": {
+      "score": [
+        0,
+        3
+      ],
+      "source": "flashscore",
+      "stats": {
+        "a": {
+          "avg": 88.57,
+          "s180": 5
+        },
+        "b": {
+          "avg": 89.84,
+          "s180": 4
+        }
+      }
+    },
     "R1-12": {
       "score": [
         3,
@@ -50,6 +84,40 @@
         "b": {
           "avg": 86.31,
           "s180": 5
+        }
+      }
+    },
+    "R1-14": {
+      "score": [
+        3,
+        0
+      ],
+      "source": "flashscore",
+      "stats": {
+        "a": {
+          "avg": 93.24,
+          "s180": 4
+        },
+        "b": {
+          "avg": 92.91,
+          "s180": 2
+        }
+      }
+    },
+    "R1-61": {
+      "score": [
+        3,
+        2
+      ],
+      "source": "flashscore",
+      "stats": {
+        "a": {
+          "avg": 95.55,
+          "s180": 5
+        },
+        "b": {
+          "avg": 93.05,
+          "s180": 9
         }
       }
     },
