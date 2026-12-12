@@ -290,6 +290,23 @@
       }
     ]
   },
+  "adam-sevada|maik-kuivenhoven": {
+    "w": [
+      1,
+      0
+    ],
+    "last": [
+      {
+        "date": "2026-12-12",
+        "event": "Mundial 2026/27",
+        "score": [
+          3,
+          2
+        ],
+        "winner": "adam-sevada"
+      }
+    ]
+  },
   "adam-sevada|rob-cross": {
     "w": [
       0,
@@ -2611,6 +2628,23 @@
         "score": [
           3,
           1
+        ],
+        "winner": "beau-greaves"
+      }
+    ]
+  },
+  "beau-greaves|james-wade": {
+    "w": [
+      1,
+      0
+    ],
+    "last": [
+      {
+        "date": "2026-12-12",
+        "event": "Mundial 2026/27",
+        "score": [
+          3,
+          0
         ],
         "winner": "beau-greaves"
       }
@@ -22953,6 +22987,23 @@
           6
         ],
         "winner": "jonny-clayton"
+      }
+    ]
+  },
+  "gary-mawson|niels-zonneveld": {
+    "w": [
+      0,
+      1
+    ],
+    "last": [
+      {
+        "date": "2026-12-12",
+        "event": "Mundial 2026/27",
+        "score": [
+          0,
+          3
+        ],
+        "winner": "niels-zonneveld"
       }
     ]
   },
