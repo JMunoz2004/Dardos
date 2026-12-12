@@ -44,7 +44,7 @@ ROWS_JS = r"""
       .filter((e) => !e.children.length && !e.closest('[data-testid="wcl-stageTime"]') && /^\d{1,2}$/.test(e.innerText.trim()))
       .map((e) => e.innerText.trim());
     out.push({ id: n.id.split('_').pop(), league, round, home: txt(home), away: txt(away),
-               sh: nums[0] ?? null, sa: nums[1] ?? null, time: txt(n.querySelector('.event__time')) });
+               sh: nums[0] ?? null, sa: nums[1] ?? null, time: txt(n.querySelector('.event__time, [data-testid="wcl-stageTime"], [class*="event__time"]')) });
   }
   return out;
 }

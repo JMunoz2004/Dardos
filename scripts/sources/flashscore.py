@@ -41,7 +41,8 @@ EXTRACT_ROWS_JS = r"""
       if (nums.length >= 2) { shv = nums[0]; sav = nums[1]; }
     }
     out.push({ id: n.id, round, home: txt(home), away: txt(away), sh: shv, sa: sav,
-               stage: txt(n.querySelector('.event__stage')), time: txt(n.querySelector('.event__time')) });
+               stage: txt(n.querySelector('.event__stage')),
+               time: txt(n.querySelector('.event__time, [data-testid="wcl-stageTime"], [class*="event__time"]')) });
   }
   return out;
 }
