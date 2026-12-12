@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-12T16:43:46Z",
+  "updated_utc": "2026-12-12T16:46:35Z",
   "comment": "Resultados del Mundial 2026/27. Clave = id del partido de draw.json. score = [sets de a, sets de b]. En R2 en adelante, 'a' es el ganador del primer partido de 'from'. Pon \"locked\": true si lo corriges a mano y no quieres que el script lo pise.",
   "results": {
     "R1-01": {
@@ -17,7 +17,8 @@
           "avg": 91.75,
           "s180": 3
         }
-      }
+      },
+      "start_utc": "2026-12-11T21:20:00Z"
     },
     "R1-03": {
       "score": [
@@ -34,7 +35,8 @@
           "avg": 91.54,
           "s180": 1
         }
-      }
+      },
+      "start_utc": "2026-12-11T19:20:00Z"
     },
     "R1-04": {
       "score": [
@@ -51,7 +53,8 @@
           "avg": 85.27,
           "s180": 1
         }
-      }
+      },
+      "start_utc": "2026-12-12T12:50:00Z"
     },
     "R1-11": {
       "score": [
@@ -68,7 +71,8 @@
           "avg": 89.84,
           "s180": 4
         }
-      }
+      },
+      "start_utc": "2026-12-12T13:35:00Z"
     },
     "R1-12": {
       "score": [
@@ -85,7 +89,8 @@
           "avg": 86.31,
           "s180": 5
         }
-      }
+      },
+      "start_utc": "2026-12-11T22:05:00Z"
     },
     "R1-14": {
       "score": [
@@ -102,7 +107,8 @@
           "avg": 92.91,
           "s180": 2
         }
-      }
+      },
+      "start_utc": "2026-12-12T14:35:00Z"
     },
     "R1-61": {
       "score": [
@@ -119,7 +125,8 @@
           "avg": 93.05,
           "s180": 9
         }
-      }
+      },
+      "start_utc": "2026-12-12T15:25:00Z"
     },
     "R1-62": {
       "score": [
@@ -136,7 +143,8 @@
           "avg": 93.94,
           "s180": 8
         }
-      }
+      },
+      "start_utc": "2026-12-11T20:10:00Z"
     }
   }
 }
