@@ -1724,6 +1724,23 @@
       }
     ]
   },
+  "andrew-gilding|lok-yin-lee": {
+    "w": [
+      1,
+      0
+    ],
+    "last": [
+      {
+        "date": "2026-12-13",
+        "event": "Mundial 2026/27",
+        "score": [
+          3,
+          0
+        ],
+        "winner": "andrew-gilding"
+      }
+    ]
+  },
   "andrew-gilding|lukas-wenig": {
     "w": [
       1,
@@ -6940,6 +6957,23 @@
       }
     ]
   },
+  "carl-wilson|connor-scutt": {
+    "w": [
+      0,
+      1
+    ],
+    "last": [
+      {
+        "date": "2026-12-13",
+        "event": "Mundial 2026/27",
+        "score": [
+          1,
+          3
+        ],
+        "winner": "connor-scutt"
+      }
+    ]
+  },
   "carl-wilson|jamai-van-den-herik": {
     "w": [
       0,
@@ -7079,9 +7113,18 @@
   "chris-dobey|cor-dekker": {
     "w": [
       0,
-      1
+      2
     ],
     "last": [
+      {
+        "date": "2026-12-13",
+        "event": "Mundial 2026/27",
+        "score": [
+          2,
+          3
+        ],
+        "winner": "cor-dekker"
+      },
       {
         "date": "2025-09-28",
         "event": "Swiss Darts Trophy",
@@ -20949,9 +20992,18 @@
   "fred-krueger|gian-van-veen": {
     "w": [
       0,
-      1
+      2
     ],
     "last": [
+      {
+        "date": "2026-12-13",
+        "event": "Mundial 2026/27",
+        "score": [
+          0,
+          3
+        ],
+        "winner": "gian-van-veen"
+      },
       {
         "date": "2026-05-15",
         "event": "US Darts Masters",
@@ -22210,6 +22262,23 @@
         "score": [
           6,
           5
+        ],
+        "winner": "gary-anderson"
+      }
+    ]
+  },
+  "gary-anderson|jurjen-van-der-velde": {
+    "w": [
+      1,
+      0
+    ],
+    "last": [
+      {
+        "date": "2026-12-13",
+        "event": "Mundial 2026/27",
+        "score": [
+          3,
+          0
         ],
         "winner": "gary-anderson"
       }
@@ -26788,6 +26857,23 @@
           6
         ],
         "winner": "josh-rock"
+      }
+    ]
+  },
+  "ian-white|kam-weng-cheng": {
+    "w": [
+      1,
+      0
+    ],
+    "last": [
+      {
+        "date": "2026-12-13",
+        "event": "Mundial 2026/27",
+        "score": [
+          3,
+          0
+        ],
+        "winner": "ian-white"
       }
     ]
   },
@@ -39028,6 +39114,23 @@
       }
     ]
   },
+  "lukas-wenig|vicky-pruim": {
+    "w": [
+      1,
+      0
+    ],
+    "last": [
+      {
+        "date": "2026-12-13",
+        "event": "Mundial 2026/27",
+        "score": [
+          3,
+          0
+        ],
+        "winner": "lukas-wenig"
+      }
+    ]
+  },
   "luke-humphries|luke-littler": {
     "w": [
       9,
@@ -42000,6 +42103,23 @@
           5
         ],
         "winner": "madars-razma"
+      }
+    ]
+  },
+  "madars-razma|paolo-nebrida": {
+    "w": [
+      0,
+      1
+    ],
+    "last": [
+      {
+        "date": "2026-12-13",
+        "event": "Mundial 2026/27",
+        "score": [
+          1,
+          3
+        ],
+        "winner": "paolo-nebrida"
       }
     ]
   },
