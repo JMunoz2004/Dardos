@@ -324,6 +324,23 @@
       }
     ]
   },
+  "alan-soutar|alexander-merkx": {
+    "w": [
+      1,
+      0
+    ],
+    "last": [
+      {
+        "date": "2026-12-15",
+        "event": "Mundial 2026/27",
+        "score": [
+          3,
+          0
+        ],
+        "winner": "alan-soutar"
+      }
+    ]
+  },
   "alan-soutar|beau-greaves": {
     "w": [
       1,
@@ -909,6 +926,23 @@
           6
         ],
         "winner": "luke-woodhouse"
+      }
+    ]
+  },
+  "andras-borbely|daryl-gurney": {
+    "w": [
+      0,
+      1
+    ],
+    "last": [
+      {
+        "date": "2026-12-15",
+        "event": "Mundial 2026/27",
+        "score": [
+          0,
+          3
+        ],
+        "winner": "daryl-gurney"
       }
     ]
   },
@@ -12710,6 +12744,23 @@
           6
         ],
         "winner": "jonny-clayton"
+      }
+    ]
+  },
+  "daniel-larsson|justin-hood": {
+    "w": [
+      0,
+      1
+    ],
+    "last": [
+      {
+        "date": "2026-12-15",
+        "event": "Mundial 2026/27",
+        "score": [
+          1,
+          3
+        ],
+        "winner": "justin-hood"
       }
     ]
   },
@@ -50138,6 +50189,23 @@
           4
         ],
         "winner": "stephen-bunting"
+      }
+    ]
+  },
+  "ryan-searle|tom-sykes": {
+    "w": [
+      1,
+      0
+    ],
+    "last": [
+      {
+        "date": "2026-12-15",
+        "event": "Mundial 2026/27",
+        "score": [
+          3,
+          2
+        ],
+        "winner": "ryan-searle"
       }
     ]
   },

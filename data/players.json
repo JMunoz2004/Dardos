@@ -1,8 +1,8 @@
 {
-  "generated_utc": "2026-12-15T03:42:05Z",
+  "generated_utc": "2026-12-15T17:05:49Z",
   "reference_date": "2026-12-15",
-  "avg_vol_pop": 6.291,
-  "n_matches_history": 10048,
+  "avg_vol_pop": 6.284,
+  "n_matches_history": 10052,
   "players": [
     {
       "id": "luke-littler",
@@ -57,7 +57,7 @@
             "effect": 0.0
           }
         },
-        "avg_vol": 6.876,
+        "avg_vol": 6.875,
         "avg_vol_n": 201
       },
       "form": {
@@ -988,7 +988,7 @@
           "deciders": {
             "win_pct": 39.5,
             "expected_pct": 51.9,
-            "value": -0.0621,
+            "value": -0.062,
             "n": 38
           }
         },
@@ -4133,7 +4133,7 @@
             "effect": 0.0
           }
         },
-        "avg_vol": 4.99,
+        "avg_vol": 4.989,
         "avg_vol_n": 216
       },
       "form": {
@@ -4691,7 +4691,7 @@
             "effect": 0.0
           }
         },
-        "avg_vol": 6.927,
+        "avg_vol": 6.926,
         "avg_vol_n": 317
       },
       "form": {
@@ -5527,7 +5527,7 @@
         "matches": 329,
         "matches_with_avg": 329,
         "source": "histórico",
-        "avg_vol": 6.332,
+        "avg_vol": 6.331,
         "avg_vol_n": 324
       },
       "form": {
@@ -6095,8 +6095,8 @@
           },
           "deciders": {
             "win_pct": 61.5,
-            "expected_pct": 57.3,
-            "value": 0.0214,
+            "expected_pct": 57.2,
+            "value": 0.0215,
             "n": 65
           }
         },
@@ -6794,7 +6794,7 @@
           "deciders": {
             "win_pct": 57.6,
             "expected_pct": 53.3,
-            "value": 0.0217,
+            "value": 0.0218,
             "n": 92
           }
         },
@@ -6861,7 +6861,7 @@
             "effect": 0.0
           }
         },
-        "avg_vol": 6.829,
+        "avg_vol": 6.828,
         "avg_vol_n": 108
       },
       "form": {
@@ -7247,7 +7247,7 @@
         "matches": 226,
         "matches_with_avg": 226,
         "source": "histórico",
-        "avg_vol": 6.171,
+        "avg_vol": 6.17,
         "avg_vol_n": 221
       },
       "form": {
@@ -7670,7 +7670,7 @@
           "deciders": {
             "win_pct": 41.7,
             "expected_pct": 51.9,
-            "value": -0.0511,
+            "value": -0.0509,
             "n": 48
           }
         },
@@ -7725,7 +7725,7 @@
         "matches": 185,
         "matches_with_avg": 185,
         "source": "histórico",
-        "avg_vol": 6.019,
+        "avg_vol": 6.018,
         "avg_vol_n": 180
       },
       "form": {
@@ -8129,8 +8129,8 @@
           },
           "deciders": {
             "win_pct": 52.4,
-            "expected_pct": 49.1,
-            "value": 0.0166,
+            "expected_pct": 49.0,
+            "value": 0.0167,
             "n": 42
           }
         },
@@ -8155,14 +8155,14 @@
       "data_quality": "histórico",
       "stats": {
         "avg": {
-          "weighted": 94.69,
-          "recent_weight": 70.02,
+          "weighted": 94.71,
+          "recent_weight": 71.02,
           "all": 94.1,
-          "m3": 94.4,
+          "m3": 94.5,
           "m6": 94.6,
-          "m12": 94.7,
-          "worlds": 93.9,
-          "sets": 91.8
+          "m12": 94.8,
+          "worlds": 94.0,
+          "sets": 91.9
         },
         "first9": null,
         "checkout_pct": null,
@@ -8182,34 +8182,40 @@
         "nine_darters": null,
         "legs_played": null,
         "legs_won": null,
-        "matches": 203,
-        "matches_with_avg": 203,
+        "matches": 204,
+        "matches_with_avg": 204,
         "source": "histórico",
-        "avg_vol": 5.677,
-        "avg_vol_n": 198
+        "session": {
+          "tarde": {
+            "n": 1,
+            "avg": 95.96,
+            "effect": 0.0
+          },
+          "noche": {
+            "n": 0,
+            "avg": null,
+            "effect": 0.0
+          }
+        },
+        "avg_vol": 5.532,
+        "avg_vol_n": 199
       },
       "form": {
         "last10": [
           "W",
           "W",
-          "L",
-          "L",
-          "W",
           "W",
           "L",
           "L",
           "W",
+          "W",
+          "L",
+          "L",
           "W"
         ],
         "trend_avg_3m": -0.3
       },
       "series": [
-        {
-          "month": "2023-09",
-          "avg": 92.0,
-          "co_pct": null,
-          "n": 5
-        },
         {
           "month": "2023-10",
           "avg": 91.5,
@@ -8419,9 +8425,31 @@
           "avg": 99.8,
           "co_pct": null,
           "n": 2
+        },
+        {
+          "month": "2026-12",
+          "avg": 96.0,
+          "co_pct": null,
+          "n": 1
         }
       ],
       "worlds_history": [
+        {
+          "year": 2027,
+          "reached": "R1",
+          "matches": [
+            {
+              "round": "R1",
+              "opp": "tom-sykes",
+              "score": [
+                3,
+                2
+              ],
+              "won": true,
+              "avg": 95.96
+            }
+          ]
+        },
         {
           "year": 2026,
           "reached": "SF",
@@ -8732,48 +8760,48 @@
         }
       ],
       "pressure": {
-        "index": -0.0058,
-        "raw": -0.0075,
-        "shrink": 0.78,
-        "n_high": 142,
+        "index": -0.0051,
+        "raw": -0.0065,
+        "shrink": 0.781,
+        "n_high": 143,
         "components": {
           "tv_vs_floor": {
-            "delta_rating": -0.54,
-            "value": -0.0121,
-            "n": 67,
+            "delta_rating": -0.51,
+            "value": -0.0115,
+            "n": 68,
             "n_ref": 135
           },
           "late_vs_early": {
-            "delta_rating": 3.29,
-            "value": 0.074,
+            "delta_rating": 3.2,
+            "value": 0.072,
             "n": 87,
-            "n_ref": 37
+            "n_ref": 38
           },
           "vs_top16": {
             "delta_rating": -0.39,
-            "value": -0.0087,
+            "value": -0.0088,
             "n": 54,
-            "n_ref": 149
+            "n_ref": 150
           },
           "ally_pally": {
-            "delta_rating": 0.47,
-            "value": 0.0106,
-            "n": 26,
+            "delta_rating": 0.5,
+            "value": 0.0113,
+            "n": 27,
             "n_ref": 177
           },
           "deciders": {
-            "win_pct": 39.7,
-            "expected_pct": 53.9,
-            "value": -0.0711,
-            "n": 58
+            "win_pct": 40.7,
+            "expected_pct": 54.0,
+            "value": -0.0667,
+            "n": 59
           }
         },
         "high_low": {
-          "avg_high": 94.1,
+          "avg_high": 94.2,
           "avg_low": 94.1,
           "co_high": null,
           "co_low": null,
-          "n_high": 124,
+          "n_high": 125,
           "n_low": 78
         }
       }
@@ -8819,7 +8847,7 @@
         "matches": 260,
         "matches_with_avg": 260,
         "source": "histórico",
-        "avg_vol": 6.799,
+        "avg_vol": 6.798,
         "avg_vol_n": 255
       },
       "form": {
@@ -9345,7 +9373,7 @@
             "effect": 0.0
           }
         },
-        "avg_vol": 6.686,
+        "avg_vol": 6.685,
         "avg_vol_n": 268
       },
       "form": {
@@ -9940,8 +9968,8 @@
         }
       ],
       "pressure": {
-        "index": 0.0004,
-        "raw": 0.0005,
+        "index": 0.0005,
+        "raw": 0.0006,
         "shrink": 0.824,
         "n_high": 187,
         "components": {
@@ -9972,7 +10000,7 @@
           "deciders": {
             "win_pct": 40.0,
             "expected_pct": 52.6,
-            "value": -0.0632,
+            "value": -0.0631,
             "n": 65
           }
         },
@@ -10027,7 +10055,7 @@
         "matches": 91,
         "matches_with_avg": 91,
         "source": "histórico",
-        "avg_vol": 6.914,
+        "avg_vol": 6.913,
         "avg_vol_n": 86
       },
       "form": {
@@ -10447,7 +10475,7 @@
             "effect": 0.0
           }
         },
-        "avg_vol": 6.82,
+        "avg_vol": 6.819,
         "avg_vol_n": 188
       },
       "form": {
@@ -11431,7 +11459,7 @@
         "matches": 163,
         "matches_with_avg": 163,
         "source": "histórico",
-        "avg_vol": 6.534,
+        "avg_vol": 6.533,
         "avg_vol_n": 158
       },
       "form": {
@@ -12455,7 +12483,7 @@
       ],
       "pressure": {
         "index": 0.0022,
-        "raw": 0.0029,
+        "raw": 0.003,
         "shrink": 0.744,
         "n_high": 116,
         "components": {
@@ -13121,7 +13149,7 @@
         "matches": 240,
         "matches_with_avg": 240,
         "source": "histórico",
-        "avg_vol": 5.338,
+        "avg_vol": 5.337,
         "avg_vol_n": 235
       },
       "form": {
@@ -13639,7 +13667,7 @@
         "matches": 231,
         "matches_with_avg": 231,
         "source": "histórico",
-        "avg_vol": 5.633,
+        "avg_vol": 5.632,
         "avg_vol_n": 226
       },
       "form": {
@@ -14111,7 +14139,7 @@
           },
           "deciders": {
             "win_pct": 55.9,
-            "expected_pct": 50.4,
+            "expected_pct": 50.3,
             "value": 0.0279,
             "n": 59
           }
@@ -14837,7 +14865,7 @@
             "effect": 0.0
           }
         },
-        "avg_vol": 7.646,
+        "avg_vol": 7.645,
         "avg_vol_n": 118
       },
       "form": {
@@ -15275,7 +15303,7 @@
             "effect": 0.0
           }
         },
-        "avg_vol": 5.534,
+        "avg_vol": 5.532,
         "avg_vol_n": 94
       },
       "form": {
@@ -15727,7 +15755,7 @@
         "matches": 154,
         "matches_with_avg": 154,
         "source": "histórico",
-        "avg_vol": 5.466,
+        "avg_vol": 5.464,
         "avg_vol_n": 149
       },
       "form": {
@@ -16235,8 +16263,8 @@
           },
           "deciders": {
             "win_pct": 62.8,
-            "expected_pct": 45.8,
-            "value": 0.0852,
+            "expected_pct": 45.7,
+            "value": 0.0853,
             "n": 43
           }
         },
@@ -16303,7 +16331,7 @@
             "effect": 0.0
           }
         },
-        "avg_vol": 5.958,
+        "avg_vol": 5.957,
         "avg_vol_n": 154
       },
       "form": {
@@ -16797,7 +16825,7 @@
         "matches": 137,
         "matches_with_avg": 137,
         "source": "histórico",
-        "avg_vol": 5.275,
+        "avg_vol": 5.273,
         "avg_vol_n": 132
       },
       "form": {
@@ -17357,7 +17385,7 @@
         "matches": 69,
         "matches_with_avg": 69,
         "source": "histórico",
-        "avg_vol": 5.807,
+        "avg_vol": 5.805,
         "avg_vol_n": 64
       },
       "form": {
@@ -17613,13 +17641,13 @@
       "data_quality": "histórico",
       "stats": {
         "avg": {
-          "weighted": 93.13,
-          "recent_weight": 63.84,
+          "weighted": 93.07,
+          "recent_weight": 64.84,
           "all": 93.5,
-          "m3": 88.6,
-          "m6": 89.8,
-          "m12": 91.5,
-          "worlds": 95.1,
+          "m3": 88.5,
+          "m6": 89.6,
+          "m12": 91.4,
+          "worlds": 94.8,
           "sets": 90.5
         },
         "first9": null,
@@ -17640,18 +17668,30 @@
         "nine_darters": null,
         "legs_played": null,
         "legs_won": null,
-        "matches": 273,
-        "matches_with_avg": 273,
+        "matches": 274,
+        "matches_with_avg": 274,
         "source": "histórico",
-        "avg_vol": 6.425,
-        "avg_vol_n": 268
+        "session": {
+          "tarde": {
+            "n": 1,
+            "avg": 88.41,
+            "effect": 0.0
+          },
+          "noche": {
+            "n": 0,
+            "avg": null,
+            "effect": 0.0
+          }
+        },
+        "avg_vol": 6.248,
+        "avg_vol_n": 269
       },
       "form": {
         "last10": [
+          "W",
           "L",
           "L",
           "W",
-          "L",
           "L",
           "L",
           "L",
@@ -17662,12 +17702,6 @@
         "trend_avg_3m": -2.9
       },
       "series": [
-        {
-          "month": "2023-04",
-          "avg": 92.1,
-          "co_pct": null,
-          "n": 9
-        },
         {
           "month": "2023-05",
           "avg": 91.8,
@@ -17877,9 +17911,31 @@
           "avg": 83.0,
           "co_pct": null,
           "n": 1
+        },
+        {
+          "month": "2026-12",
+          "avg": 88.4,
+          "co_pct": null,
+          "n": 1
         }
       ],
       "worlds_history": [
+        {
+          "year": 2027,
+          "reached": "R1",
+          "matches": [
+            {
+              "round": "R1",
+              "opp": "andras-borbely",
+              "score": [
+                3,
+                0
+              ],
+              "won": true,
+              "avg": 88.41
+            }
+          ]
+        },
         {
           "year": 2026,
           "reached": "R1",
@@ -18200,39 +18256,39 @@
         }
       ],
       "pressure": {
-        "index": -0.0002,
-        "raw": -0.0003,
-        "shrink": 0.797,
-        "n_high": 157,
+        "index": -0.0005,
+        "raw": -0.0007,
+        "shrink": 0.798,
+        "n_high": 158,
         "components": {
           "tv_vs_floor": {
-            "delta_rating": -1.69,
-            "value": -0.0381,
-            "n": 90,
+            "delta_rating": -1.71,
+            "value": -0.0385,
+            "n": 91,
             "n_ref": 165
           },
           "late_vs_early": {
-            "delta_rating": 1.27,
-            "value": 0.0287,
+            "delta_rating": 1.29,
+            "value": 0.0291,
             "n": 88,
-            "n_ref": 105
+            "n_ref": 106
           },
           "vs_top16": {
-            "delta_rating": 1.54,
-            "value": 0.0346,
+            "delta_rating": 1.55,
+            "value": 0.0348,
             "n": 66,
-            "n_ref": 207
+            "n_ref": 208
           },
           "ally_pally": {
-            "delta_rating": 2.21,
-            "value": 0.0498,
-            "n": 24,
+            "delta_rating": 2.02,
+            "value": 0.0455,
+            "n": 25,
             "n_ref": 249
           },
           "deciders": {
             "win_pct": 49.2,
-            "expected_pct": 52.7,
-            "value": -0.0173,
+            "expected_pct": 52.5,
+            "value": -0.0165,
             "n": 63
           }
         },
@@ -18241,7 +18297,7 @@
           "avg_low": 93.8,
           "co_high": null,
           "co_low": null,
-          "n_high": 128,
+          "n_high": 129,
           "n_low": 134
         }
       }
@@ -18299,7 +18355,7 @@
             "effect": 0.0
           }
         },
-        "avg_vol": 6.848,
+        "avg_vol": 6.847,
         "avg_vol_n": 285
       },
       "form": {
@@ -18987,7 +19043,7 @@
         "matches": 26,
         "matches_with_avg": 26,
         "source": "histórico",
-        "avg_vol": 6.268,
+        "avg_vol": 6.264,
         "avg_vol_n": 21
       },
       "form": {
@@ -19168,7 +19224,7 @@
           "deciders": {
             "win_pct": 66.7,
             "expected_pct": 41.5,
-            "value": 0.1258,
+            "value": 0.1259,
             "n": 6
           }
         },
@@ -19235,7 +19291,7 @@
             "effect": 0.0
           }
         },
-        "avg_vol": 6.268,
+        "avg_vol": 6.26,
         "avg_vol_n": 1
       },
       "form": {
@@ -19370,14 +19426,14 @@
       "data_quality": "histórico",
       "stats": {
         "avg": {
-          "weighted": 90.23,
-          "recent_weight": 17.22,
-          "all": 89.0,
-          "m3": 89.1,
-          "m6": 94.1,
-          "m12": 91.6,
-          "worlds": 90.1,
-          "sets": 90.1
+          "weighted": 90.53,
+          "recent_weight": 18.22,
+          "all": 89.2,
+          "m3": 91.6,
+          "m6": 94.6,
+          "m12": 92.0,
+          "worlds": 90.7,
+          "sets": 90.7
         },
         "first9": null,
         "checkout_pct": null,
@@ -19397,14 +19453,27 @@
         "nine_darters": null,
         "legs_played": null,
         "legs_won": null,
-        "matches": 51,
-        "matches_with_avg": 51,
+        "matches": 52,
+        "matches_with_avg": 52,
         "source": "histórico",
-        "avg_vol": 5.838,
-        "avg_vol_n": 46
+        "session": {
+          "tarde": {
+            "n": 1,
+            "avg": 96.69,
+            "effect": 0.0
+          },
+          "noche": {
+            "n": 0,
+            "avg": null,
+            "effect": 0.0
+          }
+        },
+        "avg_vol": 5.822,
+        "avg_vol_n": 47
       },
       "form": {
         "last10": [
+          "W",
           "L",
           "L",
           "L",
@@ -19413,10 +19482,9 @@
           "L",
           "W",
           "L",
-          "L",
-          "W"
+          "L"
         ],
-        "trend_avg_3m": -2.5
+        "trend_avg_3m": -0.4
       },
       "series": [
         {
@@ -19574,9 +19642,31 @@
           "avg": 88.1,
           "co_pct": null,
           "n": 1
+        },
+        {
+          "month": "2026-12",
+          "avg": 96.7,
+          "co_pct": null,
+          "n": 1
         }
       ],
       "worlds_history": [
+        {
+          "year": 2027,
+          "reached": "R1",
+          "matches": [
+            {
+              "round": "R1",
+              "opp": "alexander-merkx",
+              "score": [
+                3,
+                0
+              ],
+              "won": true,
+              "avg": 96.69
+            }
+          ]
+        },
         {
           "year": 2026,
           "reached": "R1",
@@ -19713,48 +19803,48 @@
         }
       ],
       "pressure": {
-        "index": 0.017,
-        "raw": 0.0412,
-        "shrink": 0.412,
-        "n_high": 28,
+        "index": 0.0176,
+        "raw": 0.0418,
+        "shrink": 0.42,
+        "n_high": 29,
         "components": {
           "tv_vs_floor": {
-            "delta_rating": 1.7,
-            "value": 0.0383,
-            "n": 21,
+            "delta_rating": 1.89,
+            "value": 0.0425,
+            "n": 22,
             "n_ref": 30
           },
           "late_vs_early": {
-            "delta_rating": 1.32,
-            "value": 0.0297,
+            "delta_rating": 1.11,
+            "value": 0.0251,
             "n": 12,
-            "n_ref": 27
+            "n_ref": 28
           },
           "vs_top16": {
-            "delta_rating": 3.17,
-            "value": 0.0713,
+            "delta_rating": 3.01,
+            "value": 0.0678,
             "n": 5,
-            "n_ref": 46
+            "n_ref": 47
           },
           "ally_pally": {
-            "delta_rating": 1.13,
-            "value": 0.0254,
-            "n": 11,
+            "delta_rating": 1.48,
+            "value": 0.0332,
+            "n": 12,
             "n_ref": 40
           },
           "deciders": {
             "win_pct": 54.5,
-            "expected_pct": 45.3,
-            "value": 0.0463,
+            "expected_pct": 45.6,
+            "value": 0.0447,
             "n": 11
           }
         },
         "high_low": {
-          "avg_high": 90.2,
+          "avg_high": 90.4,
           "avg_low": 88.1,
           "co_high": null,
           "co_low": null,
-          "n_high": 23,
+          "n_high": 24,
           "n_low": 28
         }
       }
@@ -19767,17 +19857,17 @@
       "oom_rank": null,
       "seed": null,
       "category": "qualifier",
-      "data_quality": "pocos datos",
+      "data_quality": "histórico",
       "stats": {
         "avg": {
-          "weighted": 87.47,
-          "recent_weight": 1.8,
-          "all": 83.7,
-          "m3": 88.8,
-          "m6": 88.8,
-          "m12": 88.8,
-          "worlds": 84.5,
-          "sets": 84.5
+          "weighted": 87.74,
+          "recent_weight": 2.8,
+          "all": 84.8,
+          "m3": 88.9,
+          "m6": 88.9,
+          "m12": 88.9,
+          "worlds": 86.0,
+          "sets": 86.0
         },
         "first9": null,
         "checkout_pct": null,
@@ -19797,12 +19887,25 @@
         "nine_darters": null,
         "legs_played": null,
         "legs_won": null,
-        "matches": 4,
-        "matches_with_avg": 4,
-        "source": "pocos datos"
+        "matches": 5,
+        "matches_with_avg": 5,
+        "source": "histórico",
+        "session": {
+          "tarde": {
+            "n": 1,
+            "avg": 89.03,
+            "effect": 0.0
+          },
+          "noche": {
+            "n": 0,
+            "avg": null,
+            "effect": 0.0
+          }
+        }
       },
       "form": {
         "last10": [
+          "L",
           "L",
           "W",
           "L",
@@ -19828,9 +19931,31 @@
           "avg": 88.8,
           "co_pct": null,
           "n": 1
+        },
+        {
+          "month": "2026-12",
+          "avg": 89.0,
+          "co_pct": null,
+          "n": 1
         }
       ],
       "worlds_history": [
+        {
+          "year": 2027,
+          "reached": "R1",
+          "matches": [
+            {
+              "round": "R1",
+              "opp": "alan-soutar",
+              "score": [
+                0,
+                3
+              ],
+              "won": false,
+              "avg": 89.03
+            }
+          ]
+        },
         {
           "year": 2025,
           "reached": "R1",
@@ -19859,27 +19984,27 @@
         }
       ],
       "pressure": {
-        "index": 0.0093,
-        "raw": 0.1335,
-        "shrink": 0.07,
-        "n_high": 3,
+        "index": 0.0104,
+        "raw": 0.1142,
+        "shrink": 0.091,
+        "n_high": 4,
         "components": {
           "late_vs_early": {
-            "delta_rating": 6.77,
-            "value": 0.1524,
+            "delta_rating": 5.02,
+            "value": 0.113,
             "n": 1,
-            "n_ref": 3
+            "n_ref": 4
           },
           "vs_top16": {
-            "delta_rating": 9.09,
-            "value": 0.2046,
+            "delta_rating": 7.2,
+            "value": 0.1619,
             "n": 1,
-            "n_ref": 3
+            "n_ref": 4
           },
           "ally_pally": {
-            "delta_rating": 1.51,
-            "value": 0.034,
-            "n": 2,
+            "delta_rating": 3.03,
+            "value": 0.0681,
+            "n": 3,
             "n_ref": 2
           }
         },
@@ -19894,17 +20019,17 @@
       "oom_rank": null,
       "seed": null,
       "category": "qualifier",
-      "data_quality": "pocos datos",
+      "data_quality": "histórico",
       "stats": {
         "avg": {
-          "weighted": 86.55,
-          "recent_weight": 2.03,
-          "all": 83.8,
-          "m3": null,
-          "m6": 80.5,
-          "m12": 80.5,
-          "worlds": null,
-          "sets": null
+          "weighted": 85.95,
+          "recent_weight": 3.03,
+          "all": 83.6,
+          "m3": 82.9,
+          "m6": 81.7,
+          "m12": 81.7,
+          "worlds": 82.9,
+          "sets": 82.9
         },
         "first9": null,
         "checkout_pct": null,
@@ -19924,18 +20049,31 @@
         "nine_darters": null,
         "legs_played": null,
         "legs_won": null,
-        "matches": 4,
-        "matches_with_avg": 4,
-        "source": "pocos datos"
+        "matches": 5,
+        "matches_with_avg": 5,
+        "source": "histórico",
+        "session": {
+          "tarde": {
+            "n": 1,
+            "avg": 82.9,
+            "effect": 0.0
+          },
+          "noche": {
+            "n": 0,
+            "avg": null,
+            "effect": 0.0
+          }
+        }
       },
       "form": {
         "last10": [
           "L",
           "L",
           "L",
+          "L",
           "L"
         ],
-        "trend_avg_3m": null
+        "trend_avg_3m": 1.2
       },
       "series": [
         {
@@ -19961,16 +20099,59 @@
           "avg": 80.5,
           "co_pct": null,
           "n": 1
+        },
+        {
+          "month": "2026-12",
+          "avg": 82.9,
+          "co_pct": null,
+          "n": 1
         }
       ],
-      "worlds_history": [],
+      "worlds_history": [
+        {
+          "year": 2027,
+          "reached": "R1",
+          "matches": [
+            {
+              "round": "R1",
+              "opp": "daryl-gurney",
+              "score": [
+                0,
+                3
+              ],
+              "won": false,
+              "avg": 82.9
+            }
+          ]
+        }
+      ],
       "pressure": {
-        "index": 0.0,
-        "raw": 0.0,
-        "n_high": 0,
-        "components": {},
-        "high_low": null,
-        "note": "Sin muestra suficiente: índice neutro (0)."
+        "index": -0.0005,
+        "raw": -0.0196,
+        "shrink": 0.024,
+        "n_high": 1,
+        "components": {
+          "tv_vs_floor": {
+            "delta_rating": -0.87,
+            "value": -0.0196,
+            "n": 1,
+            "n_ref": 4
+          },
+          "ally_pally": {
+            "delta_rating": -0.87,
+            "value": -0.0196,
+            "n": 1,
+            "n_ref": 4
+          }
+        },
+        "high_low": {
+          "avg_high": 82.9,
+          "avg_low": 83.8,
+          "co_high": null,
+          "co_low": null,
+          "n_high": 1,
+          "n_low": 4
+        }
       }
     },
     {
@@ -20014,7 +20195,7 @@
         "matches": 6,
         "matches_with_avg": 6,
         "source": "histórico",
-        "avg_vol": 6.144,
+        "avg_vol": 6.136,
         "avg_vol_n": 1
       },
       "form": {
@@ -20166,7 +20347,7 @@
             "effect": 0.0
           }
         },
-        "avg_vol": 5.941,
+        "avg_vol": 5.935,
         "avg_vol_n": 6
       },
       "form": {
@@ -20280,7 +20461,7 @@
       ],
       "pressure": {
         "index": -0.0197,
-        "raw": -0.1074,
+        "raw": -0.1075,
         "shrink": 0.184,
         "n_high": 9,
         "components": {
@@ -20311,7 +20492,7 @@
           "deciders": {
             "win_pct": 0.0,
             "expected_pct": 48.8,
-            "value": -0.2439,
+            "value": -0.2441,
             "n": 3
           }
         },
@@ -20366,7 +20547,7 @@
         "matches": 15,
         "matches_with_avg": 15,
         "source": "histórico",
-        "avg_vol": 5.878,
+        "avg_vol": 5.873,
         "avg_vol_n": 10
       },
       "form": {
@@ -20633,7 +20814,7 @@
         "matches": 41,
         "matches_with_avg": 41,
         "source": "histórico",
-        "avg_vol": 6.115,
+        "avg_vol": 6.112,
         "avg_vol_n": 36
       },
       "form": {
@@ -20951,7 +21132,7 @@
         "matches": 151,
         "matches_with_avg": 151,
         "source": "histórico",
-        "avg_vol": 6.519,
+        "avg_vol": 6.518,
         "avg_vol_n": 146
       },
       "form": {
@@ -21697,7 +21878,7 @@
             "effect": 0.0
           }
         },
-        "avg_vol": 6.394,
+        "avg_vol": 6.386,
         "avg_vol_n": 1
       },
       "form": {
@@ -21842,7 +22023,7 @@
             "effect": 0.0
           }
         },
-        "avg_vol": 6.804,
+        "avg_vol": 6.803,
         "avg_vol_n": 85
       },
       "form": {
@@ -22416,7 +22597,7 @@
         "matches": 12,
         "matches_with_avg": 12,
         "source": "histórico",
-        "avg_vol": 5.622,
+        "avg_vol": 5.616,
         "avg_vol_n": 7
       },
       "form": {
@@ -22650,7 +22831,7 @@
         "matches": 9,
         "matches_with_avg": 9,
         "source": "histórico",
-        "avg_vol": 5.908,
+        "avg_vol": 5.901,
         "avg_vol_n": 4
       },
       "form": {
@@ -22841,7 +23022,7 @@
             "effect": 0.0
           }
         },
-        "avg_vol": 7.631,
+        "avg_vol": 7.63,
         "avg_vol_n": 49
       },
       "form": {
@@ -23402,7 +23583,7 @@
             "effect": 0.0
           }
         },
-        "avg_vol": 6.513,
+        "avg_vol": 6.51,
         "avg_vol_n": 25
       },
       "form": {
@@ -23732,7 +23913,7 @@
             "effect": 0.0
           }
         },
-        "avg_vol": 5.918,
+        "avg_vol": 5.913,
         "avg_vol_n": 12
       },
       "form": {
@@ -23928,7 +24109,7 @@
         "matches": 92,
         "matches_with_avg": 92,
         "source": "histórico",
-        "avg_vol": 6.374,
+        "avg_vol": 6.373,
         "avg_vol_n": 87
       },
       "form": {
@@ -24386,7 +24567,7 @@
         "matches": 14,
         "matches_with_avg": 14,
         "source": "histórico",
-        "avg_vol": 5.677,
+        "avg_vol": 5.671,
         "avg_vol_n": 9
       },
       "form": {
@@ -24525,14 +24706,14 @@
       "data_quality": "histórico",
       "stats": {
         "avg": {
-          "weighted": 86.93,
-          "recent_weight": 3.38,
+          "weighted": 86.91,
+          "recent_weight": 4.38,
           "all": 86.4,
-          "m3": null,
-          "m6": null,
-          "m12": 82.6,
-          "worlds": 85.5,
-          "sets": 85.5
+          "m3": 86.8,
+          "m6": 86.8,
+          "m12": 84.7,
+          "worlds": 85.7,
+          "sets": 85.7
         },
         "first9": null,
         "checkout_pct": null,
@@ -24552,11 +24733,23 @@
         "nine_darters": null,
         "legs_played": null,
         "legs_won": null,
-        "matches": 26,
-        "matches_with_avg": 26,
+        "matches": 27,
+        "matches_with_avg": 27,
         "source": "histórico",
-        "avg_vol": 5.749,
-        "avg_vol_n": 21
+        "session": {
+          "tarde": {
+            "n": 1,
+            "avg": 86.8,
+            "effect": 0.0
+          },
+          "noche": {
+            "n": 0,
+            "avg": null,
+            "effect": 0.0
+          }
+        },
+        "avg_vol": 5.658,
+        "avg_vol_n": 22
       },
       "form": {
         "last10": [
@@ -24566,12 +24759,12 @@
           "L",
           "L",
           "L",
-          "W",
           "L",
+          "W",
           "L",
           "L"
         ],
-        "trend_avg_3m": null
+        "trend_avg_3m": 2.1
       },
       "series": [
         {
@@ -24687,9 +24880,31 @@
           "avg": 82.6,
           "co_pct": null,
           "n": 1
+        },
+        {
+          "month": "2026-12",
+          "avg": 86.8,
+          "co_pct": null,
+          "n": 1
         }
       ],
       "worlds_history": [
+        {
+          "year": 2027,
+          "reached": "R1",
+          "matches": [
+            {
+              "round": "R1",
+              "opp": "justin-hood",
+              "score": [
+                1,
+                3
+              ],
+              "won": false,
+              "avg": 86.8
+            }
+          ]
+        },
         {
           "year": 2023,
           "reached": "R1",
@@ -24767,47 +24982,47 @@
       ],
       "pressure": {
         "index": -0.0088,
-        "raw": -0.0381,
-        "shrink": 0.231,
-        "n_high": 12,
+        "raw": -0.0358,
+        "shrink": 0.245,
+        "n_high": 13,
         "components": {
           "tv_vs_floor": {
-            "delta_rating": -1.81,
-            "value": -0.0408,
-            "n": 5,
+            "delta_rating": -1.58,
+            "value": -0.0356,
+            "n": 6,
             "n_ref": 14
           },
           "late_vs_early": {
-            "delta_rating": -4.7,
-            "value": -0.1059,
+            "delta_rating": -4.68,
+            "value": -0.1054,
             "n": 6,
-            "n_ref": 18
+            "n_ref": 19
           },
           "vs_top16": {
-            "delta_rating": -0.95,
-            "value": -0.0214,
+            "delta_rating": -0.97,
+            "value": -0.0218,
             "n": 6,
-            "n_ref": 20
+            "n_ref": 21
           },
           "ally_pally": {
-            "delta_rating": -1.04,
-            "value": -0.0234,
-            "n": 5,
+            "delta_rating": -0.81,
+            "value": -0.0182,
+            "n": 6,
             "n_ref": 21
           },
           "deciders": {
             "win_pct": 33.3,
-            "expected_pct": 33.2,
-            "value": 0.0005,
+            "expected_pct": 33.3,
+            "value": 0.0003,
             "n": 3
           }
         },
         "high_low": {
-          "avg_high": 84.1,
+          "avg_high": 84.3,
           "avg_low": 87.6,
           "co_high": null,
           "co_low": null,
-          "n_high": 11,
+          "n_high": 12,
           "n_low": 13
         }
       }
@@ -24853,7 +25068,7 @@
         "matches": 67,
         "matches_with_avg": 67,
         "source": "histórico",
-        "avg_vol": 6.818,
+        "avg_vol": 6.816,
         "avg_vol_n": 62
       },
       "form": {
@@ -25371,7 +25586,7 @@
         "matches": 9,
         "matches_with_avg": 9,
         "source": "histórico",
-        "avg_vol": 5.93,
+        "avg_vol": 5.923,
         "avg_vol_n": 4
       },
       "form": {
@@ -26215,7 +26430,7 @@
         "matches": 12,
         "matches_with_avg": 12,
         "source": "histórico",
-        "avg_vol": 6.74,
+        "avg_vol": 6.734,
         "avg_vol_n": 7
       },
       "form": {
@@ -26626,7 +26841,7 @@
         "matches": 22,
         "matches_with_avg": 19,
         "source": "histórico",
-        "avg_vol": 5.857,
+        "avg_vol": 5.852,
         "avg_vol_n": 14
       },
       "form": {
@@ -27000,7 +27215,7 @@
             "effect": 0.0
           }
         },
-        "avg_vol": 5.668,
+        "avg_vol": 5.667,
         "avg_vol_n": 150
       },
       "form": {
@@ -27592,7 +27807,7 @@
             "effect": 0.0
           }
         },
-        "avg_vol": 6.34,
+        "avg_vol": 6.333,
         "avg_vol_n": 3
       },
       "form": {
@@ -27908,7 +28123,7 @@
             "effect": 0.0
           }
         },
-        "avg_vol": 6.175,
+        "avg_vol": 6.168,
         "avg_vol_n": 2
       },
       "form": {
@@ -28145,8 +28360,8 @@
       ],
       "worlds_history": [],
       "pressure": {
-        "index": -0.0215,
-        "raw": -0.1936,
+        "index": -0.0214,
+        "raw": -0.1925,
         "shrink": 0.111,
         "n_high": 5,
         "components": {
@@ -28158,8 +28373,8 @@
           },
           "deciders": {
             "win_pct": 0.0,
-            "expected_pct": 59.4,
-            "value": -0.2969,
+            "expected_pct": 59.1,
+            "value": -0.2953,
             "n": 1
           }
         },
@@ -28219,7 +28434,7 @@
             "effect": 0.0
           }
         },
-        "avg_vol": 6.88,
+        "avg_vol": 6.879,
         "avg_vol_n": 149
       },
       "form": {
@@ -28980,7 +29195,7 @@
         "matches": 24,
         "matches_with_avg": 24,
         "source": "histórico",
-        "avg_vol": 7.509,
+        "avg_vol": 7.505,
         "avg_vol_n": 19
       },
       "form": {
@@ -29252,7 +29467,7 @@
             "effect": 0.0
           }
         },
-        "avg_vol": 6.001,
+        "avg_vol": 5.999,
         "avg_vol_n": 59
       },
       "form": {
@@ -29669,7 +29884,7 @@
           "deciders": {
             "win_pct": 50.0,
             "expected_pct": 48.5,
-            "value": 0.0075,
+            "value": 0.0076,
             "n": 12
           }
         },
@@ -29736,7 +29951,7 @@
             "effect": 0.0
           }
         },
-        "avg_vol": 5.377,
+        "avg_vol": 5.375,
         "avg_vol_n": 80
       },
       "form": {
@@ -30133,7 +30348,7 @@
           "deciders": {
             "win_pct": 45.0,
             "expected_pct": 52.4,
-            "value": -0.0371,
+            "value": -0.0372,
             "n": 20
           }
         },
@@ -30267,7 +30482,7 @@
         "matches": 21,
         "matches_with_avg": 21,
         "source": "histórico",
-        "avg_vol": 6.578,
+        "avg_vol": 6.574,
         "avg_vol_n": 16
       },
       "form": {
@@ -30473,7 +30688,7 @@
         "matches": 12,
         "matches_with_avg": 12,
         "source": "histórico",
-        "avg_vol": 5.596,
+        "avg_vol": 5.59,
         "avg_vol_n": 7
       },
       "form": {
@@ -30804,14 +31019,14 @@
       "data_quality": "histórico",
       "stats": {
         "avg": {
-          "weighted": 94.94,
-          "recent_weight": 12.67,
-          "all": 96.0,
-          "m3": 92.6,
-          "m6": 93.2,
-          "m12": 96.1,
-          "worlds": 98.4,
-          "sets": 98.4
+          "weighted": 94.86,
+          "recent_weight": 13.67,
+          "all": 95.9,
+          "m3": 92.9,
+          "m6": 93.3,
+          "m12": 95.9,
+          "worlds": 97.6,
+          "sets": 97.6
         },
         "first9": null,
         "checkout_pct": null,
@@ -30831,26 +31046,38 @@
         "nine_darters": null,
         "legs_played": null,
         "legs_won": null,
-        "matches": 18,
-        "matches_with_avg": 18,
+        "matches": 19,
+        "matches_with_avg": 19,
         "source": "histórico",
-        "avg_vol": 6.74,
-        "avg_vol_n": 13
+        "session": {
+          "tarde": {
+            "n": 1,
+            "avg": 93.6,
+            "effect": 0.0
+          },
+          "noche": {
+            "n": 0,
+            "avg": null,
+            "effect": 0.0
+          }
+        },
+        "avg_vol": 6.663,
+        "avg_vol_n": 14
       },
       "form": {
         "last10": [
-          "L",
           "W",
           "L",
           "W",
           "L",
+          "W",
+          "L",
           "L",
           "W",
           "W",
-          "L",
-          "W"
+          "L"
         ],
-        "trend_avg_3m": -3.5
+        "trend_avg_3m": -3.0
       },
       "series": [
         {
@@ -30906,9 +31133,31 @@
           "avg": 92.6,
           "co_pct": null,
           "n": 2
+        },
+        {
+          "month": "2026-12",
+          "avg": 93.6,
+          "co_pct": null,
+          "n": 1
         }
       ],
       "worlds_history": [
+        {
+          "year": 2027,
+          "reached": "R1",
+          "matches": [
+            {
+              "round": "R1",
+              "opp": "daniel-larsson",
+              "score": [
+                3,
+                1
+              ],
+              "won": true,
+              "avg": 93.6
+            }
+          ]
+        },
         {
           "year": 2026,
           "reached": "QF",
@@ -30967,48 +31216,48 @@
         }
       ],
       "pressure": {
-        "index": -0.0073,
-        "raw": -0.0296,
-        "shrink": 0.245,
-        "n_high": 13,
+        "index": -0.0078,
+        "raw": -0.0301,
+        "shrink": 0.259,
+        "n_high": 14,
         "components": {
           "tv_vs_floor": {
-            "delta_rating": 1.1,
-            "value": 0.0247,
-            "n": 11,
+            "delta_rating": 0.88,
+            "value": 0.0199,
+            "n": 12,
             "n_ref": 7
           },
           "late_vs_early": {
-            "delta_rating": -4.22,
-            "value": -0.0949,
+            "delta_rating": -3.67,
+            "value": -0.0827,
             "n": 8,
-            "n_ref": 6
+            "n_ref": 7
           },
           "vs_top16": {
-            "delta_rating": 2.65,
-            "value": 0.0596,
+            "delta_rating": 2.72,
+            "value": 0.0613,
             "n": 4,
-            "n_ref": 14
+            "n_ref": 15
           },
           "ally_pally": {
-            "delta_rating": 2.62,
-            "value": 0.0589,
-            "n": 5,
+            "delta_rating": 1.96,
+            "value": 0.0441,
+            "n": 6,
             "n_ref": 13
           },
           "deciders": {
             "win_pct": 33.3,
-            "expected_pct": 60.8,
-            "value": -0.1374,
+            "expected_pct": 60.5,
+            "value": -0.136,
             "n": 3
           }
         },
         "high_low": {
-          "avg_high": 95.7,
+          "avg_high": 95.5,
           "avg_low": 96.7,
           "co_high": null,
           "co_low": null,
-          "n_high": 12,
+          "n_high": 13,
           "n_low": 6
         }
       }
@@ -31105,7 +31354,7 @@
         "matches": 81,
         "matches_with_avg": 81,
         "source": "histórico",
-        "avg_vol": 4.91,
+        "avg_vol": 4.908,
         "avg_vol_n": 76
       },
       "form": {
@@ -31576,7 +31825,7 @@
         "matches": 67,
         "matches_with_avg": 66,
         "source": "histórico",
-        "avg_vol": 5.203,
+        "avg_vol": 5.201,
         "avg_vol_n": 61
       },
       "form": {
@@ -31956,7 +32205,7 @@
       ],
       "pressure": {
         "index": -0.0054,
-        "raw": -0.0118,
+        "raw": -0.0117,
         "shrink": 0.459,
         "n_high": 34,
         "components": {
@@ -31987,7 +32236,7 @@
           "deciders": {
             "win_pct": 46.2,
             "expected_pct": 49.9,
-            "value": -0.0188,
+            "value": -0.0187,
             "n": 13
           }
         },
@@ -32054,7 +32303,7 @@
             "effect": 0.0
           }
         },
-        "avg_vol": 6.424,
+        "avg_vol": 6.423,
         "avg_vol_n": 167
       },
       "form": {
@@ -32736,7 +32985,7 @@
         "matches": 6,
         "matches_with_avg": 6,
         "source": "histórico",
-        "avg_vol": 6.553,
+        "avg_vol": 6.546,
         "avg_vol_n": 1
       },
       "form": {
@@ -33204,7 +33453,7 @@
             "effect": 0.0
           }
         },
-        "avg_vol": 5.12,
+        "avg_vol": 5.116,
         "avg_vol_n": 27
       },
       "form": {
@@ -33478,7 +33727,7 @@
             "effect": 0.0
           }
         },
-        "avg_vol": 5.468,
+        "avg_vol": 5.467,
         "avg_vol_n": 110
       },
       "form": {
@@ -34014,7 +34263,7 @@
             "effect": 0.0
           }
         },
-        "avg_vol": 5.622,
+        "avg_vol": 5.619,
         "avg_vol_n": 36
       },
       "form": {
@@ -34252,7 +34501,7 @@
       ],
       "pressure": {
         "index": 0.0053,
-        "raw": 0.0166,
+        "raw": 0.0165,
         "shrink": 0.322,
         "n_high": 19,
         "components": {
@@ -34283,7 +34532,7 @@
           "deciders": {
             "win_pct": 60.0,
             "expected_pct": 45.1,
-            "value": 0.0745,
+            "value": 0.0744,
             "n": 5
           }
         },
@@ -34350,7 +34599,7 @@
             "effect": 0.0
           }
         },
-        "avg_vol": 6.692,
+        "avg_vol": 6.685,
         "avg_vol_n": 1
       },
       "form": {
@@ -34661,7 +34910,7 @@
         "matches": 33,
         "matches_with_avg": 33,
         "source": "histórico",
-        "avg_vol": 6.598,
+        "avg_vol": 6.595,
         "avg_vol_n": 28
       },
       "form": {
@@ -34929,7 +35178,7 @@
             "effect": 0.0
           }
         },
-        "avg_vol": 5.675,
+        "avg_vol": 5.674,
         "avg_vol_n": 98
       },
       "form": {
@@ -35455,7 +35704,7 @@
         "matches": 165,
         "matches_with_avg": 165,
         "source": "histórico",
-        "avg_vol": 6.402,
+        "avg_vol": 6.401,
         "avg_vol_n": 160
       },
       "form": {
@@ -36822,7 +37071,7 @@
           "deciders": {
             "win_pct": 57.5,
             "expected_pct": 50.0,
-            "value": 0.0376,
+            "value": 0.0377,
             "n": 80
           }
         },
@@ -36877,7 +37126,7 @@
         "matches": 88,
         "matches_with_avg": 88,
         "source": "histórico",
-        "avg_vol": 5.621,
+        "avg_vol": 5.619,
         "avg_vol_n": 83
       },
       "form": {
@@ -37387,7 +37636,7 @@
         "matches": 131,
         "matches_with_avg": 131,
         "source": "histórico",
-        "avg_vol": 7.122,
+        "avg_vol": 7.121,
         "avg_vol_n": 126
       },
       "form": {
@@ -37972,7 +38221,7 @@
         "matches": 7,
         "matches_with_avg": 7,
         "source": "histórico",
-        "avg_vol": 6.651,
+        "avg_vol": 6.644,
         "avg_vol_n": 2
       },
       "form": {
@@ -38192,7 +38441,7 @@
         "matches": 14,
         "matches_with_avg": 14,
         "source": "histórico",
-        "avg_vol": 5.849,
+        "avg_vol": 5.843,
         "avg_vol_n": 9
       },
       "form": {
@@ -38412,7 +38661,7 @@
             "effect": 0.0
           }
         },
-        "avg_vol": 6.543,
+        "avg_vol": 6.537,
         "avg_vol_n": 2
       },
       "form": {
@@ -38624,7 +38873,7 @@
         "matches": 7,
         "matches_with_avg": 7,
         "source": "histórico",
-        "avg_vol": 6.218,
+        "avg_vol": 6.21,
         "avg_vol_n": 2
       },
       "form": {
@@ -38735,7 +38984,7 @@
         "matches": 359,
         "matches_with_avg": 359,
         "source": "histórico",
-        "avg_vol": 6.716,
+        "avg_vol": 6.715,
         "avg_vol_n": 354
       },
       "form": {
@@ -39563,7 +39812,7 @@
         "matches": 15,
         "matches_with_avg": 15,
         "source": "histórico",
-        "avg_vol": 5.553,
+        "avg_vol": 5.547,
         "avg_vol_n": 10
       },
       "form": {
@@ -39786,7 +40035,7 @@
         "matches": 198,
         "matches_with_avg": 198,
         "source": "histórico",
-        "avg_vol": 6.641,
+        "avg_vol": 6.64,
         "avg_vol_n": 193
       },
       "form": {
@@ -40504,7 +40753,7 @@
       ],
       "pressure": {
         "index": 0.0179,
-        "raw": 0.0234,
+        "raw": 0.0235,
         "shrink": 0.762,
         "n_high": 128,
         "components": {
@@ -40535,7 +40784,7 @@
           "deciders": {
             "win_pct": 47.4,
             "expected_pct": 48.0,
-            "value": -0.0034,
+            "value": -0.0033,
             "n": 38
           }
         },
@@ -40590,7 +40839,7 @@
         "matches": 102,
         "matches_with_avg": 102,
         "source": "histórico",
-        "avg_vol": 5.74,
+        "avg_vol": 5.739,
         "avg_vol_n": 97
       },
       "form": {
@@ -41016,7 +41265,7 @@
         "matches": 50,
         "matches_with_avg": 50,
         "source": "histórico",
-        "avg_vol": 5.976,
+        "avg_vol": 5.973,
         "avg_vol_n": 45
       },
       "form": {
@@ -41283,7 +41532,7 @@
           "deciders": {
             "win_pct": 36.4,
             "expected_pct": 44.0,
-            "value": -0.0382,
+            "value": -0.0381,
             "n": 11
           }
         },
@@ -41338,7 +41587,7 @@
         "matches": 106,
         "matches_with_avg": 106,
         "source": "histórico",
-        "avg_vol": 4.98,
+        "avg_vol": 4.978,
         "avg_vol_n": 101
       },
       "form": {
@@ -41885,7 +42134,7 @@
           "deciders": {
             "win_pct": 45.0,
             "expected_pct": 50.0,
-            "value": -0.025,
+            "value": -0.0249,
             "n": 20
           }
         },
@@ -41940,7 +42189,7 @@
         "matches": 107,
         "matches_with_avg": 107,
         "source": "histórico",
-        "avg_vol": 6.539,
+        "avg_vol": 6.538,
         "avg_vol_n": 102
       },
       "form": {
@@ -42382,7 +42631,7 @@
         "matches": 10,
         "matches_with_avg": 10,
         "source": "histórico",
-        "avg_vol": 5.959,
+        "avg_vol": 5.953,
         "avg_vol_n": 5
       },
       "form": {
@@ -42447,7 +42696,7 @@
       "worlds_history": [],
       "pressure": {
         "index": -0.0003,
-        "raw": -0.0025,
+        "raw": -0.0024,
         "shrink": 0.13,
         "n_high": 6,
         "components": {
@@ -42472,7 +42721,7 @@
           "deciders": {
             "win_pct": 60.0,
             "expected_pct": 52.6,
-            "value": 0.0369,
+            "value": 0.0371,
             "n": 5
           }
         },
@@ -42566,7 +42815,7 @@
             "effect": 0.0
           }
         },
-        "avg_vol": 5.97,
+        "avg_vol": 5.965,
         "avg_vol_n": 14
       },
       "form": {
@@ -42825,7 +43074,7 @@
             "effect": 0.0
           }
         },
-        "avg_vol": 5.277,
+        "avg_vol": 5.274,
         "avg_vol_n": 47
       },
       "form": {
@@ -43249,7 +43498,7 @@
         "matches": 38,
         "matches_with_avg": 38,
         "source": "histórico",
-        "avg_vol": 6.099,
+        "avg_vol": 6.096,
         "avg_vol_n": 33
       },
       "form": {
@@ -43521,7 +43770,7 @@
         "matches": 10,
         "matches_with_avg": 10,
         "source": "histórico",
-        "avg_vol": 5.873,
+        "avg_vol": 5.867,
         "avg_vol_n": 5
       },
       "form": {
@@ -43636,14 +43885,14 @@
       "data_quality": "histórico",
       "stats": {
         "avg": {
-          "weighted": 92.51,
-          "recent_weight": 6.69,
-          "all": 94.6,
-          "m3": 90.8,
-          "m6": 94.6,
-          "m12": 94.6,
-          "worlds": null,
-          "sets": null
+          "weighted": 93.23,
+          "recent_weight": 7.69,
+          "all": 95.2,
+          "m3": 95.6,
+          "m6": 95.2,
+          "m12": 95.2,
+          "worlds": 100.3,
+          "sets": 100.3
         },
         "first9": null,
         "checkout_pct": null,
@@ -43663,14 +43912,27 @@
         "nine_darters": null,
         "legs_played": null,
         "legs_won": null,
-        "matches": 8,
-        "matches_with_avg": 8,
+        "matches": 9,
+        "matches_with_avg": 9,
         "source": "histórico",
-        "avg_vol": 6.302,
-        "avg_vol_n": 3
+        "session": {
+          "tarde": {
+            "n": 1,
+            "avg": 100.3,
+            "effect": 0.0
+          },
+          "noche": {
+            "n": 0,
+            "avg": null,
+            "effect": 0.0
+          }
+        },
+        "avg_vol": 6.293,
+        "avg_vol_n": 4
       },
       "form": {
         "last10": [
+          "L",
           "L",
           "L",
           "W",
@@ -43680,7 +43942,7 @@
           "W",
           "W"
         ],
-        "trend_avg_3m": -3.8
+        "trend_avg_3m": 0.4
       },
       "series": [
         {
@@ -43700,46 +43962,75 @@
           "avg": 90.8,
           "co_pct": null,
           "n": 1
+        },
+        {
+          "month": "2026-12",
+          "avg": 100.3,
+          "co_pct": null,
+          "n": 1
         }
       ],
-      "worlds_history": [],
+      "worlds_history": [
+        {
+          "year": 2027,
+          "reached": "R1",
+          "matches": [
+            {
+              "round": "R1",
+              "opp": "ryan-searle",
+              "score": [
+                2,
+                3
+              ],
+              "won": false,
+              "avg": 100.3
+            }
+          ]
+        }
+      ],
       "pressure": {
-        "index": -0.0137,
-        "raw": -0.1049,
-        "shrink": 0.13,
-        "n_high": 6,
+        "index": -0.0073,
+        "raw": -0.0491,
+        "shrink": 0.149,
+        "n_high": 7,
         "components": {
           "tv_vs_floor": {
-            "delta_rating": -4.66,
-            "value": -0.1048,
-            "n": 1,
+            "delta_rating": 0.8,
+            "value": 0.018,
+            "n": 2,
             "n_ref": 7
           },
           "late_vs_early": {
-            "delta_rating": -11.16,
-            "value": -0.2512,
+            "delta_rating": -10.72,
+            "value": -0.2413,
             "n": 4,
-            "n_ref": 2
+            "n_ref": 3
           },
           "vs_top16": {
-            "delta_rating": -4.1,
-            "value": -0.0923,
-            "n": 3,
+            "delta_rating": -1.63,
+            "value": -0.0366,
+            "n": 4,
             "n_ref": 5
           },
+          "ally_pally": {
+            "delta_rating": 6.33,
+            "value": 0.1424,
+            "n": 1,
+            "n_ref": 8
+          },
           "deciders": {
-            "win_pct": 50.0,
-            "expected_pct": 50.3,
-            "value": -0.0017,
-            "n": 2
+            "win_pct": 33.3,
+            "expected_pct": 51.5,
+            "value": -0.0906,
+            "n": 3
           }
         },
         "high_low": {
-          "avg_high": 91.4,
+          "avg_high": 93.2,
           "avg_low": 97.8,
           "co_high": null,
           "co_low": null,
-          "n_high": 4,
+          "n_high": 5,
           "n_low": 4
         }
       }
