@@ -4710,6 +4710,23 @@
       }
     ]
   },
+  "brody-klinge|michael-smith": {
+    "w": [
+      0,
+      1
+    ],
+    "last": [
+      {
+        "date": "2026-12-14",
+        "event": "Mundial 2026/27",
+        "score": [
+          0,
+          3
+        ],
+        "winner": "michael-smith"
+      }
+    ]
+  },
   "brody-klinge|ross-smith": {
     "w": [
       1,
@@ -19238,6 +19255,23 @@
       }
     ]
   },
+  "derek-coulson|rob-cross": {
+    "w": [
+      0,
+      1
+    ],
+    "last": [
+      {
+        "date": "2026-12-14",
+        "event": "Mundial 2026/27",
+        "score": [
+          0,
+          3
+        ],
+        "winner": "rob-cross"
+      }
+    ]
+  },
   "dirk-van-duijvenbode|gabriel-clemens": {
     "w": [
       2,
@@ -26634,6 +26668,23 @@
           3
         ],
         "winner": "max-hopp"
+      }
+    ]
+  },
+  "haruki-muramatsu|kim-huybrechts": {
+    "w": [
+      1,
+      0
+    ],
+    "last": [
+      {
+        "date": "2026-12-14",
+        "event": "Mundial 2026/27",
+        "score": [
+          3,
+          0
+        ],
+        "winner": "haruki-muramatsu"
       }
     ]
   },
@@ -49691,10 +49742,19 @@
   },
   "ross-smith|rusty-jake-rodriguez": {
     "w": [
-      2,
+      3,
       0
     ],
     "last": [
+      {
+        "date": "2026-12-14",
+        "event": "Mundial 2026/27",
+        "score": [
+          3,
+          1
+        ],
+        "winner": "ross-smith"
+      },
       {
         "date": "2021-11-28",
         "event": "Players Championship Finals",

@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-13T22:53:46Z",
+  "updated_utc": "2026-12-15T03:41:57Z",
   "comment": "Resultados del Mundial 2026/27. Clave = id del partido de draw.json. score = [sets de a, sets de b]. En R2 en adelante, 'a' es el ganador del primer partido de 'from'. Pon \"locked\": true si lo corriges a mano y no quieres que el script lo pise.",
   "results": {
     "R1-01": {
@@ -61,7 +61,7 @@
         3,
         0
       ],
-      "source": "flashscore",
+      "source": "wikipedia",
       "stats": {
         "a": {
           "avg": 93.59,
@@ -169,7 +169,7 @@
         0,
         3
       ],
-      "source": "flashscore",
+      "source": "wikipedia",
       "stats": {
         "a": {
           "avg": 88.57,
@@ -205,7 +205,7 @@
         3,
         0
       ],
-      "source": "flashscore",
+      "source": "wikipedia",
       "stats": {
         "a": {
           "avg": 93.24,
@@ -217,6 +217,24 @@
         }
       },
       "start_utc": "2026-12-12T14:35:00Z"
+    },
+    "R1-15": {
+      "score": [
+        3,
+        0
+      ],
+      "source": "flashscore",
+      "start_utc": "2026-12-14T20:10:00Z",
+      "stats": {
+        "a": {
+          "avg": 97.11,
+          "s180": 6
+        },
+        "b": {
+          "avg": 89.81,
+          "s180": 4
+        }
+      }
     },
     "R1-27": {
       "score": [
@@ -230,6 +248,24 @@
         },
         "b": {
           "avg": 84.91
+        }
+      }
+    },
+    "R1-28": {
+      "score": [
+        0,
+        3
+      ],
+      "source": "flashscore",
+      "start_utc": "2026-12-14T19:15:00Z",
+      "stats": {
+        "a": {
+          "avg": 86.93,
+          "s180": 2
+        },
+        "b": {
+          "avg": 92.46,
+          "s180": 2
         }
       }
     },
@@ -266,6 +302,39 @@
         "b": {
           "avg": 77.89,
           "s180": 0
+        }
+      }
+    },
+    "R1-40": {
+      "score": [
+        3,
+        0
+      ],
+      "source": "flashscore",
+      "start_utc": "2026-12-14T22:15:00Z",
+      "stats": {
+        "a": {
+          "avg": 105.98,
+          "s180": 7
+        },
+        "b": {
+          "avg": 89.3,
+          "s180": 2
+        }
+      }
+    },
+    "R1-41": {
+      "score": [
+        3,
+        1
+      ],
+      "source": "wikipedia",
+      "stats": {
+        "a": {
+          "avg": 99.47
+        },
+        "b": {
+          "avg": 90.57
         }
       }
     },
@@ -328,7 +397,7 @@
         3,
         2
       ],
-      "source": "flashscore",
+      "source": "wikipedia",
       "stats": {
         "a": {
           "avg": 95.55,
