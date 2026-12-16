@@ -93,6 +93,23 @@
       }
     ]
   },
+  "adam-gawlas|josh-rock": {
+    "w": [
+      1,
+      0
+    ],
+    "last": [
+      {
+        "date": "2026-12-16",
+        "event": "Mundial 2026/27",
+        "score": [
+          3,
+          1
+        ],
+        "winner": "adam-gawlas"
+      }
+    ]
+  },
   "adam-gawlas|krzysztof-ratajski": {
     "w": [
       0,
@@ -9686,6 +9703,23 @@
       }
     ]
   },
+  "christian-perez|sebastian-bialecki": {
+    "w": [
+      1,
+      0
+    ],
+    "last": [
+      {
+        "date": "2026-12-16",
+        "event": "Mundial 2026/27",
+        "score": [
+          3,
+          1
+        ],
+        "winner": "christian-perez"
+      }
+    ]
+  },
   "connor-scutt|damon-heta": {
     "w": [
       1,
@@ -19229,6 +19263,23 @@
       }
     ]
   },
+  "david-cameron|rob-owen": {
+    "w": [
+      0,
+      1
+    ],
+    "last": [
+      {
+        "date": "2026-12-16",
+        "event": "Mundial 2026/27",
+        "score": [
+          0,
+          3
+        ],
+        "winner": "rob-owen"
+      }
+    ]
+  },
   "david-fidler|jeffrey-de-graaf": {
     "w": [
       0,
@@ -19337,6 +19388,23 @@
           2
         ],
         "winner": "david-munyua"
+      }
+    ]
+  },
+  "dawid-herberg|kevin-doets": {
+    "w": [
+      0,
+      1
+    ],
+    "last": [
+      {
+        "date": "2026-12-16",
+        "event": "Mundial 2026/27",
+        "score": [
+          0,
+          3
+        ],
+        "winner": "kevin-doets"
       }
     ]
   },
