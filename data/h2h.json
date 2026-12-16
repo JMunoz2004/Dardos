@@ -19357,6 +19357,23 @@
       }
     ]
   },
+  "david-munyua|karel-sedlacek": {
+    "w": [
+      0,
+      1
+    ],
+    "last": [
+      {
+        "date": "2026-12-16",
+        "event": "Mundial 2026/27",
+        "score": [
+          0,
+          3
+        ],
+        "winner": "karel-sedlacek"
+      }
+    ]
+  },
   "david-munyua|kevin-doets": {
     "w": [
       0,
@@ -23311,6 +23328,23 @@
           3
         ],
         "winner": "josh-rock"
+      }
+    ]
+  },
+  "gemma-hayter|raymond-van-barneveld": {
+    "w": [
+      0,
+      1
+    ],
+    "last": [
+      {
+        "date": "2026-12-16",
+        "event": "Mundial 2026/27",
+        "score": [
+          1,
+          3
+        ],
+        "winner": "raymond-van-barneveld"
       }
     ]
   },
@@ -39987,6 +40021,23 @@
       }
     ]
   },
+  "luke-humphries|owen-bates": {
+    "w": [
+      1,
+      0
+    ],
+    "last": [
+      {
+        "date": "2026-12-16",
+        "event": "Mundial 2026/27",
+        "score": [
+          3,
+          0
+        ],
+        "winner": "luke-humphries"
+      }
+    ]
+  },
   "luke-humphries|peter-wright": {
     "w": [
       4,
@@ -47918,6 +47969,23 @@
         "score": [
           6,
           5
+        ],
+        "winner": "niko-springer"
+      }
+    ]
+  },
+  "niko-springer|tom-bissell": {
+    "w": [
+      1,
+      0
+    ],
+    "last": [
+      {
+        "date": "2026-12-16",
+        "event": "Mundial 2026/27",
+        "score": [
+          3,
+          2
         ],
         "winner": "niko-springer"
       }
