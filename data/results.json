@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-16T23:15:51Z",
+  "updated_utc": "2026-12-17T14:25:18Z",
   "comment": "Resultados del Mundial 2026/27. Clave = id del partido de draw.json. score = [sets de a, sets de b]. En R2 en adelante, 'a' es el ganador del primer partido de 'from'. Pon \"locked\": true si lo corriges a mano y no quieres que el script lo pise.",
   "results": {
     "R1-01": {
@@ -449,12 +449,30 @@
         }
       }
     },
+    "R1-36": {
+      "score": [
+        3,
+        0
+      ],
+      "source": "flashscore",
+      "start_utc": "2026-12-17T12:50:00Z",
+      "stats": {
+        "a": {
+          "avg": 88.2,
+          "s180": 1
+        },
+        "b": {
+          "avg": 81.74,
+          "s180": 1
+        }
+      }
+    },
     "R1-38": {
       "score": [
         3,
         1
       ],
-      "source": "flashscore",
+      "source": "wikipedia",
       "start_utc": "2026-12-15T12:50:00Z",
       "stats": {
         "a": {
