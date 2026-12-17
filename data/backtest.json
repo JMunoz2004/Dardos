@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-14T20:17:32Z",
+  "generated_utc": "2026-12-17T10:55:08Z",
   "status": "ok",
   "note": "Menor Brier y log-loss = mejor. Acierto = % de partidos en que el favorito del modelo ganó.",
   "overall": {
