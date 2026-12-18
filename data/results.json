@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-17T20:47:54Z",
+  "updated_utc": "2026-12-18T02:47:30Z",
   "comment": "Resultados del Mundial 2026/27. Clave = id del partido de draw.json. score = [sets de a, sets de b]. En R2 en adelante, 'a' es el ganador del primer partido de 'from'. Pon \"locked\": true si lo corriges a mano y no quieres que el script lo pise.",
   "results": {
     "R1-01": {
@@ -331,7 +331,7 @@
         2,
         3
       ],
-      "source": "flashscore",
+      "source": "wikipedia",
       "start_utc": "2026-12-15T20:25:00Z",
       "stats": {
         "a": {
@@ -344,12 +344,48 @@
         }
       }
     },
+    "R1-23": {
+      "score": [
+        3,
+        0
+      ],
+      "source": "flashscore",
+      "start_utc": "2026-12-17T20:25:00Z",
+      "stats": {
+        "a": {
+          "avg": 91.94,
+          "s180": 2
+        },
+        "b": {
+          "avg": 88.25,
+          "s180": 3
+        }
+      }
+    },
+    "R1-24": {
+      "score": [
+        3,
+        0
+      ],
+      "source": "flashscore",
+      "start_utc": "2026-12-17T22:30:00Z",
+      "stats": {
+        "a": {
+          "avg": 88.27,
+          "s180": 0
+        },
+        "b": {
+          "avg": 86.1,
+          "s180": 6
+        }
+      }
+    },
     "R1-25": {
       "score": [
         2,
         3
       ],
-      "source": "flashscore",
+      "source": "wikipedia",
       "start_utc": "2026-12-15T21:45:00Z",
       "stats": {
         "a": {
@@ -698,6 +734,24 @@
         }
       }
     },
+    "R1-49": {
+      "score": [
+        2,
+        3
+      ],
+      "source": "flashscore",
+      "start_utc": "2026-12-17T21:15:00Z",
+      "stats": {
+        "a": {
+          "avg": 90.11,
+          "s180": 3
+        },
+        "b": {
+          "avg": 92.52,
+          "s180": 8
+        }
+      }
+    },
     "R1-50": {
       "score": [
         3,
@@ -793,7 +847,7 @@
         3,
         2
       ],
-      "source": "flashscore",
+      "source": "wikipedia",
       "start_utc": "2026-12-15T22:40:00Z",
       "stats": {
         "a": {

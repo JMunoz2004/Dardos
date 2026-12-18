@@ -15779,6 +15779,23 @@
       }
     ]
   },
+  "darryl-pilgrim|ricky-evans": {
+    "w": [
+      0,
+      1
+    ],
+    "last": [
+      {
+        "date": "2026-12-17",
+        "event": "Mundial 2026/27",
+        "score": [
+          0,
+          3
+        ],
+        "winner": "ricky-evans"
+      }
+    ]
+  },
   "darryl-pilgrim|ryan-searle": {
     "w": [
       0,
@@ -24977,9 +24994,18 @@
   "gerwyn-price|raymond-smith": {
     "w": [
       1,
-      0
+      1
     ],
     "last": [
+      {
+        "date": "2026-12-17",
+        "event": "Mundial 2026/27",
+        "score": [
+          2,
+          3
+        ],
+        "winner": "raymond-smith"
+      },
       {
         "date": "2026-07-15",
         "event": "New Zealand Darts Masters",
@@ -30538,6 +30564,23 @@
           3
         ],
         "winner": "scott-williams"
+      }
+    ]
+  },
+  "jermaine-wattimena|jesus-salate": {
+    "w": [
+      1,
+      0
+    ],
+    "last": [
+      {
+        "date": "2026-12-17",
+        "event": "Mundial 2026/27",
+        "score": [
+          3,
+          0
+        ],
+        "winner": "jermaine-wattimena"
       }
     ]
   },
