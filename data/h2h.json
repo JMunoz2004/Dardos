@@ -4709,6 +4709,23 @@
       }
     ]
   },
+  "brendan-dolan|ryuta-arihara": {
+    "w": [
+      0,
+      1
+    ],
+    "last": [
+      {
+        "date": "2026-12-18",
+        "event": "Mundial 2026/27",
+        "score": [
+          2,
+          3
+        ],
+        "winner": "ryuta-arihara"
+      }
+    ]
+  },
   "brendan-dolan|stephen-bunting": {
     "w": [
       1,
@@ -5814,6 +5831,23 @@
         "score": [
           2,
           1
+        ],
+        "winner": "cam-crabtree"
+      }
+    ]
+  },
+  "cam-crabtree|mickey-mansell": {
+    "w": [
+      1,
+      0
+    ],
+    "last": [
+      {
+        "date": "2026-12-18",
+        "event": "Mundial 2026/27",
+        "score": [
+          3,
+          0
         ],
         "winner": "cam-crabtree"
       }
@@ -27012,6 +27046,23 @@
       }
     ]
   },
+  "henry-coates|peter-wright": {
+    "w": [
+      1,
+      0
+    ],
+    "last": [
+      {
+        "date": "2026-12-18",
+        "event": "Mundial 2026/27",
+        "score": [
+          3,
+          1
+        ],
+        "winner": "henry-coates"
+      }
+    ]
+  },
   "henry-coates|wessel-nijman": {
     "w": [
       1,
@@ -39322,9 +39373,18 @@
   "leon-weber|ryan-joyce": {
     "w": [
       1,
-      0
+      1
     ],
     "last": [
+      {
+        "date": "2026-12-18",
+        "event": "Mundial 2026/27",
+        "score": [
+          2,
+          3
+        ],
+        "winner": "ryan-joyce"
+      },
       {
         "date": "2025-02-15",
         "event": "European Darts Grand Prix",
@@ -42880,9 +42940,18 @@
   "mario-vandenbogaerde|martin-schindler": {
     "w": [
       0,
-      1
+      2
     ],
     "last": [
+      {
+        "date": "2026-12-18",
+        "event": "Mundial 2026/27",
+        "score": [
+          1,
+          3
+        ],
+        "winner": "martin-schindler"
+      },
       {
         "date": "2025-04-21",
         "event": "German Darts Grand Prix",

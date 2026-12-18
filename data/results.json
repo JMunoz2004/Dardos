@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-18T02:47:30Z",
+  "updated_utc": "2026-12-18T20:48:59Z",
   "comment": "Resultados del Mundial 2026/27. Clave = id del partido de draw.json. score = [sets de a, sets de b]. En R2 en adelante, 'a' es el ganador del primer partido de 'from'. Pon \"locked\": true si lo corriges a mano y no quieres que el script lo pise.",
   "results": {
     "R1-01": {
@@ -313,7 +313,7 @@
         1,
         3
       ],
-      "source": "flashscore",
+      "source": "wikipedia",
       "start_utc": "2026-12-16T15:30:00Z",
       "stats": {
         "a": {
@@ -449,12 +449,30 @@
         }
       }
     },
+    "R1-29": {
+      "score": [
+        3,
+        1
+      ],
+      "source": "flashscore",
+      "start_utc": "2026-12-18T16:30:00Z",
+      "stats": {
+        "a": {
+          "avg": 95.98,
+          "s180": 6
+        },
+        "b": {
+          "avg": 86.41,
+          "s180": 1
+        }
+      }
+    },
     "R1-30": {
       "score": [
         3,
         0
       ],
-      "source": "flashscore",
+      "source": "wikipedia",
       "start_utc": "2026-12-16T19:20:00Z",
       "stats": {
         "a": {
@@ -472,7 +490,7 @@
         1,
         3
       ],
-      "source": "flashscore",
+      "source": "wikipedia",
       "start_utc": "2026-12-16T12:50:00Z",
       "stats": {
         "a": {
@@ -500,6 +518,24 @@
         "b": {
           "avg": 78.02,
           "s180": 0
+        }
+      }
+    },
+    "R1-34": {
+      "score": [
+        1,
+        3
+      ],
+      "source": "flashscore",
+      "start_utc": "2026-12-18T15:40:00Z",
+      "stats": {
+        "a": {
+          "avg": 89.0,
+          "s180": 1
+        },
+        "b": {
+          "avg": 99.17,
+          "s180": 4
         }
       }
     },
@@ -613,7 +649,7 @@
         3,
         0
       ],
-      "source": "flashscore",
+      "source": "wikipedia",
       "start_utc": "2026-12-16T13:50:00Z",
       "stats": {
         "a": {
@@ -788,6 +824,24 @@
         }
       }
     },
+    "R1-52": {
+      "score": [
+        2,
+        3
+      ],
+      "source": "flashscore",
+      "start_utc": "2026-12-18T12:50:00Z",
+      "stats": {
+        "a": {
+          "avg": 91.28,
+          "s180": 2
+        },
+        "b": {
+          "avg": 90.99,
+          "s180": 2
+        }
+      }
+    },
     "R1-53": {
       "score": [
         3,
@@ -803,6 +857,42 @@
         "b": {
           "avg": 100.3,
           "s180": 12
+        }
+      }
+    },
+    "R1-54": {
+      "score": [
+        0,
+        3
+      ],
+      "source": "flashscore",
+      "start_utc": "2026-12-18T19:20:00Z",
+      "stats": {
+        "a": {
+          "avg": 84.27,
+          "s180": 1
+        },
+        "b": {
+          "avg": 86.8,
+          "s180": 2
+        }
+      }
+    },
+    "R1-59": {
+      "score": [
+        3,
+        2
+      ],
+      "source": "flashscore",
+      "start_utc": "2026-12-18T14:35:00Z",
+      "stats": {
+        "a": {
+          "avg": 89.49,
+          "s180": 2
+        },
+        "b": {
+          "avg": 81.87,
+          "s180": 3
         }
       }
     },
