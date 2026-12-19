@@ -21185,6 +21185,23 @@
       }
     ]
   },
+  "fallon-sherrock|keane-barry": {
+    "w": [
+      0,
+      1
+    ],
+    "last": [
+      {
+        "date": "2026-12-18",
+        "event": "Mundial 2026/27",
+        "score": [
+          1,
+          3
+        ],
+        "winner": "keane-barry"
+      }
+    ]
+  },
   "fallon-sherrock|krzysztof-ratajski": {
     "w": [
       0,
@@ -34999,6 +35016,23 @@
       }
     ]
   },
+  "jose-marques|michael-van-gerwen": {
+    "w": [
+      0,
+      1
+    ],
+    "last": [
+      {
+        "date": "2026-12-18",
+        "event": "Mundial 2026/27",
+        "score": [
+          0,
+          3
+        ],
+        "winner": "michael-van-gerwen"
+      }
+    ]
+  },
   "josh-rock|justin-hood": {
     "w": [
       1,
@@ -39393,6 +39427,23 @@
           3
         ],
         "winner": "leon-weber"
+      }
+    ]
+  },
+  "lihao-wen|william-o-connor": {
+    "w": [
+      0,
+      1
+    ],
+    "last": [
+      {
+        "date": "2026-12-18",
+        "event": "Mundial 2026/27",
+        "score": [
+          0,
+          3
+        ],
+        "winner": "william-o-connor"
       }
     ]
   },
