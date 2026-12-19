@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-19T02:43:36Z",
+  "updated_utc": "2026-12-19T19:58:04Z",
   "comment": "Resultados del Mundial 2026/27. Clave = id del partido de draw.json. score = [sets de a, sets de b]. En R2 en adelante, 'a' es el ganador del primer partido de 'from'. Pon \"locked\": true si lo corriges a mano y no quieres que el script lo pise.",
   "results": {
     "R1-01": {
@@ -313,7 +313,7 @@
         3,
         1
       ],
-      "source": "flashscore",
+      "source": "wikipedia",
       "start_utc": "2026-12-17T13:45:00Z",
       "stats": {
         "a": {
@@ -503,6 +503,24 @@
         }
       }
     },
+    "R1-31": {
+      "score": [
+        3,
+        0
+      ],
+      "source": "flashscore",
+      "start_utc": "2026-12-19T14:30:00Z",
+      "stats": {
+        "a": {
+          "avg": 97.48,
+          "s180": 1
+        },
+        "b": {
+          "avg": 88.33,
+          "s180": 1
+        }
+      }
+    },
     "R1-32": {
       "score": [
         1,
@@ -580,7 +598,7 @@
         3,
         0
       ],
-      "source": "flashscore",
+      "source": "wikipedia",
       "start_utc": "2026-12-17T12:50:00Z",
       "stats": {
         "a": {
@@ -589,6 +607,24 @@
         },
         "b": {
           "avg": 81.74,
+          "s180": 1
+        }
+      }
+    },
+    "R1-37": {
+      "score": [
+        3,
+        2
+      ],
+      "source": "flashscore",
+      "start_utc": "2026-12-19T15:20:00Z",
+      "stats": {
+        "a": {
+          "avg": 93.19,
+          "s180": 5
+        },
+        "b": {
+          "avg": 83.63,
           "s180": 1
         }
       }
@@ -721,7 +757,7 @@
         3,
         0
       ],
-      "source": "flashscore",
+      "source": "wikipedia",
       "start_utc": "2026-12-17T15:45:00Z",
       "stats": {
         "a": {
@@ -757,7 +793,7 @@
         3,
         1
       ],
-      "source": "flashscore",
+      "source": "wikipedia",
       "start_utc": "2026-12-17T14:40:00Z",
       "stats": {
         "a": {
@@ -896,6 +932,21 @@
         }
       }
     },
+    "R1-56": {
+      "score": [
+        0,
+        3
+      ],
+      "source": "wikipedia",
+      "stats": {
+        "a": {
+          "avg": 86.48
+        },
+        "b": {
+          "avg": 90.23
+        }
+      }
+    },
     "R1-57": {
       "score": [
         3,
@@ -1000,6 +1051,24 @@
         },
         "b": {
           "avg": 86.92,
+          "s180": 3
+        }
+      }
+    },
+    "R1-64": {
+      "score": [
+        3,
+        0
+      ],
+      "source": "flashscore",
+      "start_utc": "2026-12-19T13:35:00Z",
+      "stats": {
+        "a": {
+          "avg": 88.32,
+          "s180": 3
+        },
+        "b": {
+          "avg": 80.43,
           "s180": 3
         }
       }

@@ -3503,6 +3503,23 @@
       }
     ]
   },
+  "brayden-hall|danny-noppert": {
+    "w": [
+      0,
+      1
+    ],
+    "last": [
+      {
+        "date": "2026-12-19",
+        "event": "Mundial 2026/27",
+        "score": [
+          2,
+          3
+        ],
+        "winner": "danny-noppert"
+      }
+    ]
+  },
   "brayden-hall|gerwyn-price": {
     "w": [
       0,
@@ -18169,6 +18186,23 @@
       }
     ]
   },
+  "dave-chisnall|lisa-ashton": {
+    "w": [
+      1,
+      0
+    ],
+    "last": [
+      {
+        "date": "2026-12-19",
+        "event": "Mundial 2026/27",
+        "score": [
+          3,
+          0
+        ],
+        "winner": "dave-chisnall"
+      }
+    ]
+  },
   "dave-chisnall|lukas-wenig": {
     "w": [
       1,
@@ -31892,6 +31926,23 @@
       }
     ]
   },
+  "jim-long|krzysztof-ratajski": {
+    "w": [
+      0,
+      1
+    ],
+    "last": [
+      {
+        "date": "2026-12-19",
+        "event": "Mundial 2026/27",
+        "score": [
+          0,
+          3
+        ],
+        "winner": "krzysztof-ratajski"
+      }
+    ]
+  },
   "jim-long|luke-littler": {
     "w": [
       0,
@@ -42968,6 +43019,23 @@
           6
         ],
         "winner": "nathan-aspinall"
+      }
+    ]
+  },
+  "man-lok-leung|richard-veenstra": {
+    "w": [
+      1,
+      0
+    ],
+    "last": [
+      {
+        "date": "2026-12-19",
+        "event": "Mundial 2026/27",
+        "score": [
+          3,
+          0
+        ],
+        "winner": "man-lok-leung"
       }
     ]
   },
