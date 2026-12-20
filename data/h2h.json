@@ -2931,6 +2931,23 @@
       }
     ]
   },
+  "ben-robb|luke-woodhouse": {
+    "w": [
+      0,
+      1
+    ],
+    "last": [
+      {
+        "date": "2026-12-19",
+        "event": "Mundial 2026/27",
+        "score": [
+          1,
+          3
+        ],
+        "winner": "luke-woodhouse"
+      }
+    ]
+  },
   "ben-robb|michael-van-gerwen": {
     "w": [
       0,
@@ -12758,9 +12775,18 @@
   "daniel-klose|ricardo-pietreczko": {
     "w": [
       0,
-      2
+      3
     ],
     "last": [
+      {
+        "date": "2026-12-19",
+        "event": "Mundial 2026/27",
+        "score": [
+          0,
+          3
+        ],
+        "winner": "ricardo-pietreczko"
+      },
       {
         "date": "2025-03-23",
         "event": "European Darts Trophy",
@@ -32139,6 +32165,23 @@
       }
     ]
   },
+  "jimmy-van-schie|nathan-aspinall": {
+    "w": [
+      0,
+      1
+    ],
+    "last": [
+      {
+        "date": "2026-12-19",
+        "event": "Mundial 2026/27",
+        "score": [
+          1,
+          3
+        ],
+        "winner": "nathan-aspinall"
+      }
+    ]
+  },
   "jimmy-van-schie|richard-veenstra": {
     "w": [
       1,
@@ -46764,6 +46807,23 @@
           6
         ],
         "winner": "niels-zonneveld"
+      }
+    ]
+  },
+  "mike-de-decker|nitin-kumar": {
+    "w": [
+      0,
+      1
+    ],
+    "last": [
+      {
+        "date": "2026-12-19",
+        "event": "Mundial 2026/27",
+        "score": [
+          2,
+          3
+        ],
+        "winner": "nitin-kumar"
       }
     ]
   },
