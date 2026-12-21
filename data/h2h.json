@@ -307,6 +307,23 @@
       }
     ]
   },
+  "adam-sevada|luke-littler": {
+    "w": [
+      0,
+      1
+    ],
+    "last": [
+      {
+        "date": "2026-12-20",
+        "event": "Mundial 2026/27",
+        "score": [
+          0,
+          3
+        ],
+        "winner": "luke-littler"
+      }
+    ]
+  },
   "adam-sevada|maik-kuivenhoven": {
     "w": [
       1,
@@ -2747,6 +2764,23 @@
         "score": [
           3,
           1
+        ],
+        "winner": "beau-greaves"
+      }
+    ]
+  },
+  "beau-greaves|gabriel-clemens": {
+    "w": [
+      1,
+      0
+    ],
+    "last": [
+      {
+        "date": "2026-12-20",
+        "event": "Mundial 2026/27",
+        "score": [
+          3,
+          2
         ],
         "winner": "beau-greaves"
       }
@@ -31693,6 +31727,23 @@
         "score": [
           6,
           5
+        ],
+        "winner": "jermaine-wattimena"
+      }
+    ]
+  },
+  "jermaine-wattimena|ricky-evans": {
+    "w": [
+      1,
+      0
+    ],
+    "last": [
+      {
+        "date": "2026-12-20",
+        "event": "Mundial 2026/27",
+        "score": [
+          3,
+          0
         ],
         "winner": "jermaine-wattimena"
       }

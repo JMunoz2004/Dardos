@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-20T20:18:43Z",
+  "updated_utc": "2026-12-21T02:44:09Z",
   "comment": "Resultados del Mundial 2026/27. Clave = id del partido de draw.json. score = [sets de a, sets de b]. En R2 en adelante, 'a' es el ganador del primer partido de 'from'. Pon \"locked\": true si lo corriges a mano y no quieres que el script lo pise.",
   "results": {
     "R1-01": {
@@ -331,7 +331,7 @@
         3,
         0
       ],
-      "source": "flashscore",
+      "source": "wikipedia",
       "start_utc": "2026-12-18T22:05:00Z",
       "stats": {
         "a": {
@@ -1132,7 +1132,7 @@
         3,
         0
       ],
-      "source": "flashscore",
+      "source": "wikipedia",
       "start_utc": "2026-12-19T13:35:00Z",
       "stats": {
         "a": {
@@ -1141,6 +1141,24 @@
         },
         "b": {
           "avg": 80.43,
+          "s180": 3
+        }
+      }
+    },
+    "R2-01": {
+      "score": [
+        3,
+        0
+      ],
+      "source": "flashscore",
+      "start_utc": "2026-12-20T21:20:00Z",
+      "stats": {
+        "a": {
+          "avg": 96.09,
+          "s180": 8
+        },
+        "b": {
+          "avg": 87.84,
           "s180": 3
         }
       }
@@ -1199,6 +1217,24 @@
         }
       }
     },
+    "R2-05": {
+      "score": [
+        3,
+        2
+      ],
+      "source": "flashscore",
+      "start_utc": "2026-12-20T20:15:00Z",
+      "stats": {
+        "a": {
+          "avg": 97.88,
+          "s180": 6
+        },
+        "b": {
+          "avg": 89.59,
+          "s180": 4
+        }
+      }
+    },
     "R2-06": {
       "score": [
         3,
@@ -1214,6 +1250,24 @@
         "b": {
           "avg": 91.79,
           "s180": 3
+        }
+      }
+    },
+    "R2-12": {
+      "score": [
+        3,
+        0
+      ],
+      "source": "flashscore",
+      "start_utc": "2026-12-20T22:05:00Z",
+      "stats": {
+        "a": {
+          "avg": 89.56,
+          "s180": 1
+        },
+        "b": {
+          "avg": 88.19,
+          "s180": 4
         }
       }
     },
