@@ -2709,6 +2709,23 @@
       }
     ]
   },
+  "archie-self|joe-hunt": {
+    "w": [
+      1,
+      0
+    ],
+    "last": [
+      {
+        "date": "2026-12-21",
+        "event": "Mundial 2026/27",
+        "score": [
+          3,
+          2
+        ],
+        "winner": "archie-self"
+      }
+    ]
+  },
   "beau-greaves|christian-kist": {
     "w": [
       1,
@@ -3386,9 +3403,18 @@
   "bradley-brooks|luke-humphries": {
     "w": [
       0,
-      1
+      2
     ],
     "last": [
+      {
+        "date": "2026-12-21",
+        "event": "Mundial 2026/27",
+        "score": [
+          0,
+          3
+        ],
+        "winner": "luke-humphries"
+      },
       {
         "date": "2023-05-07",
         "event": "Belgian Darts Open",
@@ -5656,10 +5682,19 @@
   },
   "callan-rydz|nathan-aspinall": {
     "w": [
-      1,
+      2,
       0
     ],
     "last": [
+      {
+        "date": "2026-12-21",
+        "event": "Mundial 2026/27",
+        "score": [
+          3,
+          1
+        ],
+        "winner": "callan-rydz"
+      },
       {
         "date": "2021-12-28",
         "event": "Mundial 2022",
@@ -36450,9 +36485,18 @@
   "karel-sedlacek|martin-schindler": {
     "w": [
       0,
-      4
+      5
     ],
     "last": [
+      {
+        "date": "2026-12-21",
+        "event": "Mundial 2026/27",
+        "score": [
+          0,
+          3
+        ],
+        "winner": "martin-schindler"
+      },
       {
         "date": "2026-10-18",
         "event": "Dutch Darts Championship",
