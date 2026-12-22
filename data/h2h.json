@@ -13994,9 +13994,18 @@
   "danny-noppert|justin-hood": {
     "w": [
       0,
-      1
+      2
     ],
     "last": [
+      {
+        "date": "2026-12-22",
+        "event": "Mundial 2026/27",
+        "score": [
+          1,
+          3
+        ],
+        "winner": "justin-hood"
+      },
       {
         "date": "2025-12-16",
         "event": "Mundial 2026",
@@ -21004,9 +21013,18 @@
   "dirk-van-duijvenbode|raymond-van-barneveld": {
     "w": [
       1,
-      1
+      2
     ],
     "last": [
+      {
+        "date": "2026-12-22",
+        "event": "Mundial 2026/27",
+        "score": [
+          1,
+          3
+        ],
+        "winner": "raymond-van-barneveld"
+      },
       {
         "date": "2023-05-07",
         "event": "Belgian Darts Open",
@@ -23047,10 +23065,19 @@
   },
   "gary-anderson|michael-smith": {
     "w": [
-      2,
+      3,
       3
     ],
     "last": [
+      {
+        "date": "2026-12-22",
+        "event": "Mundial 2026/27",
+        "score": [
+          3,
+          0
+        ],
+        "winner": "gary-anderson"
+      },
       {
         "date": "2024-10-13",
         "event": "World Grand Prix (darts)",
@@ -39900,6 +39927,23 @@
       }
     ]
   },
+  "lukas-wenig|stephen-bunting": {
+    "w": [
+      0,
+      1
+    ],
+    "last": [
+      {
+        "date": "2026-12-22",
+        "event": "Mundial 2026/27",
+        "score": [
+          0,
+          3
+        ],
+        "winner": "stephen-bunting"
+      }
+    ]
+  },
   "lukas-wenig|vicky-pruim": {
     "w": [
       1,
@@ -48075,6 +48119,23 @@
         "score": [
           6,
           4
+        ],
+        "winner": "niels-zonneveld"
+      }
+    ]
+  },
+  "niels-zonneveld|paolo-nebrida": {
+    "w": [
+      1,
+      0
+    ],
+    "last": [
+      {
+        "date": "2026-12-22",
+        "event": "Mundial 2026/27",
+        "score": [
+          3,
+          2
         ],
         "winner": "niels-zonneveld"
       }
