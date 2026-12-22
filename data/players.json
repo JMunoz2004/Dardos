@@ -1,6 +1,6 @@
 {
-  "generated_utc": "2026-12-21T23:16:12Z",
-  "reference_date": "2026-12-21",
+  "generated_utc": "2026-12-22T04:19:33Z",
+  "reference_date": "2026-12-22",
   "avg_vol_pop": 6.105,
   "n_matches_history": 10104,
   "players": [
@@ -16,9 +16,9 @@
       "stats": {
         "avg": {
           "weighted": 100.66,
-          "recent_weight": 99.24,
+          "recent_weight": 99.11,
           "all": 100.8,
-          "m3": 100.3,
+          "m3": 100.5,
           "m6": 101.4,
           "m12": 100.6,
           "worlds": 102.0,
@@ -73,7 +73,7 @@
           "L",
           "W"
         ],
-        "trend_avg_3m": -0.3
+        "trend_avg_3m": -0.1
       },
       "series": [
         {
@@ -556,10 +556,10 @@
       "stats": {
         "avg": {
           "weighted": 96.96,
-          "recent_weight": 100.71,
+          "recent_weight": 100.58,
           "all": 97.0,
           "m3": 96.1,
-          "m6": 96.2,
+          "m6": 96.3,
           "m12": 96.1,
           "worlds": 99.2,
           "sets": 96.5
@@ -1018,9 +1018,9 @@
       "stats": {
         "avg": {
           "weighted": 97.84,
-          "recent_weight": 128.44,
+          "recent_weight": 128.28,
           "all": 96.6,
-          "m3": 96.9,
+          "m3": 96.7,
           "m6": 96.8,
           "m12": 98.5,
           "worlds": 94.8,
@@ -1075,7 +1075,7 @@
           "W",
           "W"
         ],
-        "trend_avg_3m": -1.6
+        "trend_avg_3m": -1.8
       },
       "series": [
         {
@@ -1764,9 +1764,9 @@
       "stats": {
         "avg": {
           "weighted": 99.23,
-          "recent_weight": 130.79,
+          "recent_weight": 130.63,
           "all": 98.7,
-          "m3": 99.8,
+          "m3": 99.9,
           "m6": 99.2,
           "m12": 100.1,
           "worlds": 96.8,
@@ -1821,7 +1821,7 @@
           "W",
           "W"
         ],
-        "trend_avg_3m": -0.3
+        "trend_avg_3m": -0.2
       },
       "series": [
         {
@@ -2486,10 +2486,10 @@
       "stats": {
         "avg": {
           "weighted": 95.65,
-          "recent_weight": 113.22,
+          "recent_weight": 113.08,
           "all": 94.8,
-          "m3": 96.9,
-          "m6": 95.5,
+          "m3": 97.4,
+          "m6": 95.6,
           "m12": 96.5,
           "worlds": 93.6,
           "sets": 90.5
@@ -2543,7 +2543,7 @@
           "W",
           "W"
         ],
-        "trend_avg_3m": 0.4
+        "trend_avg_3m": 0.9
       },
       "series": [
         {
@@ -3140,10 +3140,10 @@
       "stats": {
         "avg": {
           "weighted": 96.9,
-          "recent_weight": 119.43,
+          "recent_weight": 119.28,
           "all": 98.1,
-          "m3": 93.2,
-          "m6": 93.6,
+          "m3": 92.8,
+          "m6": 93.4,
           "m12": 95.2,
           "worlds": 99.7,
           "sets": 97.6
@@ -3197,7 +3197,7 @@
           "L",
           "L"
         ],
-        "trend_avg_3m": -2.0
+        "trend_avg_3m": -2.4
       },
       "series": [
         {
@@ -4218,9 +4218,9 @@
       "stats": {
         "avg": {
           "weighted": 95.58,
-          "recent_weight": 83.54,
+          "recent_weight": 83.44,
           "all": 94.9,
-          "m3": 96.6,
+          "m3": 96.1,
           "m6": 96.0,
           "m12": 95.4,
           "worlds": 93.1,
@@ -4275,7 +4275,7 @@
           "W",
           "W"
         ],
-        "trend_avg_3m": 1.2
+        "trend_avg_3m": 0.7
       },
       "series": [
         {
@@ -4776,9 +4776,9 @@
       "stats": {
         "avg": {
           "weighted": 94.3,
-          "recent_weight": 82.95,
+          "recent_weight": 82.86,
           "all": 93.3,
-          "m3": 94.7,
+          "m3": 94.9,
           "m6": 95.2,
           "m12": 95.3,
           "worlds": 92.0,
@@ -4833,7 +4833,7 @@
           "W",
           "W"
         ],
-        "trend_avg_3m": -0.6
+        "trend_avg_3m": -0.4
       },
       "series": [
         {
@@ -5624,10 +5624,10 @@
       "stats": {
         "avg": {
           "weighted": 96.2,
-          "recent_weight": 102.05,
+          "recent_weight": 101.93,
           "all": 95.4,
-          "m3": 97.0,
-          "m6": 97.5,
+          "m3": 97.1,
+          "m6": 97.4,
           "m12": 97.4,
           "worlds": 95.0,
           "sets": 92.6
@@ -5681,7 +5681,7 @@
           "W",
           "W"
         ],
-        "trend_avg_3m": -0.4
+        "trend_avg_3m": -0.3
       },
       "series": [
         {
@@ -6286,10 +6286,10 @@
       "stats": {
         "avg": {
           "weighted": 95.6,
-          "recent_weight": 108.6,
+          "recent_weight": 108.47,
           "all": 94.8,
-          "m3": 92.8,
-          "m6": 93.6,
+          "m3": 92.2,
+          "m6": 93.4,
           "m12": 94.6,
           "worlds": 94.9,
           "sets": 91.7
@@ -6343,7 +6343,7 @@
           "W",
           "W"
         ],
-        "trend_avg_3m": -1.8
+        "trend_avg_3m": -2.4
       },
       "series": [
         {
@@ -7012,10 +7012,10 @@
       "stats": {
         "avg": {
           "weighted": 96.03,
-          "recent_weight": 66.9,
+          "recent_weight": 66.82,
           "all": 95.6,
-          "m3": 95.8,
-          "m6": 96.1,
+          "m3": 95.6,
+          "m6": 95.6,
           "m12": 96.9,
           "worlds": 95.7,
           "sets": 92.2
@@ -7069,7 +7069,7 @@
           "W",
           "W"
         ],
-        "trend_avg_3m": -1.1
+        "trend_avg_3m": -1.3
       },
       "series": [
         {
@@ -7410,10 +7410,10 @@
       "stats": {
         "avg": {
           "weighted": 94.6,
-          "recent_weight": 73.62,
+          "recent_weight": 73.53,
           "all": 93.6,
           "m3": 96.2,
-          "m6": 93.7,
+          "m6": 93.9,
           "m12": 92.6,
           "worlds": 92.6,
           "sets": 90.3
@@ -7927,9 +7927,9 @@
       "stats": {
         "avg": {
           "weighted": 95.56,
-          "recent_weight": 82.82,
+          "recent_weight": 82.71,
           "all": 95.9,
-          "m3": 94.8,
+          "m3": 93.8,
           "m6": 92.6,
           "m12": 94.1,
           "worlds": 93.9,
@@ -7984,7 +7984,7 @@
           "W",
           "L"
         ],
-        "trend_avg_3m": 0.7
+        "trend_avg_3m": -0.3
       },
       "series": [
         {
@@ -8415,9 +8415,9 @@
       "stats": {
         "avg": {
           "weighted": 94.71,
-          "recent_weight": 70.66,
+          "recent_weight": 70.57,
           "all": 94.1,
-          "m3": 94.9,
+          "m3": 94.6,
           "m6": 94.6,
           "m12": 94.7,
           "worlds": 94.0,
@@ -8472,7 +8472,7 @@
           "L",
           "L"
         ],
-        "trend_avg_3m": 0.2
+        "trend_avg_3m": -0.1
       },
       "series": [
         {
@@ -9077,10 +9077,10 @@
       "stats": {
         "avg": {
           "weighted": 95.17,
-          "recent_weight": 88.18,
+          "recent_weight": 88.06,
           "all": 94.8,
-          "m3": 96.5,
-          "m6": 95.2,
+          "m3": 96.9,
+          "m6": 95.8,
           "m12": 94.3,
           "worlds": 92.8,
           "sets": 89.4
@@ -9134,7 +9134,7 @@
           "W",
           "W"
         ],
-        "trend_avg_3m": 2.2
+        "trend_avg_3m": 2.6
       },
       "series": [
         {
@@ -9619,10 +9619,10 @@
       "stats": {
         "avg": {
           "weighted": 95.16,
-          "recent_weight": 86.06,
+          "recent_weight": 85.96,
           "all": 94.5,
-          "m3": 92.6,
-          "m6": 93.1,
+          "m3": 93.5,
+          "m6": 93.2,
           "m12": 93.9,
           "worlds": 96.1,
           "sets": 92.6
@@ -9676,7 +9676,7 @@
           "L",
           "L"
         ],
-        "trend_avg_3m": -1.3
+        "trend_avg_3m": -0.4
       },
       "series": [
         {
@@ -10313,10 +10313,10 @@
       "stats": {
         "avg": {
           "weighted": 95.06,
-          "recent_weight": 54.6,
+          "recent_weight": 54.53,
           "all": 94.2,
           "m3": 96.2,
-          "m6": 96.2,
+          "m6": 95.9,
           "m12": 96.5,
           "worlds": 92.6,
           "sets": 92.6
@@ -10766,7 +10766,7 @@
       "stats": {
         "avg": {
           "weighted": 95.66,
-          "recent_weight": 40.77,
+          "recent_weight": 40.73,
           "all": 95.7,
           "m3": 92.2,
           "m6": 93.7,
@@ -11762,10 +11762,10 @@
       "stats": {
         "avg": {
           "weighted": 94.13,
-          "recent_weight": 70.67,
+          "recent_weight": 70.58,
           "all": 93.0,
           "m3": 96.2,
-          "m6": 96.7,
+          "m6": 97.3,
           "m12": 96.1,
           "worlds": 92.3,
           "sets": 90.7
@@ -12328,10 +12328,10 @@
       "stats": {
         "avg": {
           "weighted": 93.84,
-          "recent_weight": 70.64,
+          "recent_weight": 70.56,
           "all": 92.6,
-          "m3": 91.5,
-          "m6": 91.6,
+          "m3": 91.3,
+          "m6": 92.0,
           "m12": 92.5,
           "worlds": 92.5,
           "sets": 89.4
@@ -12385,7 +12385,7 @@
           "L",
           "W"
         ],
-        "trend_avg_3m": -1.0
+        "trend_avg_3m": -1.2
       },
       "series": [
         {
@@ -12938,10 +12938,10 @@
       "stats": {
         "avg": {
           "weighted": 93.88,
-          "recent_weight": 75.1,
+          "recent_weight": 75.01,
           "all": 93.6,
           "m3": 92.9,
-          "m6": 93.5,
+          "m6": 93.8,
           "m12": 94.2,
           "worlds": 94.6,
           "sets": 91.9
@@ -13556,10 +13556,10 @@
       "stats": {
         "avg": {
           "weighted": 94.15,
-          "recent_weight": 89.05,
+          "recent_weight": 88.93,
           "all": 93.9,
-          "m3": 94.5,
-          "m6": 94.4,
+          "m3": 94.9,
+          "m6": 94.6,
           "m12": 94.2,
           "worlds": 92.9,
           "sets": 91.8
@@ -13613,7 +13613,7 @@
           "W",
           "L"
         ],
-        "trend_avg_3m": 0.3
+        "trend_avg_3m": 0.7
       },
       "series": [
         {
@@ -14102,10 +14102,10 @@
       "stats": {
         "avg": {
           "weighted": 93.77,
-          "recent_weight": 77.49,
+          "recent_weight": 77.39,
           "all": 93.5,
-          "m3": 90.5,
-          "m6": 91.0,
+          "m3": 90.2,
+          "m6": 90.9,
           "m12": 92.5,
           "worlds": 92.3,
           "sets": 89.7
@@ -14159,7 +14159,7 @@
           "W",
           "W"
         ],
-        "trend_avg_3m": -2.0
+        "trend_avg_3m": -2.3
       },
       "series": [
         {
@@ -14658,10 +14658,10 @@
       "stats": {
         "avg": {
           "weighted": 95.76,
-          "recent_weight": 94.48,
+          "recent_weight": 94.36,
           "all": 95.7,
-          "m3": 95.7,
-          "m6": 96.3,
+          "m3": 95.4,
+          "m6": 95.8,
           "m12": 96.3,
           "worlds": 97.3,
           "sets": 92.5
@@ -14716,7 +14716,7 @@
           "W",
           "L"
         ],
-        "trend_avg_3m": -0.6
+        "trend_avg_3m": -0.9
       },
       "series": [
         {
@@ -15327,10 +15327,10 @@
       "stats": {
         "avg": {
           "weighted": 92.64,
-          "recent_weight": 59.25,
+          "recent_weight": 59.18,
           "all": 92.6,
           "m3": 92.4,
-          "m6": 92.7,
+          "m6": 92.0,
           "m12": 92.9,
           "worlds": 87.8,
           "sets": 86.9
@@ -15765,10 +15765,10 @@
       "stats": {
         "avg": {
           "weighted": 93.96,
-          "recent_weight": 54.47,
+          "recent_weight": 54.4,
           "all": 93.5,
           "m3": 93.4,
-          "m6": 93.0,
+          "m6": 92.8,
           "m12": 94.3,
           "worlds": 90.9,
           "sets": 90.1
@@ -16229,10 +16229,10 @@
       "stats": {
         "avg": {
           "weighted": 91.88,
-          "recent_weight": 65.21,
+          "recent_weight": 65.13,
           "all": 92.2,
           "m3": 87.9,
-          "m6": 89.6,
+          "m6": 89.3,
           "m12": 90.8,
           "worlds": 92.5,
           "sets": 91.1
@@ -16821,10 +16821,10 @@
       "stats": {
         "avg": {
           "weighted": 92.29,
-          "recent_weight": 60.26,
+          "recent_weight": 60.18,
           "all": 91.9,
           "m3": 88.9,
-          "m6": 91.2,
+          "m6": 90.8,
           "m12": 92.1,
           "worlds": 92.4,
           "sets": 88.4
@@ -17337,10 +17337,10 @@
       "stats": {
         "avg": {
           "weighted": 93.04,
-          "recent_weight": 47.17,
+          "recent_weight": 47.11,
           "all": 92.2,
           "m3": 95.2,
-          "m6": 93.3,
+          "m6": 93.9,
           "m12": 93.2,
           "worlds": 93.1,
           "sets": 92.8
@@ -17936,10 +17936,10 @@
       "stats": {
         "avg": {
           "weighted": 93.95,
-          "recent_weight": 41.5,
+          "recent_weight": 41.44,
           "all": 94.3,
           "m3": 90.4,
-          "m6": 93.7,
+          "m6": 93.4,
           "m12": 93.3,
           "worlds": 92.4,
           "sets": 90.4
@@ -18256,10 +18256,10 @@
       "stats": {
         "avg": {
           "weighted": 93.07,
-          "recent_weight": 64.56,
+          "recent_weight": 64.48,
           "all": 93.5,
-          "m3": 90.0,
-          "m6": 89.6,
+          "m3": 88.1,
+          "m6": 89.7,
           "m12": 91.4,
           "worlds": 94.8,
           "sets": 90.5
@@ -18313,7 +18313,7 @@
           "L",
           "L"
         ],
-        "trend_avg_3m": -1.4
+        "trend_avg_3m": -3.3
       },
       "series": [
         {
@@ -18928,10 +18928,10 @@
       "stats": {
         "avg": {
           "weighted": 92.01,
-          "recent_weight": 68.03,
+          "recent_weight": 67.94,
           "all": 92.9,
           "m3": 94.4,
-          "m6": 93.3,
+          "m6": 93.1,
           "m12": 92.9,
           "worlds": 93.6,
           "sets": 89.8
@@ -19639,7 +19639,7 @@
       "stats": {
         "avg": {
           "weighted": 88.58,
-          "recent_weight": 8.74,
+          "recent_weight": 8.73,
           "all": 89.4,
           "m3": 92.4,
           "m6": 91.0,
@@ -19919,7 +19919,7 @@
       "stats": {
         "avg": {
           "weighted": 85.39,
-          "recent_weight": 4.79,
+          "recent_weight": 4.78,
           "all": 83.4,
           "m3": 87.7,
           "m6": 87.7,
@@ -20107,7 +20107,7 @@
       "stats": {
         "avg": {
           "weighted": 90.7,
-          "recent_weight": 18.61,
+          "recent_weight": 18.59,
           "all": 89.2,
           "m3": 94.6,
           "m6": 94.6,
@@ -20535,7 +20535,7 @@
       "stats": {
         "avg": {
           "weighted": 87.74,
-          "recent_weight": 2.78,
+          "recent_weight": 2.77,
           "all": 84.8,
           "m3": 88.9,
           "m6": 88.9,
@@ -20697,7 +20697,7 @@
       "stats": {
         "avg": {
           "weighted": 85.96,
-          "recent_weight": 3.01,
+          "recent_weight": 3.0,
           "all": 83.6,
           "m3": 82.9,
           "m6": 81.7,
@@ -21076,7 +21076,7 @@
       "stats": {
         "avg": {
           "weighted": 92.79,
-          "recent_weight": 10.15,
+          "recent_weight": 10.14,
           "all": 93.8,
           "m3": 92.6,
           "m6": 94.6,
@@ -21292,9 +21292,9 @@
       "stats": {
         "avg": {
           "weighted": 87.96,
-          "recent_weight": 5.82,
+          "recent_weight": 5.81,
           "all": 88.6,
-          "m3": 89.6,
+          "m3": 86.0,
           "m6": 87.9,
           "m12": 87.9,
           "worlds": 87.2,
@@ -21349,7 +21349,7 @@
           "L",
           "L"
         ],
-        "trend_avg_3m": 1.7
+        "trend_avg_3m": -1.9
       },
       "series": [
         {
@@ -21593,7 +21593,7 @@
       "stats": {
         "avg": {
           "weighted": 91.17,
-          "recent_weight": 20.64,
+          "recent_weight": 20.61,
           "all": 90.4,
           "m3": 93.1,
           "m6": 91.7,
@@ -21998,7 +21998,7 @@
       "stats": {
         "avg": {
           "weighted": 89.84,
-          "recent_weight": 27.93,
+          "recent_weight": 27.9,
           "all": 90.4,
           "m3": 89.0,
           "m6": 89.7,
@@ -22760,9 +22760,9 @@
       "stats": {
         "avg": {
           "weighted": 92.99,
-          "recent_weight": 4.98,
+          "recent_weight": 4.97,
           "all": 96.1,
-          "m3": 93.0,
+          "m3": 89.3,
           "m6": 96.3,
           "m12": 96.3,
           "worlds": 89.3,
@@ -22813,7 +22813,7 @@
           "W",
           "L"
         ],
-        "trend_avg_3m": -3.3
+        "trend_avg_3m": -7.0
       },
       "series": [
         {
@@ -22905,9 +22905,9 @@
       "stats": {
         "avg": {
           "weighted": 92.1,
-          "recent_weight": 28.67,
+          "recent_weight": 28.63,
           "all": 91.2,
-          "m3": 92.6,
+          "m3": 91.7,
           "m6": 91.9,
           "m12": 92.3,
           "worlds": 94.6,
@@ -22963,7 +22963,7 @@
           "L",
           "L"
         ],
-        "trend_avg_3m": 0.3
+        "trend_avg_3m": -0.6
       },
       "series": [
         {
@@ -23502,7 +23502,7 @@
       "stats": {
         "avg": {
           "weighted": 89.05,
-          "recent_weight": 8.21,
+          "recent_weight": 8.2,
           "all": 89.7,
           "m3": 88.0,
           "m6": 88.0,
@@ -23764,7 +23764,7 @@
       "stats": {
         "avg": {
           "weighted": 91.98,
-          "recent_weight": 8.78,
+          "recent_weight": 8.77,
           "all": 93.1,
           "m3": 94.5,
           "m6": 94.3,
@@ -23989,7 +23989,7 @@
       "stats": {
         "avg": {
           "weighted": 87.64,
-          "recent_weight": 10.21,
+          "recent_weight": 10.2,
           "all": 87.7,
           "m3": 86.1,
           "m6": 86.1,
@@ -24590,7 +24590,7 @@
       "stats": {
         "avg": {
           "weighted": 92.55,
-          "recent_weight": 17.66,
+          "recent_weight": 17.64,
           "all": 91.7,
           "m3": 94.9,
           "m6": 93.0,
@@ -24925,7 +24925,7 @@
       "stats": {
         "avg": {
           "weighted": 89.09,
-          "recent_weight": 10.44,
+          "recent_weight": 10.43,
           "all": 89.2,
           "m3": 92.7,
           "m6": 92.7,
@@ -25137,10 +25137,10 @@
       "stats": {
         "avg": {
           "weighted": 93.63,
-          "recent_weight": 25.95,
+          "recent_weight": 25.92,
           "all": 91.9,
           "m3": 95.6,
-          "m6": 95.2,
+          "m6": 95.5,
           "m12": 94.2,
           "worlds": 90.5,
           "sets": 89.0
@@ -25623,7 +25623,7 @@
       "stats": {
         "avg": {
           "weighted": 89.56,
-          "recent_weight": 6.08,
+          "recent_weight": 6.07,
           "all": 90.2,
           "m3": 89.4,
           "m6": 94.1,
@@ -25832,8 +25832,8 @@
       "data_quality": "histórico",
       "stats": {
         "avg": {
-          "weighted": 86.91,
-          "recent_weight": 4.35,
+          "weighted": 86.92,
+          "recent_weight": 4.34,
           "all": 86.4,
           "m3": 86.8,
           "m6": 86.8,
@@ -26165,7 +26165,7 @@
       "stats": {
         "avg": {
           "weighted": 91.22,
-          "recent_weight": 15.24,
+          "recent_weight": 15.22,
           "all": 91.6,
           "m3": 92.3,
           "m6": 90.0,
@@ -26711,7 +26711,7 @@
       "stats": {
         "avg": {
           "weighted": 89.63,
-          "recent_weight": 5.35,
+          "recent_weight": 5.34,
           "all": 91.8,
           "m3": 86.7,
           "m6": 86.7,
@@ -26891,7 +26891,7 @@
       "stats": {
         "avg": {
           "weighted": 92.99,
-          "recent_weight": 67.51,
+          "recent_weight": 67.43,
           "all": 95.2,
           "m3": 86.9,
           "m6": 88.9,
@@ -27912,8 +27912,8 @@
       "data_quality": "pocos datos",
       "stats": {
         "avg": {
-          "weighted": 84.39,
-          "recent_weight": 2.24,
+          "weighted": 84.4,
+          "recent_weight": 2.23,
           "all": 80.2,
           "m3": 76.3,
           "m6": 76.3,
@@ -28558,7 +28558,7 @@
       "stats": {
         "avg": {
           "weighted": 93.05,
-          "recent_weight": 36.22,
+          "recent_weight": 36.17,
           "all": 92.9,
           "m3": 93.3,
           "m6": 93.9,
@@ -29734,7 +29734,7 @@
       "stats": {
         "avg": {
           "weighted": 92.32,
-          "recent_weight": 5.3,
+          "recent_weight": 5.29,
           "all": 94.2,
           "m3": 95.2,
           "m6": 95.2,
@@ -29873,7 +29873,7 @@
       "stats": {
         "avg": {
           "weighted": 89.95,
-          "recent_weight": 23.53,
+          "recent_weight": 23.51,
           "all": 92.2,
           "m3": 88.9,
           "m6": 88.9,
@@ -30673,7 +30673,7 @@
       "stats": {
         "avg": {
           "weighted": 92.52,
-          "recent_weight": 18.21,
+          "recent_weight": 18.18,
           "all": 92.3,
           "m3": 95.9,
           "m6": 94.0,
@@ -30961,10 +30961,10 @@
       "stats": {
         "avg": {
           "weighted": 92.23,
-          "recent_weight": 28.16,
+          "recent_weight": 28.13,
           "all": 90.9,
           "m3": 93.2,
-          "m6": 92.9,
+          "m6": 93.2,
           "m12": 93.3,
           "worlds": 90.9,
           "sets": 90.9
@@ -31450,7 +31450,7 @@
       "stats": {
         "avg": {
           "weighted": 89.12,
-          "recent_weight": 12.74,
+          "recent_weight": 12.73,
           "all": 90.4,
           "m3": 88.0,
           "m6": 88.0,
@@ -32053,10 +32053,10 @@
       "stats": {
         "avg": {
           "weighted": 88.85,
-          "recent_weight": 9.73,
+          "recent_weight": 9.71,
           "all": 87.3,
-          "m3": 91.4,
-          "m6": 91.4,
+          "m3": 88.3,
+          "m6": 91.3,
           "m12": 90.7,
           "worlds": 82.1,
           "sets": 82.1
@@ -32110,7 +32110,7 @@
           "L",
           "L"
         ],
-        "trend_avg_3m": 0.7
+        "trend_avg_3m": -2.4
       },
       "series": [
         {
@@ -32293,7 +32293,7 @@
       "stats": {
         "avg": {
           "weighted": 91.47,
-          "recent_weight": 10.7,
+          "recent_weight": 10.68,
           "all": 92.4,
           "m3": 92.8,
           "m6": 92.8,
@@ -32455,7 +32455,7 @@
       "stats": {
         "avg": {
           "weighted": 90.01,
-          "recent_weight": 2.95,
+          "recent_weight": 2.94,
           "all": 92.1,
           "m3": 92.1,
           "m6": 92.1,
@@ -32874,10 +32874,10 @@
       "stats": {
         "avg": {
           "weighted": 94.93,
-          "recent_weight": 13.92,
+          "recent_weight": 13.9,
           "all": 95.9,
           "m3": 95.0,
-          "m6": 93.3,
+          "m6": 95.0,
           "m12": 95.0,
           "worlds": 97.6,
           "sets": 97.6
@@ -33173,10 +33173,10 @@
       "stats": {
         "avg": {
           "weighted": 91.69,
-          "recent_weight": 36.96,
+          "recent_weight": 36.92,
           "all": 91.3,
-          "m3": 93.3,
-          "m6": 92.7,
+          "m3": 92.7,
+          "m6": 92.6,
           "m12": 91.5,
           "worlds": 90.2,
           "sets": 90.2
@@ -33230,7 +33230,7 @@
           "W",
           "W"
         ],
-        "trend_avg_3m": 1.8
+        "trend_avg_3m": 1.2
       },
       "series": [
         {
@@ -33682,10 +33682,10 @@
       "stats": {
         "avg": {
           "weighted": 91.74,
-          "recent_weight": 24.13,
+          "recent_weight": 24.1,
           "all": 91.7,
           "m3": 91.7,
-          "m6": 92.1,
+          "m6": 92.7,
           "m12": 91.7,
           "worlds": 90.3,
           "sets": 90.3
@@ -34176,10 +34176,10 @@
       "stats": {
         "avg": {
           "weighted": 92.64,
-          "recent_weight": 42.07,
+          "recent_weight": 42.02,
           "all": 92.9,
           "m3": 94.5,
-          "m6": 92.2,
+          "m6": 92.6,
           "m12": 93.4,
           "worlds": 92.2,
           "sets": 91.0
@@ -35094,7 +35094,7 @@
       "stats": {
         "avg": {
           "weighted": 84.78,
-          "recent_weight": 1.98,
+          "recent_weight": 1.97,
           "all": 82.6,
           "m3": 80.4,
           "m6": 80.4,
@@ -35442,7 +35442,7 @@
       "stats": {
         "avg": {
           "weighted": 88.77,
-          "recent_weight": 12.44,
+          "recent_weight": 12.42,
           "all": 88.2,
           "m3": 85.2,
           "m6": 84.7,
@@ -35716,10 +35716,10 @@
       "stats": {
         "avg": {
           "weighted": 89.91,
-          "recent_weight": 33.74,
+          "recent_weight": 33.7,
           "all": 89.9,
           "m3": 89.6,
-          "m6": 88.4,
+          "m6": 89.5,
           "m12": 89.2,
           "worlds": 90.1,
           "sets": 88.7
@@ -36252,9 +36252,9 @@
       "stats": {
         "avg": {
           "weighted": 89.19,
-          "recent_weight": 14.62,
+          "recent_weight": 14.6,
           "all": 88.0,
-          "m3": 88.6,
+          "m3": 89.1,
           "m6": 89.4,
           "m12": 88.5,
           "worlds": 85.5,
@@ -36309,7 +36309,7 @@
           "L",
           "L"
         ],
-        "trend_avg_3m": 0.1
+        "trend_avg_3m": 0.6
       },
       "series": [
         {
@@ -36588,7 +36588,7 @@
       "stats": {
         "avg": {
           "weighted": 87.57,
-          "recent_weight": 2.45,
+          "recent_weight": 2.44,
           "all": 82.0,
           "m3": 92.2,
           "m6": 89.8,
@@ -36761,7 +36761,7 @@
       "stats": {
         "avg": {
           "weighted": 90.0,
-          "recent_weight": 3.4,
+          "recent_weight": 3.39,
           "all": 92.4,
           "m3": 90.2,
           "m6": 90.2,
@@ -36948,7 +36948,7 @@
       "stats": {
         "avg": {
           "weighted": 90.06,
-          "recent_weight": 15.49,
+          "recent_weight": 15.47,
           "all": 90.6,
           "m3": 94.5,
           "m6": 88.6,
@@ -37238,7 +37238,7 @@
       "stats": {
         "avg": {
           "weighted": 90.24,
-          "recent_weight": 14.7,
+          "recent_weight": 14.68,
           "all": 90.0,
           "m3": 89.8,
           "m6": 91.2,
@@ -37776,7 +37776,7 @@
       "stats": {
         "avg": {
           "weighted": 93.08,
-          "recent_weight": 27.92,
+          "recent_weight": 27.89,
           "all": 93.3,
           "m3": 95.6,
           "m6": 95.6,
@@ -38442,7 +38442,7 @@
       "stats": {
         "avg": {
           "weighted": 94.28,
-          "recent_weight": 66.51,
+          "recent_weight": 66.43,
           "all": 94.9,
           "m3": 94.3,
           "m6": 94.3,
@@ -39226,7 +39226,7 @@
       "stats": {
         "avg": {
           "weighted": 90.96,
-          "recent_weight": 24.4,
+          "recent_weight": 24.37,
           "all": 90.2,
           "m3": 91.1,
           "m6": 90.8,
@@ -39764,10 +39764,10 @@
       "stats": {
         "avg": {
           "weighted": 92.27,
-          "recent_weight": 49.0,
+          "recent_weight": 48.94,
           "all": 92.0,
           "m3": 90.2,
-          "m6": 92.1,
+          "m6": 87.8,
           "m12": 91.4,
           "worlds": 88.7,
           "sets": 88.4
@@ -40246,7 +40246,7 @@
           "weighted": 88.13,
           "recent_weight": 3.77,
           "all": 88.1,
-          "m3": 90.1,
+          "m3": 82.9,
           "m6": 90.1,
           "m12": 88.3,
           "worlds": 86.2,
@@ -40294,7 +40294,7 @@
           "W",
           "L"
         ],
-        "trend_avg_3m": 1.8
+        "trend_avg_3m": -5.4
       },
       "series": [
         {
@@ -40411,7 +40411,7 @@
       "data_quality": "histórico",
       "stats": {
         "avg": {
-          "weighted": 85.27,
+          "weighted": 85.28,
           "recent_weight": 3.47,
           "all": 83.2,
           "m3": 85.9,
@@ -40667,10 +40667,10 @@
       "stats": {
         "avg": {
           "weighted": 87.63,
-          "recent_weight": 8.47,
+          "recent_weight": 8.46,
           "all": 87.5,
           "m3": 87.3,
-          "m6": 88.0,
+          "m6": 87.3,
           "m12": 88.0,
           "worlds": 87.3,
           "sets": 87.3
@@ -41293,7 +41293,7 @@
       "stats": {
         "avg": {
           "weighted": 93.05,
-          "recent_weight": 66.76,
+          "recent_weight": 66.68,
           "all": 94.7,
           "m3": 90.7,
           "m6": 90.7,
@@ -42151,7 +42151,7 @@
           "weighted": 91.69,
           "recent_weight": 5.97,
           "all": 92.2,
-          "m3": 91.2,
+          "m3": 92.5,
           "m6": 94.0,
           "m12": 94.0,
           "worlds": 91.1,
@@ -42206,7 +42206,7 @@
           "W",
           "W"
         ],
-        "trend_avg_3m": -2.8
+        "trend_avg_3m": -1.5
       },
       "series": [
         {
@@ -42406,7 +42406,7 @@
       "stats": {
         "avg": {
           "weighted": 91.97,
-          "recent_weight": 45.74,
+          "recent_weight": 45.68,
           "all": 93.4,
           "m3": 86.1,
           "m6": 84.7,
@@ -43238,7 +43238,7 @@
       "stats": {
         "avg": {
           "weighted": 90.96,
-          "recent_weight": 40.32,
+          "recent_weight": 40.26,
           "all": 91.2,
           "m3": 88.1,
           "m6": 88.1,
@@ -43703,7 +43703,7 @@
       "stats": {
         "avg": {
           "weighted": 90.4,
-          "recent_weight": 22.68,
+          "recent_weight": 22.65,
           "all": 90.1,
           "m3": 91.5,
           "m6": 91.5,
@@ -44053,7 +44053,7 @@
       "stats": {
         "avg": {
           "weighted": 91.28,
-          "recent_weight": 25.87,
+          "recent_weight": 25.84,
           "all": 92.0,
           "m3": 89.9,
           "m6": 90.2,
@@ -44693,7 +44693,7 @@
       "stats": {
         "avg": {
           "weighted": 92.04,
-          "recent_weight": 33.13,
+          "recent_weight": 33.09,
           "all": 91.7,
           "m3": 92.1,
           "m6": 91.4,
@@ -45173,7 +45173,7 @@
       "stats": {
         "avg": {
           "weighted": 92.69,
-          "recent_weight": 7.93,
+          "recent_weight": 7.92,
           "all": 92.5,
           "m3": 92.0,
           "m6": 92.8,
@@ -45703,7 +45703,7 @@
       "stats": {
         "avg": {
           "weighted": 92.0,
-          "recent_weight": 21.06,
+          "recent_weight": 21.03,
           "all": 92.5,
           "m3": 90.8,
           "m6": 90.8,
@@ -46143,7 +46143,7 @@
       "stats": {
         "avg": {
           "weighted": 92.4,
-          "recent_weight": 23.95,
+          "recent_weight": 23.92,
           "all": 91.4,
           "m3": 92.4,
           "m6": 93.4,
@@ -46474,7 +46474,7 @@
       "stats": {
         "avg": {
           "weighted": 88.17,
-          "recent_weight": 8.01,
+          "recent_weight": 8.0,
           "all": 87.8,
           "m3": 88.7,
           "m6": 88.7,
@@ -46660,10 +46660,10 @@
       "stats": {
         "avg": {
           "weighted": 93.22,
-          "recent_weight": 7.63,
+          "recent_weight": 7.62,
           "all": 95.2,
           "m3": 95.6,
-          "m6": 95.2,
+          "m6": 96.0,
           "m12": 95.2,
           "worlds": 100.3,
           "sets": 100.3
@@ -46821,7 +46821,7 @@
       "stats": {
         "avg": {
           "weighted": 90.87,
-          "recent_weight": 3.87,
+          "recent_weight": 3.86,
           "all": 93.1,
           "m3": 93.1,
           "m6": 93.1,
