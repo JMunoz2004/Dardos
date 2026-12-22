@@ -16920,10 +16920,19 @@
   },
   "daryl-gurney|mensur-suljovic": {
     "w": [
-      2,
+      3,
       1
     ],
     "last": [
+      {
+        "date": "2026-12-22",
+        "event": "Mundial 2026/27",
+        "score": [
+          3,
+          2
+        ],
+        "winner": "daryl-gurney"
+      },
       {
         "date": "2025-04-27",
         "event": "Austrian Darts Open",
