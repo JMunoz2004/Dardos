@@ -175,12 +175,19 @@ def fetch(url: str, want_stats: set[str] | None = None, max_stats: int = 20, tim
                     page.locator(sel).first.click()
                     break
             page.wait_for_selector('[id^="g_"]', timeout=timeout_ms)
-            for _ in range(8):  # "Mostrar más partidos"
-                more = page.locator("a.event__more, [data-testid='wcl-buttonLink']:has-text('Mostrar más')")
+            for _ in range(12):  # "Mostrar más partidos": hasta que no aparezcan filas nuevas
+                before = page.locator('[id^="g_"]').count()
+                more = page.locator("a.event__more, [data-testid='wcl-buttonLink'], a, button, span").filter(
+                    has_text=re.compile(r"^\s*Mostrar más( partidos)?\s*$", re.I))
                 if not more.count():
                     break
-                more.first.click()
+                try:
+                    more.first.click(timeout=5000)
+                except Exception:  # noqa: BLE001
+                    break
                 time.sleep(2.5)
+                if page.locator('[id^="g_"]').count() <= before:
+                    break
             raw = page.evaluate(EXTRACT_ROWS_JS)
             if os.environ.get("FS_DEBUG"):
                 log("DEBUG filas:", len(raw), raw[:3])

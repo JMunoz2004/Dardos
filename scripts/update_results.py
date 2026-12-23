@@ -38,13 +38,14 @@ def row_keys(m: dict, aliases: dict) -> tuple[str, str]:
 
 
 def stats_predicate(pairs: dict, results: dict, names: dict):
-    """Para Flashscore: pedir la ficha de estadísticas solo de partidos del cuadro sin media aún."""
+    """Para Flashscore: pedir la ficha de estadísticas solo de partidos del cuadro sin media o sin 180s."""
     wanted = set()
     for mid, (a, b) in pairs.items():
         if not a or not b:
             continue
         st = (results["results"].get(mid) or {}).get("stats") or {}
-        if (st.get("a") or {}).get("avg") is None:
+        a_st = st.get("a") or {}
+        if a_st.get("avg") is None or a_st.get("s180") is None:  # falta la media o los 180s
             wanted.add(frozenset((name_key(names.get(a, a)), name_key(names.get(b, b)))))
     return lambda row: frozenset(row["key_pair"]) in wanted
 

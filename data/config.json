@@ -107,7 +107,7 @@
       "name": "flashscore",
       "url": "https://www.flashscore.es/dardos/mundial/mundial-pdc/resultados/",
       "stats": true,
-      "max_stats": 24,
+      "max_stats": 100,
       "note": "Los términos de uso de Flashscore prohíben el scraping; se usa por decisión del dueño del repo. Quítala de esta lista para desactivarla.",
       "fixtures_url": "https://www.flashscore.es/dardos/mundial/mundial-pdc/partidos/"
     },
