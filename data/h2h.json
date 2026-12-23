@@ -48555,6 +48555,23 @@
       }
     ]
   },
+  "niko-springer|ryuta-arihara": {
+    "w": [
+      1,
+      0
+    ],
+    "last": [
+      {
+        "date": "2026-12-23",
+        "event": "Mundial 2026/27",
+        "score": [
+          3,
+          1
+        ],
+        "winner": "niko-springer"
+      }
+    ]
+  },
   "niko-springer|scott-williams": {
     "w": [
       1,
@@ -48743,6 +48760,23 @@
           3
         ],
         "winner": "ricky-evans"
+      }
+    ]
+  },
+  "nitin-kumar|ryan-joyce": {
+    "w": [
+      0,
+      1
+    ],
+    "last": [
+      {
+        "date": "2026-12-23",
+        "event": "Mundial 2026/27",
+        "score": [
+          0,
+          3
+        ],
+        "winner": "ryan-joyce"
       }
     ]
   },
