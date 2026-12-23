@@ -10,9 +10,10 @@ import player from './views/player.js';
 import h2h from './views/h2h.js';
 import match from './views/match.js';
 import about from './views/about.js';
+import mundial from './views/mundial.js';
 
 const ROUTES = { '': home, cuadro: bracket, 'primera-ronda': round1, jugadores: players, jugador: player,
-  'cara-a-cara': h2h, partido: match, 'como-funciona': about };
+  'cara-a-cara': h2h, partido: match, 'como-funciona': about, mundial };
 
 const store = {
   get(k, d) { try { const v = localStorage.getItem(k); return v === null ? d : v; } catch { return d; } },
@@ -37,6 +38,7 @@ async function load() {
     getJSON('predictions.json', null), getJSON('h2h.json', {}), getJSON('backtest.json', null), getJSON('meta.json', {}),
   ]);
   const schedule = (await getJSON('schedule.json', { matches: {} })).matches || {};
+  const tournamentStats = await getJSON('tournament_stats.json', null);
   for (const m of draw.matches) if (!m.scheduled_utc && schedule[m.id]) m.scheduled_utc = schedule[m.id];
   const sessionDefault = !!cfg.model.session_factor;
   cfg.model.session_factor = store.get('oche-session', sessionDefault ? '1' : '0') === '1';
@@ -52,7 +54,7 @@ async function load() {
 
   const ctx = {
     cfg, playersJson, players: playersJson.players, byId, draw, results, odds: oddsJson, predictions, h2h: h2hJson,
-    backtest, meta, bracket: br, profiles, predFresh,
+    backtest, meta, bracket: br, profiles, predFresh, tournamentStats,
     pressure: store.get('oche-pressure', '0') === '1',
     _live: new Map(), _tourn: {}, _sub: new Map(), _value: new Map(),
     /** Jugador sin estadísticas reales: no se muestran predicciones suyas. */

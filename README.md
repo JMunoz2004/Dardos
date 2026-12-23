@@ -3,7 +3,8 @@
 Web estática para GitHub Pages que analiza a los 128 jugadores del Mundial de dardos de la PDC (Alexandra Palace, 11 de diciembre de 2026 al 3 de enero de 2027), calcula un **índice de presión** para cada uno y predice todos los mercados de cada partido. El cuadro se actualiza solo durante el torneo.
 
 - **Inicio:** próximo partido, partidos del día, favoritos al título y selecciones con valor según tus cuotas.
-- **Cuadro:** el bracket completo; avanza con los resultados reales.
+- **Mundial:** lo que va pasando en el torneo: cómo va el modelo (aciertos, Brier, si se cumplen las probabilidades), mayores sorpresas, líderes en media y 180s, tarde frente a noche y tabla de jugadores.
+- **Cuadro:** el bracket completo; avanza con los resultados reales. Se puede ver por ronda o por día.
 - **Primera ronda:** los 64 partidos del sorteo, ordenables y filtrables.
 - **Jugadores** y **ficha de jugador:** estadísticas, índice de presión, evolución e historial en el Mundial.
 - **Cara a cara:** dos jugadores cualesquiera en cualquier ronda.
@@ -46,6 +47,9 @@ data/
   players.json           Fichas + índice de presión (generado)
   matches.json           Histórico de partidos (generado)
   predictions.json       Predicciones precalculadas (generado)
+  players_pre.json       Foto de los jugadores antes del Mundial (para evaluar el modelo sin trampas)
+  tournament_stats.json  Evaluación del modelo partido a partido en este Mundial (generado)
+  schedule.json          Horario de los próximos partidos leído de Flashscore (generado)
   h2h.json, backtest.json, meta.json, player_matches/*.json   (generados)
 manual/
   draw_2026-27.csv       Sorteo en orden de cuadro

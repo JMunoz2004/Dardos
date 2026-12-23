@@ -124,6 +124,9 @@ export default function home(el, ctx) {
 
   el.innerHTML = `
     ${stage}
+    ${ctx.tournamentStats?.summary?.scored ? `<a class="panel" href="#/mundial" style="display:flex;gap:1rem;align-items:center;justify-content:space-between;text-decoration:none;margin-bottom:1.5rem">
+      <span><b style="font:700 1.25rem var(--cond)">Cómo va el modelo en el Mundial</b><br><span class="muted" style="font-size:.9rem">${played} partidos jugados. Líderes, sorpresas y tarde frente a noche.</span></span>
+      <span style="text-align:right"><b class="num" style="font-size:2rem;color:var(--green)">${pct(ctx.tournamentStats.summary.accuracy)}</b><br><small class="muted">${ctx.tournamentStats.summary.hits} de ${ctx.tournamentStats.summary.scored} acertados</small></span></a>` : ''}
     <h2 style="margin-top:0">${todays.length ? 'Hoy' : 'Próximas sesiones'}</h2>
     ${sessionsHtml || '<p class="muted">No hay partidos pendientes con horario.</p>'}
     <p style="margin-top:1rem"><a href="#/primera-ronda">Ver los 64 partidos de primera ronda</a></p>

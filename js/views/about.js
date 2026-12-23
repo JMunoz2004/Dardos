@@ -56,6 +56,9 @@ export default function about(el, ctx) {
     <h2>5. El torneo completo</h2>
     <p>Se simula el cuadro ${m.tournament_simulations.toLocaleString('es-ES')} veces. Los partidos ya jugados usan el resultado real de <code>results.json</code> y solo se simula lo que falta. De ahí sale la probabilidad de cada jugador de llegar a cada ronda y de ganar el Mundial, y los rivales más probables de cada cruce aún no decidido.</p>
 
+    <h2>5 bis. Cómo va el modelo en este Mundial</h2>
+    <p>La página <a href="#/mundial">Mundial</a> evalúa cada partido ya jugado con una foto de los jugadores tomada el 11 de diciembre, antes del primer dardo (<code>data/players_pre.json</code>), sin factor presión ni horario. Así el acierto, el Brier y la tabla de «¿se cumplen las probabilidades?» miden lo que el modelo sabía de verdad antes de cada partido. También recoge las mayores sorpresas, los líderes en media y 180s, la comparación tarde/noche y el balance del criterio «gana el que tiene datos».</p>
+
     <h2>6. ¿Funciona? Backtest</h2>
     <p>Para cada Mundial anterior se reconstruyen las estadísticas con los partidos jugados <i>antes</i> de ese Mundial y se predice cada partido, con y sin factor presión. Brier y log-loss: cuanto más bajos, mejor.</p>
     ${btBlock}

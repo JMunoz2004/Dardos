@@ -404,6 +404,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--cutoff", help="YYYY-MM-DD: solo partidos anteriores (snapshot para backtest)")
     ap.add_argument("--out", default=str(DATA / "players.json"))
+    ap.add_argument("--use-draw", action="store_true", help="con --cutoff: plantilla = los 128 del cuadro")
     args = ap.parse_args()
 
     config = read_json(DATA / "config.json")
@@ -418,9 +419,12 @@ def main():
         ref = d(args.cutoff)
         matches = [m for m in matches if d(m["date"]) < ref]
         roster = {}
-        for m in matches:
-            for p in (m["p1"], m["p2"]):
-                roster.setdefault(p, {"name": m.get("names", {}).get(p, p)})
+        if args.use_draw:
+            roster = dict(draw.get("players", {}))
+        else:
+            for m in matches:
+                for p in (m["p1"], m["p2"]):
+                    roster.setdefault(p, {"name": m.get("names", {}).get(p, p)})
         manual_rows = {}
     else:
         ref = date.today()
