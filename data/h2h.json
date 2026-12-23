@@ -861,6 +861,23 @@
       }
     ]
   },
+  "alan-soutar|raymond-smith": {
+    "w": [
+      1,
+      0
+    ],
+    "last": [
+      {
+        "date": "2026-12-23",
+        "event": "Mundial 2026/27",
+        "score": [
+          3,
+          2
+        ],
+        "winner": "alan-soutar"
+      }
+    ]
+  },
   "alan-soutar|raymond-van-barneveld": {
     "w": [
       1,
@@ -6038,6 +6055,23 @@
           6
         ],
         "winner": "richard-veenstra"
+      }
+    ]
+  },
+  "cam-crabtree|ryan-searle": {
+    "w": [
+      1,
+      0
+    ],
+    "last": [
+      {
+        "date": "2026-12-23",
+        "event": "Mundial 2026/27",
+        "score": [
+          3,
+          1
+        ],
+        "winner": "cam-crabtree"
       }
     ]
   },
@@ -42136,6 +42170,23 @@
       }
     ]
   },
+  "luke-woodhouse|man-lok-leung": {
+    "w": [
+      0,
+      1
+    ],
+    "last": [
+      {
+        "date": "2026-12-20",
+        "event": "Mundial 2026/27",
+        "score": [
+          2,
+          3
+        ],
+        "winner": "man-lok-leung"
+      }
+    ]
+  },
   "luke-woodhouse|martin-schindler": {
     "w": [
       1,
@@ -44605,6 +44656,23 @@
           6
         ],
         "winner": "stephen-bunting"
+      }
+    ]
+  },
+  "max-hopp|wessel-nijman": {
+    "w": [
+      1,
+      0
+    ],
+    "last": [
+      {
+        "date": "2026-12-23",
+        "event": "Mundial 2026/27",
+        "score": [
+          3,
+          0
+        ],
+        "winner": "max-hopp"
       }
     ]
   },
