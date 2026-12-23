@@ -25925,6 +25925,23 @@
       }
     ]
   },
+  "gian-van-veen|henry-coates": {
+    "w": [
+      1,
+      0
+    ],
+    "last": [
+      {
+        "date": "2026-12-22",
+        "event": "Mundial 2026/27",
+        "score": [
+          3,
+          0
+        ],
+        "winner": "gian-van-veen"
+      }
+    ]
+  },
   "gian-van-veen|james-hurrell": {
     "w": [
       1,
@@ -50628,6 +50645,23 @@
           6
         ],
         "winner": "william-o-connor"
+      }
+    ]
+  },
+  "rob-owen|ross-smith": {
+    "w": [
+      0,
+      1
+    ],
+    "last": [
+      {
+        "date": "2026-12-22",
+        "event": "Mundial 2026/27",
+        "score": [
+          1,
+          3
+        ],
+        "winner": "ross-smith"
       }
     ]
   },
