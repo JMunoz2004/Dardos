@@ -5818,6 +5818,23 @@
       }
     ]
   },
+  "callan-rydz|rob-cross": {
+    "w": [
+      0,
+      1
+    ],
+    "last": [
+      {
+        "date": "2026-12-27",
+        "event": "Mundial 2026/27",
+        "score": [
+          0,
+          4
+        ],
+        "winner": "rob-cross"
+      }
+    ]
+  },
   "callan-rydz|ross-smith": {
     "w": [
       0,
@@ -10330,6 +10347,23 @@
         "score": [
           6,
           5
+        ],
+        "winner": "cor-dekker"
+      }
+    ]
+  },
+  "cor-dekker|kevin-doets": {
+    "w": [
+      1,
+      0
+    ],
+    "last": [
+      {
+        "date": "2026-12-27",
+        "event": "Mundial 2026/27",
+        "score": [
+          4,
+          1
         ],
         "winner": "cor-dekker"
       }
@@ -38936,9 +38970,18 @@
   "krzysztof-ratajski|martin-schindler": {
     "w": [
       2,
-      0
+      1
     ],
     "last": [
+      {
+        "date": "2026-12-27",
+        "event": "Mundial 2026/27",
+        "score": [
+          2,
+          4
+        ],
+        "winner": "martin-schindler"
+      },
       {
         "date": "2025-10-12",
         "event": "World Grand Prix (darts)",
