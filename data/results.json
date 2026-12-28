@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-28T03:24:03Z",
+  "updated_utc": "2026-12-28T17:53:14Z",
   "comment": "Resultados del Mundial 2026/27. Clave = id del partido de draw.json. score = [sets de a, sets de b]. En R2 en adelante, 'a' es el ganador del primer partido de 'from'. Pon \"locked\": true si lo corriges a mano y no quieres que el script lo pise.",
   "results": {
     "R1-01": {
@@ -1582,7 +1582,7 @@
         2,
         3
       ],
-      "source": "flashscore",
+      "source": "wikipedia",
       "start_utc": "2026-12-23T14:45:00Z",
       "stats": {
         "a": {
@@ -1600,7 +1600,7 @@
         3,
         1
       ],
-      "source": "flashscore",
+      "source": "wikipedia",
       "start_utc": "2026-12-23T12:50:00Z",
       "stats": {
         "a": {
@@ -1669,7 +1669,7 @@
         3,
         0
       ],
-      "source": "flashscore",
+      "source": "wikipedia",
       "start_utc": "2026-12-23T13:55:00Z",
       "stats": {
         "a": {
@@ -1808,6 +1808,24 @@
         }
       }
     },
+    "R3-07": {
+      "score": [
+        2,
+        4
+      ],
+      "source": "flashscore",
+      "start_utc": "2026-12-28T14:00:00Z",
+      "stats": {
+        "a": {
+          "avg": 92.19,
+          "s180": 7
+        },
+        "b": {
+          "avg": 96.64,
+          "s180": 10
+        }
+      }
+    },
     "R3-08": {
       "score": [
         4,
@@ -1823,6 +1841,42 @@
         "b": {
           "avg": 101.96,
           "s180": 5
+        }
+      }
+    },
+    "R3-10": {
+      "score": [
+        1,
+        4
+      ],
+      "source": "flashscore",
+      "start_utc": "2026-12-28T15:25:00Z",
+      "stats": {
+        "a": {
+          "avg": 93.44,
+          "s180": 6
+        },
+        "b": {
+          "avg": 103.23,
+          "s180": 6
+        }
+      }
+    },
+    "R3-13": {
+      "score": [
+        4,
+        1
+      ],
+      "source": "flashscore",
+      "start_utc": "2026-12-28T12:50:00Z",
+      "stats": {
+        "a": {
+          "avg": 99.41,
+          "s180": 6
+        },
+        "b": {
+          "avg": 87.54,
+          "s180": 4
         }
       }
     }

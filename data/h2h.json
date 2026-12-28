@@ -861,6 +861,23 @@
       }
     ]
   },
+  "alan-soutar|niko-springer": {
+    "w": [
+      1,
+      0
+    ],
+    "last": [
+      {
+        "date": "2026-12-28",
+        "event": "Mundial 2026/27",
+        "score": [
+          4,
+          1
+        ],
+        "winner": "alan-soutar"
+      }
+    ]
+  },
   "alan-soutar|peter-wright": {
     "w": [
       0,
@@ -1096,6 +1113,23 @@
           6
         ],
         "winner": "ryan-joyce"
+      }
+    ]
+  },
+  "andrew-gilding|archie-self": {
+    "w": [
+      1,
+      0
+    ],
+    "last": [
+      {
+        "date": "2026-12-28",
+        "event": "Mundial 2026/27",
+        "score": [
+          4,
+          2
+        ],
+        "winner": "andrew-gilding"
       }
     ]
   },
@@ -22970,10 +23004,19 @@
   },
   "gary-anderson|justin-hood": {
     "w": [
-      1,
+      2,
       0
     ],
     "last": [
+      {
+        "date": "2026-12-28",
+        "event": "Mundial 2026/27",
+        "score": [
+          4,
+          1
+        ],
+        "winner": "gary-anderson"
+      },
       {
         "date": "2026-01-01",
         "event": "Mundial 2026",
