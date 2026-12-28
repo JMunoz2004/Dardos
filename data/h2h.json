@@ -2854,6 +2854,23 @@
       }
     ]
   },
+  "beau-greaves|jack-drayton": {
+    "w": [
+      1,
+      0
+    ],
+    "last": [
+      {
+        "date": "2026-12-27",
+        "event": "Mundial 2026/27",
+        "score": [
+          4,
+          2
+        ],
+        "winner": "beau-greaves"
+      }
+    ]
+  },
   "beau-greaves|james-wade": {
     "w": [
       1,
@@ -42110,6 +42127,23 @@
         "event": "German Darts Championship",
         "score": [
           6,
+          2
+        ],
+        "winner": "luke-littler"
+      }
+    ]
+  },
+  "luke-littler|scott-williams": {
+    "w": [
+      1,
+      0
+    ],
+    "last": [
+      {
+        "date": "2026-12-27",
+        "event": "Mundial 2026/27",
+        "score": [
+          4,
           2
         ],
         "winner": "luke-littler"
