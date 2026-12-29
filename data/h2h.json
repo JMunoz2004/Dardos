@@ -2942,9 +2942,18 @@
   "beau-greaves|rob-cross": {
     "w": [
       0,
-      1
+      2
     ],
     "last": [
+      {
+        "date": "2026-12-29",
+        "event": "Mundial 2026/27",
+        "score": [
+          2,
+          4
+        ],
+        "winner": "rob-cross"
+      },
       {
         "date": "2026-08-30",
         "event": "Hungarian Darts Trophy",
@@ -46761,9 +46770,18 @@
   "michael-van-gerwen|ryan-joyce": {
     "w": [
       4,
-      2
+      3
     ],
     "last": [
+      {
+        "date": "2026-12-29",
+        "event": "Mundial 2026/27",
+        "score": [
+          2,
+          4
+        ],
+        "winner": "ryan-joyce"
+      },
       {
         "date": "2026-10-04",
         "event": "World Grand Prix (darts)",
@@ -49893,9 +49911,18 @@
   "raymond-van-barneveld|stephen-bunting": {
     "w": [
       2,
-      2
+      3
     ],
     "last": [
+      {
+        "date": "2026-12-29",
+        "event": "Mundial 2026/27",
+        "score": [
+          1,
+          4
+        ],
+        "winner": "stephen-bunting"
+      },
       {
         "date": "2025-09-28",
         "event": "Swiss Darts Trophy",
