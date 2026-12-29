@@ -6075,6 +6075,23 @@
       }
     ]
   },
+  "cam-crabtree|man-lok-leung": {
+    "w": [
+      1,
+      0
+    ],
+    "last": [
+      {
+        "date": "2026-12-27",
+        "event": "Mundial 2026/27",
+        "score": [
+          4,
+          2
+        ],
+        "winner": "cam-crabtree"
+      }
+    ]
+  },
   "cam-crabtree|mickey-mansell": {
     "w": [
       1,
@@ -18758,10 +18775,19 @@
   },
   "dave-chisnall|max-hopp": {
     "w": [
-      2,
+      3,
       0
     ],
     "last": [
+      {
+        "date": "2026-12-29",
+        "event": "Mundial 2026/27",
+        "score": [
+          4,
+          2
+        ],
+        "winner": "dave-chisnall"
+      },
       {
         "date": "2018-10-06",
         "event": "World Grand Prix (darts)",
