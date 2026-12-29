@@ -16429,10 +16429,19 @@
   },
   "daryl-gurney|gian-van-veen": {
     "w": [
-      1,
+      2,
       0
     ],
     "last": [
+      {
+        "date": "2026-12-28",
+        "event": "Mundial 2026/27",
+        "score": [
+          4,
+          3
+        ],
+        "winner": "daryl-gurney"
+      },
       {
         "date": "2025-06-01",
         "event": "European Darts Open",
@@ -40972,10 +40981,19 @@
   },
   "luke-humphries|ritchie-edhouse": {
     "w": [
-      2,
+      3,
       0
     ],
     "last": [
+      {
+        "date": "2026-12-28",
+        "event": "Mundial 2026/27",
+        "score": [
+          4,
+          0
+        ],
+        "winner": "luke-humphries"
+      },
       {
         "date": "2024-10-20",
         "event": "Czech Darts Open",
@@ -48462,9 +48480,18 @@
   "niels-zonneveld|ross-smith": {
     "w": [
       0,
-      3
+      4
     ],
     "last": [
+      {
+        "date": "2026-12-28",
+        "event": "Mundial 2026/27",
+        "score": [
+          1,
+          4
+        ],
+        "winner": "ross-smith"
+      },
       {
         "date": "2026-07-12",
         "event": "European Darts Open",
