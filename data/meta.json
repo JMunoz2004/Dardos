@@ -1,6 +1,6 @@
 {
   "created_utc": "2026-12-01T00:00:00Z",
-  "results_status": "ok (flashscore, wikipedia): 227 partidos leídos, 1 nuevos o actualizados. flashscore: 114 partidos; wikipedia: 113 partidos; csv: sin respuesta",
+  "results_status": "ok (flashscore, wikipedia): 229 partidos leídos, 1 nuevos o actualizados. flashscore: 115 partidos; wikipedia: 114 partidos; csv: sin respuesta",
   "history_update_utc": "2026-12-28T12:44:12Z",
   "history_sources": {
     "csv": 95,
@@ -31,6 +31,6 @@
     "HTTP 404 en https://en.wikipedia.org/wiki/2026_Masters_%28darts%29?action=raw"
   ],
   "history_matches": 10024,
-  "results_check_utc": "2026-12-30T03:47:04Z",
+  "results_check_utc": "2026-12-30T15:15:02Z",
   "results_errors": []
 }

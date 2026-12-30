@@ -486,6 +486,23 @@
       }
     ]
   },
+  "alan-soutar|cam-crabtree": {
+    "w": [
+      1,
+      0
+    ],
+    "last": [
+      {
+        "date": "2026-12-30",
+        "event": "Mundial 2026/27",
+        "score": [
+          4,
+          3
+        ],
+        "winner": "alan-soutar"
+      }
+    ]
+  },
   "alan-soutar|cameron-menzies": {
     "w": [
       0,
