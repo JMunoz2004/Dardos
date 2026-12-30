@@ -10449,9 +10449,18 @@
   "cor-dekker|luke-littler": {
     "w": [
       0,
-      1
+      2
     ],
     "last": [
+      {
+        "date": "2026-12-29",
+        "event": "Mundial 2026/27",
+        "score": [
+          1,
+          4
+        ],
+        "winner": "luke-littler"
+      },
       {
         "date": "2026-04-15",
         "event": "Nordic Darts Masters",
