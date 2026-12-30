@@ -2069,10 +2069,19 @@
   },
   "andrew-gilding|martin-schindler": {
     "w": [
-      1,
+      2,
       0
     ],
     "last": [
+      {
+        "date": "2026-12-30",
+        "event": "Mundial 2026/27",
+        "score": [
+          4,
+          3
+        ],
+        "winner": "andrew-gilding"
+      },
       {
         "date": "2022-09-15",
         "event": "Belgian Darts Open",
@@ -16403,9 +16412,18 @@
   "daryl-gurney|gary-anderson": {
     "w": [
       1,
-      1
+      2
     ],
     "last": [
+      {
+        "date": "2026-12-30",
+        "event": "Mundial 2026/27",
+        "score": [
+          0,
+          4
+        ],
+        "winner": "gary-anderson"
+      },
       {
         "date": "2018-10-06",
         "event": "World Grand Prix (darts)",
@@ -31511,9 +31529,18 @@
   "jermaine-wattimena|luke-humphries": {
     "w": [
       1,
-      6
+      7
     ],
     "last": [
+      {
+        "date": "2026-12-30",
+        "event": "Mundial 2026/27",
+        "score": [
+          1,
+          4
+        ],
+        "winner": "luke-humphries"
+      },
       {
         "date": "2026-10-04",
         "event": "World Grand Prix (darts)",
@@ -51186,10 +51213,19 @@
   },
   "ross-smith|stephen-bunting": {
     "w": [
-      3,
+      4,
       3
     ],
     "last": [
+      {
+        "date": "2026-12-30",
+        "event": "Mundial 2026/27",
+        "score": [
+          4,
+          2
+        ],
+        "winner": "ross-smith"
+      },
       {
         "date": "2025-03-09",
         "event": "Belgian Darts Open",
