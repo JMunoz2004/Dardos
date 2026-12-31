@@ -19461,9 +19461,18 @@
   "dave-chisnall|ryan-joyce": {
     "w": [
       2,
-      5
+      6
     ],
     "last": [
+      {
+        "date": "2026-12-30",
+        "event": "Mundial 2026/27",
+        "score": [
+          3,
+          4
+        ],
+        "winner": "ryan-joyce"
+      },
       {
         "date": "2026-05-31",
         "event": "Baltic Sea Darts Open",
