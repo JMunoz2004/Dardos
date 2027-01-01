@@ -1957,9 +1957,18 @@
   "andrew-gilding|luke-humphries": {
     "w": [
       0,
-      2
+      3
     ],
     "last": [
+      {
+        "date": "2027-01-01",
+        "event": "Mundial 2026/27",
+        "score": [
+          1,
+          5
+        ],
+        "winner": "luke-humphries"
+      },
       {
         "date": "2026-09-06",
         "event": "Czech Darts Open",
@@ -42099,10 +42108,19 @@
   },
   "luke-littler|rob-cross": {
     "w": [
-      9,
+      10,
       2
     ],
     "last": [
+      {
+        "date": "2027-01-01",
+        "event": "Mundial 2026/27",
+        "score": [
+          5,
+          3
+        ],
+        "winner": "luke-littler"
+      },
       {
         "date": "2025-12-28",
         "event": "Mundial 2026",
@@ -42181,15 +42199,6 @@
         "score": [
           6,
           2
-        ],
-        "winner": "luke-littler"
-      },
-      {
-        "date": "2024-05-23",
-        "event": "Premier League Darts",
-        "score": [
-          6,
-          4
         ],
         "winner": "luke-littler"
       }
