@@ -983,9 +983,18 @@
   "alan-soutar|ryan-joyce": {
     "w": [
       0,
-      1
+      2
     ],
     "last": [
+      {
+        "date": "2027-01-01",
+        "event": "Mundial 2026/27",
+        "score": [
+          1,
+          5
+        ],
+        "winner": "ryan-joyce"
+      },
       {
         "date": "2024-06-15",
         "event": "Flanders Darts Trophy",
@@ -23774,9 +23783,18 @@
   "gary-anderson|ross-smith": {
     "w": [
       1,
-      0
+      1
     ],
     "last": [
+      {
+        "date": "2027-01-01",
+        "event": "Mundial 2026/27",
+        "score": [
+          2,
+          5
+        ],
+        "winner": "ross-smith"
+      },
       {
         "date": "2025-03-23",
         "event": "European Darts Trophy",
